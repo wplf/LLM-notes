@@ -1,4 +1,5 @@
 _docs/
 site/
 st.json
+.venv/
 mkdocs.gen.yml

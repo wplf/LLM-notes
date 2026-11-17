@@ -104,6 +104,8 @@ For recording useful knowledge about LLMs and computers.
 
 ### 金融 / Finance
 - [量化交易核心概念入门教程](quant-trading/quant-trading-basics.md) — 量化流程、数据偏差、Alpha/Beta、因子与 IC、常见策略、回测陷阱、绩效指标、组合风控与执行，附双均线示例代码
+- [沪深 300 指数观察与双均线回测](quant-trading/hs300-ma-guide.md) — Python 入门示例，获取指数日线、生成信号并与买入持有基准比较
+- [NVDA 简单买卖规则研究](quant-trading/nvda-strategy-research.md) — 2024 年以来的规则迭代与代码，含历史跑赢候选、参数敏感性及失败记录
 - 《打开量化投资的黑箱》读书笔记
     - [《打开量化投资的黑箱》导读](inside-the-black-box/index.md) — Rishi Narang 著（第 2 版），全书框架与章节目录
     - [第 1 章 关注量化交易的原因](inside-the-black-box/ch01-why-quant-matters.md)
