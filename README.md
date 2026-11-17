@@ -129,3 +129,6 @@ For recording useful knowledge about LLMs and computers.
 ### 分布式训练 / Distributed Training
 - [分层分片数据并行（HSDP）的设计原理](hsdp/hsdp-design-principles.md) — 相对 FSDP2 省掉哪些拷贝、三级 ZeRO 分片、两段梯度归约、对称内存通信、梯度直写，以及显存统计、空分组脏数据、FP64 热路径等坑
 - [NCCL 与 RDMA 学习记录](nccl/nccl-rdma-notes.md) — 基于 NCCL v2.32.6 源码的问答：NCCL 能力与 API、RDMA/Verbs/Fabric 概念、GDR / GDRCopy / GDAKI / Data Direct 的关系与性能对比、跨节点与节点内的实际通信路径
+
+### 推理优化 / Inference Optimization
+- [从 Megakernel 到 Agent 编译器：Together Compiler 的三段弯路](inference-optimization/together-compiler.md) — Torch Inductor 的启发式与 benchmark 失真、megakernel 收益拆解（CUDA Graphs + PDL 恢复 98%）、persistent kernel 的硬件僵化，以及 BlockIR 与专家脚手架被消融掉的全过程
