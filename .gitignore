@@ -3,3 +3,16 @@ site/
 st.json
 .venv/
 mkdocs.gen.yml
+
+# 根目录下的临时产物（封面图、导出的视频/网页/PDF 等），不入库。
+# 只匹配根目录：笔记自带的配图放在各主题子目录里，照常提交。
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.webp
+/*.svg
+/*.mp4
+/*.mov
+/*.pdf
+/*.html
