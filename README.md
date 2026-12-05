@@ -132,3 +132,21 @@ For recording useful knowledge about LLMs and computers.
 
 ### 推理优化 / Inference Optimization
 - [从 Megakernel 到 Agent 编译器：Together Compiler 的三段弯路](inference-optimization/together-compiler.md) — Torch Inductor 的启发式与 benchmark 失真、megakernel 收益拆解（CUDA Graphs + PDL 恢复 98%）、persistent kernel 的硬件僵化，以及 BlockIR 与专家脚手架被消融掉的全过程
+
+### AI 公司动态 / AI Labs
+- Anthropic 官方博客汇总（2021–2026）
+    - [总览：范围、模型时间线与八条主线](anthropic-blog/index.md) — anthropic.com 新闻与研究栏目全部 509 篇文章的中文摘要索引，含模型时间线、安全治理/可解释性/对齐/agent 工程/网络安全/经济研究/政策/资本八条主线与推荐阅读
+    - [2021–2023：从安全研究所到 Claude 2.1](anthropic-blog/2021-2023.md)
+    - [2024：Claude 3 家族、可解释性突破与 Agent 起步](anthropic-blog/2024.md)
+    - [2025：推理模型、Claude Code 与 Agent 时代](anthropic-blog/2025.md)
+    - [2026：从编码 Agent 到科学发现与社会冲击](anthropic-blog/2026.md)
+    - [专题与独立页面](anthropic-blog/features-and-essays.md)
+- OpenAI 官方博客汇总（2015–2026）
+    - [总览：来源方法、十年八条主线与里程碑](openai-blog/index.md) — openai.com 新闻/博客栏目全部 1521 篇文章的中文摘要索引，含研究重心、算力与芯片、对齐路线、产品商业化、组织治理、政策、网络安全、AI 做科研八条主线和 45 个里程碑
+    - [2015–2019：非营利研究所、强化学习与 GPT-2](openai-blog/2015-2019.md)
+    - [2020–2022：GPT-3、API 与 ChatGPT 发布](openai-blog/2020-2022.md)
+    - [2023：GPT-4、超级对齐与董事会风波](openai-blog/2023.md)
+    - [2024：GPT-4o、Sora 与 o1 推理模型](openai-blog/2024.md)
+    - [2025：Stargate、智能体元年与 GPT-5](openai-blog/2025.md)
+    - [2026 上半年：GPT-5.5、Codex 与 AI 做科研](openai-blog/2026-h1.md)
+    - [2026 下半年：GPT-6、ChatGPT Work 与网络安全](openai-blog/2026-h2.md)
