@@ -1,0 +1,488 @@
+# NVIDIA 官方博客 · 2022
+
+> 来源：blogs.nvidia.com。本文件 438 篇，按发布日期排列。
+>
+> 每篇一条：日期、原文标题（链接）、一句中文摘要。摘要依据官方摘要和开头段落，不是全文精读或翻译；数字和结论以原文为准。
+>
+> 返回 [总览](index.md)
+
+## 这一年的主线
+
+- **GTC 春季**：Hopper / H100 与 Transformer Engine，主题演讲提出把数据中心变成“AI 工厂”；DRIVE Hyperion 9、DRIVE Map、Isaac Nova Orin。**GTC 秋季**：GeForce RTX 40 系列、DRIVE Thor、BioNeMo、IGX、Omniverse ACE。
+- **汽车是第二大主题**：蔚来、理想、小鹏、比亚迪、极星、沃尔沃、Lucid 等基于 DRIVE Orin 的车型密集发布，DRIVE 业务管线达 110 亿美元。
+- **工业元宇宙**：西门子、劳氏、德国铁路的数字孪生；Instant NeRF、GET3D 等图形研究。
+- 新栏目“In the NVIDIA Studio”（4 月起每周介绍创作者）；GFN Thursday 全年近 50 期。
+
+## 1 月（41 篇）
+
+- **01-04** [Autonomous Era Arrives at CES 2022 With NVIDIA DRIVE Hyperion and Omniverse Avatar](https://blogs.nvidia.com/blog/autonomous-era-ces-2022-drive-hyperion/) — CES 2022：DRIVE Hyperion 和 Omniverse Avatar，自动驾驶走向成熟。
+- **01-04** [Gamers, Creators, Drivers Feel GeForce RTX, NVIDIA AI Everywhere](https://blogs.nvidia.com/blog/ces-rtx-3080ti-laptops-gfn-att-tusimple/) — CES 2022 汇总：160 多款 RTX 30 系列笔记本、新游戏、GeForce NOW 扩展等。
+- **01-04** [GeForce NOW Delivers Legendary GeForce Gaming With More Games on More Networks to More Devices](https://blogs.nvidia.com/blog/geforce-now-ea-att-samsung-ces/) — CES：GeForce NOW 新增 EA 游戏、AT&T 5G 加速，登陆三星电视。
+- **01-04** [NVIDIA Builds Isaac for AMRs to Aid $9 Trillion Logistics Industry](https://blogs.nvidia.com/blog/isaac-amr-platform/) — Isaac AMR 平台发布：优化 9 万亿美元物流行业的运营效率。
+- **01-04** [NVIDIA Makes Free Version of Omniverse Available to Millions of Individual Creators and Artists Worldwide](https://blogs.nvidia.com/blog/omniverse-available-free-to-creators/) — Omniverse 免费向数百万个人创作者开放。
+- **01-04** [NVIDIA Canvas Updated With New AI Model Delivering 4x Resolution and More Materials](https://blogs.nvidia.com/blog/studio-canvas-update-gaugan2-ces/) — NVIDIA Canvas 更新：基于 GauGAN2 的新模型，分辨率提升 4 倍。
+- **01-04** [Groundbreaking Updates to NVIDIA Studio Power the 3D Virtual Worlds of Tomorrow, Today](https://blogs.nvidia.com/blog/studio-laptops-omniverse-canvas/) — CES：Omniverse 正式发布、Studio 笔记本等创作者更新。
+- **01-05** [Teamwork Makes AVs Work: NVIDIA and Deloitte Deliver Turnkey Solutions for AV Developers](https://blogs.nvidia.com/blog/deloitte-turnkey-solutions-av-developers/) — NVIDIA 与德勤为自动驾驶开发者提供一站式数据与训练服务。
+- **01-05** [What’s the Difference Between Edge Computing and Cloud Computing?](https://blogs.nvidia.com/blog/difference-between-cloud-and-edge-computing/) — 科普：边缘计算和云计算的区别。
+- **01-05** [‘AI Dungeon’ Creator Nick Walton Uses AI to Generate Infinite Gaming Storylines](https://blogs.nvidia.com/blog/nick-walton-ai-podcast/) — AI Podcast：《AI Dungeon》作者用 AI 生成无限游戏剧情。
+- **01-06** [Prepare for Genshin Impact, Coming to GeForce NOW in Limited Beta](https://blogs.nvidia.com/blog/geforce-now-thursday-january-6/) — GFN Thursday：《原神》以有限测试形式登陆 GeForce NOW。
+- **01-07** [Scooping up Customers: Startup’s No-Code AI Gains Traction for Industrial Inspection](https://blogs.nvidia.com/blog/startups-ai-gains-traction-for-industrial-inspection/) — Ruckus Wireless 创始人的新公司用无代码 AI 做工业检测。
+- **01-10** [Leading HPC Software Company Bright Computing Joins NVIDIA](https://blogs.nvidia.com/blog/bright-computing-hpc/) — HPC 集群管理软件公司 Bright Computing 加入 NVIDIA。
+- **01-10** [AI Startup Speeds Up Derivative Models for Bank of Montreal](https://blogs.nvidia.com/blog/riskfuel-derivative-models-bank-of-montreal/) — Riskfuel 用 AI 为蒙特利尔银行加速衍生品估值和风险计算。
+- **01-10** [Cloud Control: Production Studio Taylor James Elevates Remote Workflows With NVIDIA Technology](https://blogs.nvidia.com/blog/taylor-james-remote-work-vgpu/) — 制作公司 Taylor James 用 RTX 虚拟工作站支撑远程创作。
+- **01-11** [NVIDIA Named America’s Best Place to Work on Latest Glassdoor List](https://blogs.nvidia.com/blog/nvidia-best-place-work/) — NVIDIA 被 Glassdoor 评为 2022 年美国最佳雇主。
+- **01-12** [Elevated Entertainment: SHIELD Experience 9.0 Upgrade Rolling Out Now](https://blogs.nvidia.com/blog/shield-experience-9/) — SHIELD Experience 9.0：升级到 Android 11。
+- **01-12** [World Record-Setting DNA Sequencing Technique Helps Clinicians Rapidly Diagnose Critical Care Patients](https://blogs.nvidia.com/blog/world-record-genome-sequencing-parabricks/) — 斯坦福主导的超快基因测序方法创世界纪录，7.5 小时内诊断危重病人遗传病。
+- **01-13** [AI Startup to Take a Bite Out of Fast-Food Labor Crunch](https://blogs.nvidia.com/blog/ai-startup-fast-food-labor-crunch/) — Vistry 用 AI 自动化快餐店流程，缓解人手短缺。
+- **01-13** [GFN Thursday: ‘Fortnite’ Comes to iOS Safari and Android Through NVIDIA GeForce NOW via Closed Beta](https://blogs.nvidia.com/blog/geforce-now-fortnite-closed-beta/) — GFN Thursday：《堡垒之夜》通过 GeForce NOW 登陆 iOS Safari 和安卓（封闭测试）。
+- **01-13** [How Retailers Meet Tough Challenges Using NVIDIA AI](https://blogs.nvidia.com/blog/how-retailers-use-ai/) — 零售商如何用 NVIDIA AI 应对人力、物流和损耗挑战。
+- **01-14** [Meet the Omnivore: From Imagination to Animation, How an Omniverse Creator Makes Films Virtually](https://blogs.nvidia.com/blog/omniverse-creator-jae-solina/) — Omnivore 系列：电影人用 Omniverse 和 Blender 虚拟制作影片。
+- **01-18** [Billions Served: NVIDIA Merlin Helps Fuel Clicks for Online Giants](https://blogs.nvidia.com/blog/nvidia-merlin-helps-fuel-clicks-for-online-giants/) — Merlin 帮助互联网巨头构建推荐系统。
+- **01-19** [New NVIDIA AI Enterprise Release Lights Up Data Centers](https://blogs.nvidia.com/blog/ai-enterprise-release/) — NVIDIA AI Enterprise 新版本，让主流服务器运行现代 AI 负载。
+- **01-19** [Fusing Art and Tech: MORF Gallery CEO Scott Birnbaum on Digital Paintings, NFTs and More](https://blogs.nvidia.com/blog/morf-gallery-ceo-scott-birnbaum/) — AI Podcast：MORF Gallery CEO 谈数字绘画和 NFT。
+- **01-20** [GFN Thursday: ‘Tom Clancy’s Rainbow Six Extraction’ Charges Into GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-january-20/) — GFN Thursday：《彩虹六号：异种》登陆。
+- **01-20** [NVIDIA GPUs Enable Simulation of a Living Cell](https://blogs.nvidia.com/blog/living-cell-simulation/) — 伊利诺伊大学用 GPU 模拟一个会代谢、会生长的活细胞。
+- **01-20** [Van, Go: Pony.ai Unveils Next-Gen Robotaxi Fleet Built on NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/pony-ai-robotaxi-fleet-drive-orin/) — 小马智行发布基于 DRIVE Orin 的下一代 Robotaxi 车队。
+- **01-21** [NVIDIA Powers Future of Content and Storytelling at RealTime Conference](https://blogs.nvidia.com/blog/realtime-conference/) — RealTime 大会：Omniverse 和 RTX 助力内容和叙事。
+- **01-24** [How the Intelligent Supply Chain Broke and AI Is Fixing It](https://blogs.nvidia.com/blog/ai-supply-chain/) — 智能供应链如何被打断，AI 又如何修复它。
+- **01-24** [Meta Works with NVIDIA to Build Massive AI Research Supercomputer](https://blogs.nvidia.com/blog/meta-ai-supercomputer-dgx/) — Meta 选择 NVIDIA 技术建造 AI 研究超算 RSC。
+- **01-25** [Meet the Omnivore: Animator Lets 3D Characters Get Their Groove on With NVIDIA Omniverse and Reallusion](https://blogs.nvidia.com/blog/omniverse-creator-benny-dee/) — Omnivore 系列：尼日利亚动画师用 Omniverse 和 Reallusion 制作 MV。
+- **01-25** [Vulkan Fan? Six Reasons to Run It on NVIDIA](https://blogs.nvidia.com/blog/vulkan-nvidia/) — 在 NVIDIA 上运行 Vulkan 的六个理由（Vulkan 1.3 首日驱动支持）。
+- **01-26** [Benchmarks Show Cloud Users Can Get 3x Boost for Graphics Workloads With NVIDIA RTX Virtual Workstation](https://blogs.nvidia.com/blog/a10-rtx-virtual-workstation/) — 基准测试：A10G 与 RTX 虚拟工作站让云端图形负载提速 3 倍。
+- **01-26** [Hatch Me If You Can: Startup’s Sorting Machines Use AI to Protect Healthy Fish Eggs](https://blogs.nvidia.com/blog/jensorter-fish-egg-sorter/) — Jensorter 用 AI 分拣健康鱼卵。
+- **01-26** [UK Biobank Advances Genomics Research with NVIDIA Clara Parabricks](https://blogs.nvidia.com/blog/uk-biobank-advances-genomics-research-clara-parabricks/) — 英国生物银行为科学家提供 Clara Parabricks 加速基因组研究。
+- **01-27** [Nearly 80 Percent of Financial Firms Use AI to Improve Services, Reduce Fraud](https://blogs.nvidia.com/blog/ai-financial-services-survey/) — 调查：近 80% 的金融机构用 AI 改进服务、减少欺诈。
+- **01-27** [Let Me Upgrade You: GeForce NOW Adds Resolution Upscaling and More This GFN Thursday](https://blogs.nvidia.com/blog/geforce-now-thursday-january-27/) — GeForce NOW 更新加入分辨率放大，LG 电视支持结束测试。
+- **01-28** [How Smart Hospital Technology Can Help Cut Down on Medical Errors](https://blogs.nvidia.com/blog/smart-hospital-ai-reduces-medical-errors/) — 李飞飞谈智慧医院：用 AI 增强护理人员能力、减少医疗差错。
+- **01-31** [Train Spotting: Startup Gets on Track With AI and NVIDIA Jetson to Ensure Safety, Cost Savings for Railways](https://blogs.nvidia.com/blog/rail-vision/) — Rail Vision 用 AI 和 Jetson 为铁路做障碍物检测。
+- **01-31** [Renovations to Stream About: Taiwan Studio Showcases Architectural Designs Using Extended Reality](https://blogs.nvidia.com/blog/tcimage-cloudxr/) — 台北工作室 TCImage 用扩展现实展示室内设计。
+
+## 2 月（25 篇）
+
+- **02-01** [Support for New NVIDIA RTX 3080 Ti, 3070 Ti Studio Laptops Now Available in February Studio Driver](https://blogs.nvidia.com/blog/studio-driver-redshift-rt/) — 2 月 Studio 驱动支持 RTX 3080 Ti/3070 Ti 笔记本和 Redshift RT 渲染器。
+- **02-02** [How Audio Analytic Is Teaching Machines to Listen](https://blogs.nvidia.com/blog/ai-chris-mitchell/) — AI Podcast：Audio Analytic 教机器“听”声音。
+- **02-02** [Accelerating the Future of Live Production at IBC Show](https://blogs.nvidia.com/blog/ibc-show/) — IBC 展会：AI 和 5G 等技术加速直播制作的未来。
+- **02-03** [2 Powerful 2 Be Stopped: ‘Dying Light 2 Stay Human’ Arrives on GeForce NOW’s Second Anniversary](https://blogs.nvidia.com/blog/geforce-now-thursday-february-3/) — GeForce NOW 两周年：《消逝的光芒 2》登陆，本月 30 款新游戏。
+- **02-03** [Rain or Shine: Radar Vision Sees Through Clouds to Support Emergency Flood Relief](https://blogs.nvidia.com/blog/radar-vision-emergency-flood-support/) — 英国洪水应急团队用雷达影像穿透云层监测灾情。
+- **02-08** [Burgers, Fries and a Side of AI: Startup Offers Taste of Drive-Thru Convenience](https://blogs.nvidia.com/blog/huex-drive-thru-convenience/) — HuEx 的语音 AI 助手 AiDA 服务快餐店免下车窗口。
+- **02-08** [Meet the Omnivore: Developer Sleighs Complex Manufacturing Workflows With Digital Twin of Santa’s Workshop](https://blogs.nvidia.com/blog/omniverse-developer-michael-wagner/) — Omnivore 系列：开发者打造“圣诞老人工坊”数字孪生，展示复杂制造流程。
+- **02-09** [Startup Taps Finance Micromodels for Data Annotation Automation](https://blogs.nvidia.com/blog/encord-micro-models-data-annotation-automation-triton/) — Encord 借鉴金融“微模型”自动化最多 99% 的数据标注。
+- **02-09** [Where the Rubber Meets the Code: NVIDIA’s Sarah Tariq Turning Cars into Software-Defined Vehicles](https://blogs.nvidia.com/blog/sarah-tariq-software-defined-vehicles/) — AI Podcast：NVIDIA 的 Sarah Tariq 谈软件定义汽车。
+- **02-10** [Play PC Games on Your Phone With GeForce NOW This GFN Thursday](https://blogs.nvidia.com/blog/geforce-now-thursday-february-10/) — GFN Thursday：用手机玩 PC 游戏。
+- **02-11** [How Omniverse Enterprise Removes Obstacles to Remote 3D Collaboration](https://blogs.nvidia.com/blog/aeco-omniverse-enterprise/) — Omniverse Enterprise 如何消除远程 3D 协作的障碍（建筑工程行业）。
+- **02-14** [New Levels Unlocked: Africa’s Game Developers Reach Toward the Next Generation](https://blogs.nvidia.com/blog/african-game-developers/) — 肯尼亚 Usiku Games、加纳 Leti Arts 等非洲新一代游戏开发者。
+- **02-15** [Peak Performance: Production Studio Sets the Stage for Virtual Opening Ceremony at European Football Championship](https://blogs.nvidia.com/blog/mr-factory-virtual-production/) — MR Factory 用 RTX 和 Omniverse 为欧洲杯开幕式制作虚拟演出。
+- **02-16** [Atos Previews Energy-Efficient, AI-Augmented Hybrid Supercomputer](https://blogs.nvidia.com/blog/atos-ai-hpc-xh3000/) — Atos 预览节能的 AI 增强混合超算 BullSequana XH3000。
+- **02-16** [The Greatest Podcast Ever Recorded](https://blogs.nvidia.com/blog/exaggeration-detector-podcast/) — AI Podcast：检测科学新闻夸大的 AI。
+- **02-16** [Reimagining Modern Luxury: NVIDIA Announces Partnership with Jaguar Land Rover](https://blogs.nvidia.com/blog/nvidia-jaguar-land-rover/) — NVIDIA 与捷豹路虎合作：基于 DRIVE Hyperion 8 开发智能汽车。
+- **02-17** [Alpha Data: Company's Annotation AI Helps Models Perform Better](https://blogs.nvidia.com/blog/alpha-data-companys-annotation-ai-helps-models-perform-better/) — Alpha Data 的 GPU 自动视频标注功能提升模型表现。
+- **02-17** [Performance You Can Feel: Putting GeForce NOW RTX 3080 Membership’s Ultra-Low Latency to the Test This GFN Thursday](https://blogs.nvidia.com/blog/geforce-now-thursday-february-17/) — 实测 GeForce NOW RTX 3080 会员的超低延迟。
+- **02-17** [Bringing Novel Idea to Life, NVIDIA Artists Create Retro Writer’s Room in Omniverse With ‘The Storyteller’](https://blogs.nvidia.com/blog/omniverse-storyteller/) — NVIDIA 艺术家用 Omniverse 打造复古作家工作室场景《The Storyteller》。
+- **02-17** [What Is Edge AI and How Does It Work?](https://blogs.nvidia.com/blog/what-is-edge-ai/) — 科普：什么是边缘 AI，它如何工作。
+- **02-18** [Take the Future for a Spin at GTC 2022](https://blogs.nvidia.com/blog/autonomous-vehicles-gtc-2022/) — GTC 2022 自动驾驶议程预告。
+- **02-18** [Guinness World Record Awarded for Fastest DNA Sequencing — Just 5 Hours](https://blogs.nvidia.com/blog/guinness-world-record-fastest-dna-sequencing/) — 斯坦福团队获吉尼斯世界纪录：最快 DNA 测序，仅需 5 小时。
+- **02-22** [Talking the Talk: Retailer Uses Conversational AI to Help Call Center Agents Increase Customer Satisfaction](https://blogs.nvidia.com/blog/cp-all-conversational-ai/) — 泰国 CP All 用对话式 AI 帮呼叫中心处理大量客户来电。
+- **02-22** [How to Make the Most of GeForce NOW RTX 3080 Cloud Gaming Memberships](https://blogs.nvidia.com/blog/geforce-now-rtx-3080-explained/) — 如何充分利用 GeForce NOW RTX 3080 会员。
+- **02-23** [Meet the Omnivore: 3D Creator Makes Fine Art for Digital Era Inspired by Silk Road Masterpieces](https://blogs.nvidia.com/blog/ting-song-omniverse-creator/) — Omnivore 系列：创作者以丝绸之路古画为灵感制作数字艺术。
+
+## 3 月（49 篇）
+
+- **03-01** [From Smart Cities to Sports Committees, Learn How Intelligent Video Analytics Shapes the Future](https://blogs.nvidia.com/blog/iva-panels-gtc/) — GTC 上近 20 场智能视频分析讲座：智慧城市、体育赛事等。
+- **03-01** [What Is GauGAN? How AI Turns Your Words and Pictures Into Stunning Art](https://blogs.nvidia.com/blog/what-is-gaugan-ai-art-demo/) — 科普：什么是 GauGAN，AI 如何把文字和涂鸦变成艺术。
+- **03-02** [Beyond Be-leaf: Immersive 3D Experience Transports Audiences to Natural Worlds With Augmented Reality](https://blogs.nvidia.com/blog/rtx-cloudxr-green-planet/) — Factory 42 用 RTX 和 CloudXR 打造自然世界 AR 体验。
+- **03-02** [Podsplainer: What's a Recommender System? NVIDIA’s Even Oldridge Breaks It Down](https://blogs.nvidia.com/blog/whats-a-recommender-system-2/) — AI Podcast 科普：NVIDIA 的 Even Oldridge 解释推荐系统。
+- **03-03** [GFN Thursday Marches Forward With 27 Games Coming to GeForce NOW This Month](https://blogs.nvidia.com/blog/geforce-now-thursday-march-3/) — GFN Thursday：3 月新增 27 款游戏。
+- **03-07** [Storage Specialist Excelero Joins NVIDIA](https://blogs.nvidia.com/blog/excelero-storage-software/) — 软件定义存储公司 Excelero 加入 NVIDIA。
+- **03-08** [Climate Science Sessions at GTC Highlight How Digital Twins Powered by HPC and AI Can Help Earth](https://blogs.nvidia.com/blog/climate-science-sessions-gtc/) — GTC 气候科学讲座：HPC 和 AI 驱动的数字孪生如何帮助地球。
+- **03-09** [AI Breakthroughs From Europe, the Middle East and Africa at GTC 2022](https://blogs.nvidia.com/blog/ai-breakthroughs-emea-gtc22/) — GTC 2022 上来自欧洲、中东和非洲的 AI 突破。
+- **03-10** [GeForce NOW RTX 3080 One-Month Memberships Now Available](https://blogs.nvidia.com/blog/geforce-now-thursday-march-10/) — GeForce NOW RTX 3080 推出一个月会员。
+- **03-10** [Where to Learn About AI, Machine Learning and Deep Learning](https://blogs.nvidia.com/blog/learning-at-gtc/) — 在 GTC 学习 AI、机器学习和深度学习：200 多场入门讲座。
+- **03-10** [At the Movies: For 14th Year Running, NVIDIA Technologies Power All VFX Oscar Nominees](https://blogs.nvidia.com/blog/oscars-best-vfx-rtx/) — 连续 14 年，所有奥斯卡最佳视效提名作品都用到 NVIDIA 技术。
+- **03-10** [Light Me Up: Innovators Redefine Energy Meters for a More Efficient Grid](https://blogs.nvidia.com/blog/smart-grid-meter-startups/) — Anuranet 和 Utilidata 重新定义智能电表，提高电网效率。
+- **03-11** [How AI and Machine Learning Accelerate Product Development Workflows in Manufacturing](https://blogs.nvidia.com/blog/ai-manufacturing-product-design/) — AI 和机器学习如何加速制造业产品开发。
+- **03-15** [How AI-on-5G Opens New Opportunities for Businesses](https://blogs.nvidia.com/blog/gtc-ai-on-5g/) — AI-on-5G 为企业带来的新机会（爱立信、微软、Mavenir、富士通）。
+- **03-17** [Everyone’s a PC Gamer This GFN Thursday](https://blogs.nvidia.com/blog/geforce-now-thursday-march-17/) — GFN Thursday：云游戏让人人都是 PC 玩家。
+- **03-17** [Robust Intelligence CEO Yaron Singer on the AI Podcast](https://blogs.nvidia.com/blog/yaron-singer/) — AI Podcast：Robust Intelligence CEO 谈 AI 的鲁棒性。
+- **03-18** [Hopped Up: NVIDIA CEO, AI Leaders to Discuss Next Wave of AI at GTC](https://blogs.nvidia.com/blog/nvidia-ceo-jensen-huang-gtc/) — GTC 2022 春季预告：黄仁勋和 AI 领袖讨论下一波 AI。
+- **03-22** [Keynote Wrap-Up: Turning Data Centers into ‘AI Factories,’ NVIDIA CEO Intros Hopper Architecture, H100 GPU, New Supercomputers, Software](https://blogs.nvidia.com/blog/ai-factories-hopper-h100-nvidia-ceo-jensen-huang/) — GTC 2022 主题演讲回顾：把数据中心变成“AI 工厂”，发布 Hopper 架构和 H100。
+- **03-22** [Speed Dialer: How AT&T Rings Up New Opportunities With Data Science](https://blogs.nvidia.com/blog/att-data-science-rapids/) — AT&T 用 RAPIDS Accelerator for Apache Spark 更快处理万亿条记录。
+- **03-22** [Introducing NVIDIA DRIVE Hyperion 9: Next-Generation Platform for Software-Defined Autonomous Vehicle Fleets](https://blogs.nvidia.com/blog/drive-hyperion-9-thor/) — DRIVE Hyperion 9 发布：面向软件定义自动驾驶车队的下一代平台。
+- **03-22** [Announcing NVIDIA DRIVE Map: Scalable, Multi-Modal Mapping Engine Accelerates Deployment of Level 3 and Level 4 Autonomy](https://blogs.nvidia.com/blog/drive-map-multi-modal-mapping-engine/) — DRIVE Map 发布：多模态地图引擎，加速 L3/L4 自动驾驶部署。
+- **03-22** [NVIDIA DRIVE Continues Industry Momentum With $11 Billion Pipeline as DRIVE Orin Enters Production](https://blogs.nvidia.com/blog/drive-orin-byd-production/) — DRIVE Orin 量产，比亚迪加入，DRIVE 业务管线达 110 亿美元。
+- **03-22** [You’re Already Building Virtual Worlds, These New Technologies Will Help You Make the Next Leap](https://blogs.nvidia.com/blog/gdc-virtual-worlds/) — GDC：游戏开发者已经在构建虚拟世界，新技术帮助他们迈出下一步。
+- **03-22** [NVIDIA Omniverse Upgrade Delivers Extraordinary Benefits to 3D Content Creators](https://blogs.nvidia.com/blog/gtc-omniverse-create-view-machinima-update/) — Omniverse 升级：Create、View、Machinima 等应用更新。
+- **03-22** [At GTC: NVIDIA RTX Professional Laptop GPUs Debut, New NVIDIA Studio Laptops, a Massive Omniverse Upgrade and NVIDIA Canvas Update](https://blogs.nvidia.com/blog/gtc-rtx-studio-updates/) — GTC：RTX 专业笔记本 GPU、新 Studio 笔记本、Omniverse 大升级和 Canvas 更新。
+- **03-22** [H100 Transformer Engine Supercharges AI Training, Delivering Up to 6x Higher Performance Without Losing Accuracy](https://blogs.nvidia.com/blog/h100-transformer-engine/) — H100 的 Transformer Engine 让 AI 训练提速最高 6 倍而不损精度。
+- **03-22** [NVIDIA Unveils Onramp to Hybrid Quantum Computing](https://blogs.nvidia.com/blog/hybrid-quantum-computing-ecosystem/) — NVIDIA 推出通往混合量子计算的入口：cuQuantum 生态扩展，共建未来量子编程模型。
+- **03-22** [Driving on Air: Lucid Group Builds Intelligent EVs on NVIDIA DRIVE](https://blogs.nvidia.com/blog/lucid-motors-intelligent-evs-nvidia-drive/) — Lucid 基于 DRIVE Hyperion 打造可持续 OTA 升级的智能电动车。
+- **03-22** [NVIDIA Maxine Reinvents Real-Time Communication With AI](https://blogs.nvidia.com/blog/maxine-reinvents-communication-ai/) — GTC：Maxine 新增声学回声消除和 AI 音频上采样，重塑实时通信。
+- **03-22** [Getting People Talking: Microsoft Improves AI Quality and Efficiency of Translator Using NVIDIA Triton](https://blogs.nvidia.com/blog/microsoft-translator-triton-inference/) — 微软翻译借助 Azure 和 Triton 在生产中部署大型 Transformer 模型。
+- **03-22** [NVIDIA Hopper GPU Architecture Accelerates Dynamic Programming Up to 40x Using New DPX Instructions](https://blogs.nvidia.com/blog/nvidia-hopper-accelerates-dynamic-programming-using-dpx-instructions/) — Hopper 的 DPX 指令把动态规划算法加速最高 40 倍。
+- **03-22** [NVIDIA Unveils Isaac Nova Orin to Accelerate Development of Autonomous Mobile Robots](https://blogs.nvidia.com/blog/nvidia-isaac-nova-orin-amrs/) — Isaac Nova Orin：加速自主移动机器人开发的计算与传感器参考平台。
+- **03-22** [NVIDIA Omniverse Ecosystem Expands 10x, Amid New Features and Services for Developers, Enterprises and Creators](https://blogs.nvidia.com/blog/omniverse-ecosystem-expands/) — Omniverse 生态扩大 10 倍，面向开发者、企业和创作者推出新功能和服务。
+- **03-22** [New NVIDIA RTX GPUs Tackle Demanding Professional Workflows and Hybrid Work, Enabling Creation From Anywhere](https://blogs.nvidia.com/blog/rtx-tackle-pro-workflows/) — 七款新的 Ampere 架构 RTX 专业 GPU（笔记本和桌面），支持混合办公。
+- **03-22** [Siemens Gamesa Taps NVIDIA Digital Twin Platform for Scientific Computing to Accelerate Clean Energy Transition](https://blogs.nvidia.com/blog/siemens-gamesa-wind-farms-digital-twins/) — 西门子歌美飒用 PhysicsNeMo 和 Omniverse 模拟风电场，提速最高 4,000 倍。
+- **03-22** [First Wave of Startups Harnesses UK’s Most Powerful Supercomputer to Power Digital Biology Breakthroughs](https://blogs.nvidia.com/blog/startups-harness-cambridge-1-supercomputer/) — 首批四家英国初创公司使用 Cambridge-1 超算推进数字生物学。
+- **03-22** [Unlimited Data, Unlimited Possibilities: UF Health and NVIDIA Build World's Largest Clinical Language Generator](https://blogs.nvidia.com/blog/uf-health-syngatortron-ai-synthetic-clinical-data/) — 佛罗里达大学健康中心与 NVIDIA 构建全球最大的临床语言生成模型，生成合成临床数据。
+- **03-23** [NVIDIA Showcases Novel AI Tools in DRIVE Sim to Advance Autonomous Vehicle Development](https://blogs.nvidia.com/blog/drive-sim-omniverse-neural-ai-digital-twin/) — DRIVE Sim 新 AI 工具：用 Omniverse 重建并修改真实驾驶场景。
+- **03-23** [NVIDIA Inception Introduces New and Updated Benefits for Startup Members to Accelerate Computing](https://blogs.nvidia.com/blog/inception-expands-beyond-10k-with-omniverse-climate-startups/) — Inception 为初创成员推出新的和更新的权益。
+- **03-23** [What Is Path Tracing?](https://blogs.nvidia.com/blog/what-is-path-tracing/) — 科普：什么是路径追踪。
+- **03-24** [Orchestrated to Perfection: NVIDIA Data Center Grooves to Tune of Millionfold Speedups](https://blogs.nvidia.com/blog/data-center-millionfold-speedups-orchestrated-to-perfection/) — GTC 数据中心技术展示：迈向百万倍加速。
+- **03-24** [Take Control This GFN Thursday With New Stratus+ Controller From SteelSeries](https://blogs.nvidia.com/blog/geforce-now-thursday-march-24/) — GFN Thursday：赛睿 Stratus+ 手柄、《堡垒之夜》新赛季等。
+- **03-25** [NVIDIA Research Turns 2D Photos Into 3D Scenes in the Blink of an AI](https://blogs.nvidia.com/blog/instant-nerf-research-3d-ai/) — Instant NeRF：几秒内从 2D 照片学出高分辨率 3D 场景。
+- **03-25** [What Is a Transformer Model?](https://blogs.nvidia.com/blog/what-is-a-transformer-model/) — 科普：什么是 Transformer 模型（注意力/自注意力机制）。
+- **03-28** [NVIDIA CloudXR Availability Expands Through Cloud Service Providers in NVIDIA Partner Network](https://blogs.nvidia.com/blog/cloudxr-availability-npn/) — CloudXR 通过 NVIDIA 合作伙伴网络中的云服务商分发。
+- **03-29** [Teens Develop Handwriting-Recognition AI for Detecting Parkinson’s Disease](https://blogs.nvidia.com/blog/handwriting-recognition-ai-parkinsons-disease/) — 青少年开发手写识别 AI 检测帕金森病。
+- **03-29** [Latest ‘I AM AI’ Video Features Four-Legged Robots, Smart Cell Analysis, Tumor-Tracking Tech and More](https://blogs.nvidia.com/blog/i-am-ai-gtc/) — 最新《I AM AI》视频：四足机器人、细胞分析、肿瘤追踪等，旁白和配乐由 AI 生成。
+- **03-30** [Polestar’s Dennis Nobelius on the Sustainable Performance Brand’s Plans](https://blogs.nvidia.com/blog/polestar/) — AI Podcast：极星的 Dennis Nobelius 谈可持续高性能品牌规划。
+- **03-31** [An A-peel-ing GFN Thursday Sprouts 20+ New Games Coming to GeForce NOW in April](https://blogs.nvidia.com/blog/geforce-now-thursday-march-31/) — GFN Thursday：4 月新增 20 多款游戏。
+
+## 4 月（23 篇）
+
+- **04-04** [Here’s What Healthcare AI, Medical Device Companies Announced at GTC](https://blogs.nvidia.com/blog/healthcare-ai-medical-device-companies-gtc/) — GTC 上医疗 AI 和医疗器械公司发布的新成果汇总。
+- **04-04** [Meet the Omnivore: Videographer Makes Digital Walls, Virtual Homes Pop With NVIDIA Omniverse](https://blogs.nvidia.com/blog/pekka-varis-omniverse-creator/) — Omnivore 系列：赫尔辛基摄像师用 Omniverse 打造数字画廊和虚拟住宅。
+- **04-05** [Green Teams Achieve the Dream: NVIDIA Announces NPN Americas Partners of the Year](https://blogs.nvidia.com/blog/americas-npn-award-winners-2021/) — NVIDIA 公布美洲合作伙伴网络年度伙伴，新增“新星”类别。
+- **04-05** [Unreal Engine and NVIDIA: From One Generation to the Next](https://blogs.nvidia.com/blog/unreal-engine-5/) — Unreal Engine 与 NVIDIA：从 UE4 到 UE5 的合作。
+- **04-06** [NVIDIA Orin Leaps Ahead in Edge AI, Boosting Leadership in MLPerf Tests](https://blogs.nvidia.com/blog/mlperf-edge-ai-inference-orin/) — MLPerf：Jetson AGX Orin 在边缘 AI 推理中大幅领先。
+- **04-06** [One Click to the Cloud: NVIDIA, Google Cloud Help Enterprises Build AI Faster](https://blogs.nvidia.com/blog/ngc-google-cloud-jupyter-notebooks/) — NVIDIA 与 Google Cloud 打通数据科学工具与云算力（NGC 一键部署）。
+- **04-06** [Fast and Luxurious: The Intelligent NIO ET7 EV Built on NVIDIA DRIVE Orin Arrives](https://blogs.nvidia.com/blog/nio-et7-drive-orin-arrives/) — 蔚来 ET7 交付：首款搭载基于 DRIVE Orin 的 Adam 超算的车型。
+- **04-07** [Try This Out: GFN Thursday Delivers Instant-Play Game Demos on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-april-7/) — GFN Thursday：可即点即玩的游戏试玩版。
+- **04-08** [Rock On: Scientists Use AI to Improve Sequestering Carbon Underground](https://blogs.nvidia.com/blog/ai-improves-carbon-sequestration/) — 科学家用 AI 加速碳捕集与封存仿真。
+- **04-13** [MLCommons’ David Kanter, NVIDIA’s Daniel Galvez on Improving AI With Publicly Accessible Datasets](https://blogs.nvidia.com/blog/mlcommons/) — AI Podcast：MLCommons 的 David Kanter 与 NVIDIA 的 Daniel Galvez 谈公开数据集。
+- **04-14** [GFN Thursday Gears Up With More Electronic Arts Games on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-april-14/) — GFN Thursday：《极品飞车：热度》等更多 EA 游戏上线。
+- **04-15** [Researchers Use Deep Learning to Bring Color to Night Vision](https://blogs.nvidia.com/blog/color-night-vision/) — 科学家用 GPU 深度学习为夜视图像还原色彩。
+- **04-18** [Through the Times: 5 Waves of AI Computing](https://blogs.nvidia.com/blog/five-waves-ai-computing/) — AI 计算的五次浪潮：AI 大爆炸、云服务、企业 AI、边缘 AI 和自主系统。
+- **04-19** [Welcome ‘In the NVIDIA Studio’: A Weekly Celebration of Extraordinary Artists, Their Inspiring Art and Innovative Techniques](https://blogs.nvidia.com/blog/in-the-nvidia-studio/) — 新的每周栏目“In the NVIDIA Studio”上线，介绍创作者和他们的作品。
+- **04-21** [GFN Thursday Is Fit for the Gods: ‘God of War’ Arrives on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-april-21/) — GFN Thursday：《战神》登陆 GeForce NOW。
+- **04-21** [Tooth Tech: AI Takes Bite Out of Dental Slide Misses by Assisting Doctors](https://blogs.nvidia.com/blog/tooth-tech-ai-takes-bite-out-of-dental-slide-misses-by-assisting-doctors/) — Pearl 用 AI 辅助牙医读片，减少漏诊。
+- **04-22** [By Land, Sea and Space: How 5 Startups Are Using AI to Help Save the Planet](https://blogs.nvidia.com/blog/earth-day-5-inception-ai-startups/) — 地球日：五家用 AI 保护环境的初创公司。
+- **04-25** [Let Me Shoyu How It’s Done: Creating the NVIDIA Omniverse Ramen Shop](https://blogs.nvidia.com/blog/making-of-omniverse-ramen-shop/) — 20 多位艺术家在 Omniverse 中协作打造虚拟拉面店。
+- **04-26** [In the NVIDIA Studio: April Driver Launches Alongside New NVIDIA Studio Laptops and Featured 3D Artist](https://blogs.nvidia.com/blog/in-the-nvidia-studio-april-26/) — In the NVIDIA Studio：4 月驱动和新 Studio 笔记本，3D 环境艺术家用 Omniverse 重现童年记忆。
+- **04-27** [Answers Blowing in the Wind: HPC Software Gives Renewable Energy a Lift](https://blogs.nvidia.com/blog/hpc-software-renewable-energy/) — GPU 上的风电场精细仿真为英国公司带来机会。
+- **04-27** [What Is Conversational AI? ZeroShot Bot CEO Jason Mars Explains](https://blogs.nvidia.com/blog/what-is-conversational-ai-jason-mars/) — AI Podcast：Zero Shot Bot CEO 解释对话式 AI。
+- **04-28** [How DNEG Helped Win Another Visual-Effects Oscar by Bringing ‘Dune’ to Life With NVIDIA RTX](https://blogs.nvidia.com/blog/dune-dneg-rtx/) — DNEG 借 RTX 为《沙丘》制作视效，再获奥斯卡最佳视效奖。
+- **04-28** [Your Odyssey Awaits: Stream ‘Lost Ark’ to Nearly Any Device This GFN Thursday](https://blogs.nvidia.com/blog/geforce-now-thursday-april-28/) — GFN Thursday：《失落的方舟》上线，客户端原生支持苹果 M1。
+
+## 5 月（36 篇）
+
+- **05-02** [Meet the Omnivore: 3D Artist Creates Towering Work With NVIDIA Omniverse](https://blogs.nvidia.com/blog/edward-mcevenue-omniverse-creator/) — Omnivore 系列：多伦多艺术家用 Omniverse 重建纽约。
+- **05-02** [Mown Away: Startup Rolls Out Autonomous Lawnmower With Cutting-Edge Tech](https://blogs.nvidia.com/blog/scythe-autonomous-lawnmower/) — 初创公司 Scythe 推出自主割草机。
+- **05-03** [‘In the NVIDIA Studio’ Welcomes Concept Designer Yangtian Li](https://blogs.nvidia.com/blog/in-the-nvidia-studio-may-03/) — In the NVIDIA Studio：概念设计师李阳天的《蛇巫》。
+- **05-04** [Setting AIs on SIGGRAPH: Top Academic Researchers Collaborate With NVIDIA to Tackle Graphics’ Greatest Challenges](https://blogs.nvidia.com/blog/siggraph-ai-graphics-research-collaboration/) — NVIDIA 与顶尖学者合作，在 SIGGRAPH 发表创纪录的 16 篇论文。
+- **05-05** [GFN Thursday Caught in 4K: 27 Games Arriving on GeForce NOW in May, Alongside 4K Streaming to PC and Mac Apps](https://blogs.nvidia.com/blog/geforce-now-thursday-may-05/) — GFN Thursday：PC 和 Mac 应用支持 4K 串流，5 月新增 27 款游戏。
+- **05-05** [Driver’s Ed: How Waabi Uses AI, Simulation to Teach Autonomous Vehicles to Drive](https://blogs.nvidia.com/blog/waabi-ai-simulation/) — Waabi 如何用 AI 和仿真教自动驾驶汽车开车。
+- **05-09** [More Freedom on the Freeway: AI Lifts Malaysia’s Toll Barriers](https://blogs.nvidia.com/blog/ai-malaysia-highways/) — Tapway 的计算机视觉系统让马来西亚高速公路无需停车收费。
+- **05-10** [Creator Karen X. Cheng Brings Keen AI for Design ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-may-10/) — In the NVIDIA Studio：创意总监 Karen X. Cheng 用神经网络加速创作。
+- **05-10** [Behind the Scenes of Virtual Streams: Explore Three Biggest Trends in XR](https://blogs.nvidia.com/blog/xr-trends/) — 扩展现实的三大趋势。
+- **05-12** [Urban Jungle: AI-Generated Endangered Species Mix With Times Square’s Nightlife](https://blogs.nvidia.com/blog/ai-art-times-square-endangered-species/) — AI 生成的濒危物种艺术作品登上时代广场广告牌。
+- **05-12** [GFN Thursday Gets Groovy As ‘Evil Dead: The Game’ Marks 1,300 Games on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-may-12/) — GFN Thursday：《鬼玩人》上线，GeForce NOW 游戏库达 1,300 款。
+- **05-13** [Broom, Broom: WeRide Revs Up Self-Driving Street Sweepers Powered by NVIDIA](https://blogs.nvidia.com/blog/weride-autonomous-street-sweepers/) — 文远知行基于 NVIDIA 的自动驾驶环卫车开始公开试运营。
+- **05-16** [Advancing AI in Robotics, NVIDIA Presents Research Breakthroughs at ICRA](https://blogs.nvidia.com/blog/robotics-research-development-icra/) — NVIDIA 在 ICRA 展示机器人操作等研究成果。
+- **05-17** [4 Ways NVIDIA Is Accelerating Scientific Discovery at ISC](https://blogs.nvidia.com/blog/accelerating-scientific-discovery-at-isc-2022/) — ISC 2022：NVIDIA 加速科学发现的四种方式。
+- **05-17** [AI on the Ball: Startup Shoots Computer Vision to the Soccer Pitch](https://blogs.nvidia.com/blog/ai-soccer-track160/) — Track160 用计算机视觉让足球数据分析平民化。
+- **05-17** [Concept Artist Pablo Muñoz Gómez Enlivens Fantasy Creatures ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-may-17/) — In the NVIDIA Studio：概念艺术家创作奇幻生物。
+- **05-17** [Mission Made Possible: Real-Time Rendering Helps Studio Create Cinematic Battle Between Characters From ‘Diablo Immortal’](https://blogs.nvidia.com/blog/rtx-rendering-diablo-immortal/) — Impossible Objects 用 RTX 实时渲染制作《暗黑破坏神：不朽》角色大战短片。
+- **05-18** [AI, Virtual Production and Next-Gen Infrastructure Drive Latest Innovations in Broadcast](https://blogs.nvidia.com/blog/nab-show-broadcast/) — NAB 2022：AI、虚拟制作和新一代基础设施推动广播创新。
+- **05-19** [‘Fortnite’ Arrives This GFN Thursday With GeForce Performance You Can Touch](https://blogs.nvidia.com/blog/geforce-now-thursday-may-19/) — GFN Thursday：《堡垒之夜》触屏版向所有 GeForce NOW 会员开放。
+- **05-20** [From Cloud to Car: How NIO Develops Intelligent Vehicles on NVIDIA A100](https://blogs.nvidia.com/blog/nio-develops-nvidia-hgx/) — 蔚来用 A100 建设数据中心，开发智能汽车。
+- **05-23** [Energy Grids Plug into AI for a Brighter, Cleaner Future](https://blogs.nvidia.com/blog/ai-energy-grids/) — 从发电到智能电表，电网拥抱机器学习。
+- **05-24** [NVIDIA Partners Announce Wave of New Jetson AGX Orin Servers and Appliances at COMPUTEX](https://blogs.nvidia.com/blog/computex-jetson-orin-agx/) — COMPUTEX：30 多家伙伴发布首批 Jetson AGX Orin 服务器和设备。
+- **05-24** [NVIDIA Brings Data Center, Robotics, Gaming, Content Creation Innovations to COMPUTEX](https://blogs.nvidia.com/blog/computex/) — COMPUTEX 2022：数据中心、机器人、游戏和内容创作新品。
+- **05-24** [Master of Arts: NVIDIA RTX GPUs Accelerate Creative Ecosystems, Delivering Unmatched AI and Ray-Tracing Performance](https://blogs.nvidia.com/blog/in-the-nvidia-studio-may-23/) — Studio 平台新增 AI 功能、Omniverse 更新、5 月驱动和新笔记本。
+- **05-24** [NVIDIA Adds Liquid-Cooled GPUs in Support of Sustainable, Efficient Computing](https://blogs.nvidia.com/blog/liquid-cooled-gpus-computex/) — NVIDIA 推出液冷 GPU（A100 PCIe 液冷版），支持可持续计算。
+- **05-26** [A Devotion to Emotion: Hume AI’s Alan Cowen on the Intersection of AI and Empathy](https://blogs.nvidia.com/blog/alan-cowen/) — AI Podcast：Hume AI 的 Alan Cowen 谈 AI 与共情。
+- **05-26** [Ready, Set, Game: GFN Thursday Brings 10 New Titles to GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-may-26/) — GFN Thursday：育碧《滚轴冠军》等 10 款新游戏。
+- **05-26** [Deciphering the Future: HPE Switches on AI Supercomputer in France](https://blogs.nvidia.com/blog/hpe-ai-supercomputer-france/) — HPE 在法国格勒诺布尔启用与 NVIDIA 合作的 AI 超算 Champollion。
+- **05-30** [The Man With 100,000 Brains: AI’s Big Donation to Science](https://blogs.nvidia.com/blog/ai-brain-images-kcl/) — 伦敦国王学院用 Cambridge-1 和 MONAI 生成 10 万张合成脑部影像，捐给科学界。
+- **05-30** [HPC Researchers Seed the Future of In-Network Computing With NVIDIA DPUs](https://blogs.nvidia.com/blog/bluefield-dpus-hpc-isc2022/) — 全球超算中心用 BlueField DPU 探索网内计算。
+- **05-30** [Hyperscale Digital Twins to Give Us "Amazing Superpowers," NVIDIA Exec Says at ISC 2022](https://blogs.nvidia.com/blog/isc-digital-twins/) — ISC 2022：NVIDIA 高管称超大规模数字孪生将带来“惊人超能力”。
+- **05-30** [The Road to the Hybrid Quantum/HPC Data Center Starts Here](https://blogs.nvidia.com/blog/quantum-computing-hpc-isc2022/) — 用 cuQuantum 等工具迈向量子与 HPC 混合数据中心。
+- **05-30** [NVIDIA Accelerates AI, Digital Twins, Quantum Computing and Edge HPC at ISC 2022](https://blogs.nvidia.com/blog/special-address-isc-2022-hpc/) — ISC 2022 特别演讲：AI、数字孪生、量子计算和边缘 HPC。
+- **05-30** [Scientists Building Digital Twins in NVIDIA Omniverse to Accelerate Clean Energy Research](https://blogs.nvidia.com/blog/ukaea-digital-twins-omniverse/) — 英国原子能管理局在 Omniverse 中构建聚变电站数字孪生。
+- **05-31** [The Closer: Machine Learning Helps Banks, Buyers Finalize Real Estate Transactions](https://blogs.nvidia.com/blog/doma-real-estate-technology/) — Doma 用机器学习加快房产交易过户。
+- **05-31** [Fantastical 3D Creatures Roar to Life ‘In the NVIDIA Studio’ With Artist Massimo Righi](https://blogs.nvidia.com/blog/in-the-nvidia-studio-may-31/) — In the NVIDIA Studio：艺术家 Massimo Righi 创作 3D 奇幻生物。
+
+## 6 月（39 篇）
+
+- **06-01** [Solving the World’s Biggest Challenges, Together](https://blogs.nvidia.com/blog/nvidia-story/) — NVIDIA 的使命：与大家一起解决世界最大的挑战。
+- **06-02** [NVIDIA to Discuss AI-Driven Robotics in Manufacturing and Logistics at Automate Conference](https://blogs.nvidia.com/blog/automate-omniverse-isaac-jetson-orin-agx/) — Automate 大会：制造和物流中的 AI 机器人。
+- **06-02** [GFN Thursday Jumps Into June With 25 New Games Coming This Month](https://blogs.nvidia.com/blog/geforce-now-thursday-june-2/) — GFN Thursday：6 月新增 25 款游戏。
+- **06-06** [Vision in the Making: Andrew Ng’s Startup Automates Factory Inspection](https://blogs.nvidia.com/blog/andrew-ng-ai-factory-landing/) — 吴恩达的 Landing AI 用以数据为中心的 AI 自动化工厂检测。
+- **06-07** [Festo Develops With Isaac Sim to Drive Its Industrial Automation](https://blogs.nvidia.com/blog/festo-isaac-sim-industrial-automation/) — 费斯托用 Isaac Sim 开发工业自动化。
+- **06-07** [Feel the Need … for Speed as ‘Top Goose’ Debuts In the NVIDIA Studio](https://blogs.nvidia.com/blog/in-the-nvidia-studio-june-07/) — In the NVIDIA Studio：用 Omniverse 制作的短片《Top Goose》首映。
+- **06-07** [NVIDIA Blog: What Is Zero Trust?](https://blogs.nvidia.com/blog/what-is-zero-trust/) — 科普：什么是零信任安全。
+- **06-08** [Stunning Insights from James Webb Space Telescope Are Coming, Thanks to GPU-Powered Deep Learning](https://blogs.nvidia.com/blog/deep-learning-james-webb-space-telescope/) — GPU 深度学习将帮助解读詹姆斯·韦伯太空望远镜的数据。
+- **06-09** [Out of This World: ‘Mass Effect Legendary Edition’ and ‘It Takes Two’ Lead GFN Thursday Updates](https://blogs.nvidia.com/blog/geforce-now-thursday-june-9/) — GFN Thursday：《质量效应：传奇版》《双人成行》上线。
+- **06-10** [From Code to Clinic, Smart Hospital Tech Boosts Efficiency, Sustainability in Medicine](https://blogs.nvidia.com/blog/smart-hospital-tech-university-essen/) — NVIDIA 与欧洲临床机构合作，用智慧医院技术提高效率和可持续性。
+- **06-13** [Powered Up: 5G and VR Accelerate Vehicle Battery Design](https://blogs.nvidia.com/blog/5g-vr-vehicle-battery-design/) — 英国 Hyperbat 用 5G、VR 和边缘计算加速电池设计。
+- **06-14** [The Data Center’s Traffic Cop: AI Clears Digital Gridlock](https://blogs.nvidia.com/blog/ai-network-congestion-control/) — NVIDIA 研究的 AI 模型可疏通计算机网络拥塞。
+- **06-14** [3D Environment Artist Jacinta Vu Sets the Scene 'In the NVIDIA Studio'](https://blogs.nvidia.com/blog/in-the-nvidia-studio-june-14/) — In the NVIDIA Studio：3D 环境艺术家 Jacinta Vu。
+- **06-14** [A Breakthrough Preview: JIDU Auto Debuts Intelligent Robo-01 Concept Vehicle, Powered by NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/jidu-robo-01-concept-vehicle-drive-orin/) — 集度汽车发布基于 DRIVE Orin 的 ROBO-01 概念车。
+- **06-15** [All-In-One Financial Services? Vietnam’s MoMo Has a Super-App for That](https://blogs.nvidia.com/blog/momo-app-financial-service/) — 越南 MoMo 的金融超级应用。
+- **06-16** [Get Your Wish: Genshin Impact Coming to GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-june-16/) — GFN Thursday：《原神》6 月 23 日登陆 GeForce NOW。
+- **06-16** [Smart Utility Vehicle: NIO ES7 Redefines Category with Intelligent, Versatile EV Powered by NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/nio-es7-intelligent-ev-drive-orin/) — 蔚来 ES7 搭载基于 DRIVE Orin 的 Adam 超算。
+- **06-16** [AI for Personalized Health: Startup Advances Precision Medicine for COVID-19, Chronic Diseases](https://blogs.nvidia.com/blog/precisionlife/) — 英国 PrecisionLife 用 AI 数据分析推进新冠和慢病的精准医疗。
+- **06-20** [The King’s Swedish: AI Rewrites the Book in Scandinavia](https://blogs.nvidia.com/blog/ai-sweden-nlp/) — 瑞典联盟用 NeMo Megatron 开发瑞典语大模型。
+- **06-21** [NVIDIA Accelerates Open Data Center Innovation](https://blogs.nvidia.com/blog/bluefield-doca-dpu-open-data-center/) — NVIDIA 成为 Linux 基金会开放可编程基础设施（OPI）项目创始成员。
+- **06-21** [3D Artist Jae Solina Goes Cyberpunk This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-june-21/) — In the NVIDIA Studio：Jae Solina 的赛博朋克作品。
+- **06-21** [AI in the Big Easy: NVIDIA Research Lets Content Creators Improvise With 3D Objects](https://blogs.nvidia.com/blog/inverse-rendering-3d-research-cvpr/) — CVPR：3D MoMa 逆渲染管线把照片变成可编辑 3D 物体。
+- **06-21** [NVIDIA Joins Forum to Help Lay the Foundation of the Metaverse](https://blogs.nvidia.com/blog/metaverse-standards-forum/) — NVIDIA 加入元宇宙标准论坛。
+- **06-22** [Meet the Omnivore: Director of Photography Revs Up NVIDIA Omniverse to Create Sleek Car Demo](https://blogs.nvidia.com/blog/brett-danton-omniverse-creator/) — Omnivore 系列：摄影指导用 Omniverse 制作汽车广告中“不可能的镜头”。
+- **06-22** [Artem Cherkasov and Olexandr Isayev on Democratizing Drug Discovery With NVIDIA GPUs](https://blogs.nvidia.com/blog/democratizing-drug-discovery/) — AI Podcast：用 GPU 让药物发现平民化。
+- **06-22** [Latest NVIDIA RTX Mobile Workstations Power Visual Computing Anywhere](https://blogs.nvidia.com/blog/rtx-mobile-workstations/) — 最新 RTX 移动工作站。
+- **06-23** [How AI Can Elevate Viewer Experiences in Broadcast](https://blogs.nvidia.com/blog/ai-mtv-valossa/) — AI 如何提升广播观众体验（Valossa 案例）。
+- **06-23** [Making an Impact: GFN Thursday Transforms Macs Into GeForce Gaming PCs](https://blogs.nvidia.com/blog/geforce-now-thursday-june-23/) — GFN Thursday：《原神》上线，Mac 变身 GeForce 游戏 PC。
+- **06-23** [AI Software Pioneers From the Edge to the Cloud Join NVIDIA at HPE Discover](https://blogs.nvidia.com/blog/hpe-discover-ai-pavilion/) — HPE Discover：NVIDIA AI 软件合作伙伴展示从边缘到云的方案。
+- **06-23** [Family Style: Li Auto L9 Brings Top-Line Luxury and Intelligence to Full-Size SUV With NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/li-auto-l9-luxury-intelligence-drive-orin/) — 理想 L9 搭载 DRIVE Orin。
+- **06-24** [Finding NeMo: Sensory Taps NVIDIA AI for Voice and Vision Applications](https://blogs.nvidia.com/blog/sensory-nvidia-ai-triton-nemo/) — Sensory 用 Triton 和 NeMo 开发语音和视觉应用。
+- **06-24** [UN Satellite Centre Works With NVIDIA to Boost Sustainable Development Goals](https://blogs.nvidia.com/blog/un-satellite-centre-boosts-sustainable-development-goals/) — 联合国卫星中心与 NVIDIA 合作加速气候灾害管理。
+- **06-28** [NVIDIA Teams With HPE to Take AI From Edge to Cloud](https://blogs.nvidia.com/blog/hpe-greenlake-edge-to-cloud/) — NVIDIA AI Enterprise 上架 HPE GreenLake。
+- **06-28** [Detect to Protect: Taiwan Hospital Deploys Real-Time AI Risk Prediction for Kidney Patients](https://blogs.nvidia.com/blog/kidney-dialysis-heart-failure-risk-ai/) — 台湾医院部署实时 AI 预测透析病人的心血管风险。
+- **06-29** [NVIDIA Studio Driver Elevates Creative Workflows in Blender 3.2, BorisFX Sapphire and Topaz Denoise AI](https://blogs.nvidia.com/blog/in-the-nvidia-studio-june-29/) — Studio 驱动提升 Blender 3.2 等应用性能。
+- **06-29** [NVIDIA, Partners Show Leading AI Performance and Versatility in MLPerf](https://blogs.nvidia.com/blog/nvidia-partners-ai-mlperf/) — MLPerf 训练：NVIDIA 与伙伴保持整体最佳性能和最多提交。
+- **06-29** [The Metaverse Goes Industrial: Siemens, NVIDIA Extend Partnership to Bring Digital Twins Within Easy Reach](https://blogs.nvidia.com/blog/siemens-nvidia-industrial-metaverse/) — 西门子与 NVIDIA 扩大合作，把工业元宇宙和数字孪生带给更多企业。
+- **06-30** [Three Wheeling: Startup Faction Develops Affordable Tri-Wheel AVs on NVIDIA DRIVE](https://blogs.nvidia.com/blog/faction-affordable-avs-drive/) — Faction 在 DRIVE 上开发低成本三轮自动驾驶配送车。
+- **06-30** [NVIDIA Blog: GeForce NOW Streams to Samsung TVs](https://blogs.nvidia.com/blog/geforce-now-thursday-june-30/) — GeForce NOW 登陆三星电视（Samsung Gaming Hub）。
+
+## 7 月（27 篇）
+
+- **07-05** [NVIDIA A10-Powered Instances From Azure Deliver Accelerated Graphics and Computing in the Cloud](https://blogs.nvidia.com/blog/a10-azure-instances/) — Azure 推出 A10 实例。
+- **07-05** [Computer Graphics Artist Xueguo Yang Shares Fractal Art Series This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-july-05/) — In the NVIDIA Studio：杨学国的分形艺术系列。
+- **07-07** [Mission-Driven: Takeaways From Our Corporate Responsibility Report](https://blogs.nvidia.com/blog/corporate-responsibility-report-2/) — NVIDIA 企业社会责任报告要点。
+- **07-07** [GFN Thursday Brings New Games to GeForce NOW for the Perfect Summer Playlist](https://blogs.nvidia.com/blog/geforce-now-thursday-july-7/) — GFN Thursday：夏季新游戏。
+- **07-07** [Wordle for AI: Santiago Valderrama on Getting Smarter on Machine Learning](https://blogs.nvidia.com/blog/santiago-valderrama-bnomial/) — AI Podcast：Santiago Valderrama 谈每日机器学习问答。
+- **07-08** [No Fueling Around: Designers Collaborate in Extended Reality on Porsche Electric Race Car](https://blogs.nvidia.com/blog/porsche-cloudxr-demo/) — 设计师借 CloudXR 在扩展现实中协作设计保时捷电动赛车。
+- **07-11** [Windfall: Omniverse Accelerates Turning Wind Power Into Clean Hydrogen Fuel](https://blogs.nvidia.com/blog/gigastack-renewable-hydrogen-fuel/) — Omniverse 助力把风电转化为清洁氢燃料的项目。
+- **07-11** [AI on the Sky: Stunning New Images From James Webb Space Telescope to Be Analyzed by AI](https://blogs.nvidia.com/blog/james-webb-first-images/) — 韦伯望远镜首批彩色图像发布，AI 将参与分析。
+- **07-12** [Grand Entrance: Human Horizons Unveils Smart GT Built on NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/human-horizons-smart-gt-drive-orin/) — 高合 HiPhi Z 搭载 DRIVE Orin。
+- **07-12** [Sequences That Stun: Visual Effects Artist Surfaced Studio Arrives ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-july-12/) — In the NVIDIA Studio：视效艺术家 Surfaced Studio。
+- **07-12** [Merge Ahead: Researcher Takes Software Bridge to Quantum Computing](https://blogs.nvidia.com/blog/quantum-qoda-julich/) — 于利希研究中心研究者用 QODA（今 CUDA-Q）连接经典与量子计算。
+- **07-14** [Action on Repeat: GFN Thursday Brings Loopmancer With RTX ON to the Cloud](https://blogs.nvidia.com/blog/geforce-now-thursday-july-14/) — GFN Thursday：支持光追的《Loopmancer》上线。
+- **07-15** [Meet the Omnivore: Animator Entertains and Explains With NVIDIA Omniverse](https://blogs.nvidia.com/blog/marko-matosevic-omniverse-animator/) — Omnivore 系列：动画师用 Omniverse 把爸爸群里的笑话做成动画。
+- **07-18** [Living on the Edge: New Features for NVIDIA Fleet Command Deliver All-in-One Edge AI Management, Maintenance for Enterprises](https://blogs.nvidia.com/blog/fleet-command-all-in-one-edge-ai-management/) — Fleet Command 新功能：远程管理、MIG 等一体化边缘 AI 运维。
+- **07-18** [CORSAIR Integrates NVIDIA Broadcast’s Audio, Video AI Features in iCUE and Elgato Software This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-july-18/) — 海盗船在 iCUE 和 Elgato 软件中集成 NVIDIA Broadcast 的 AI 音视频功能。
+- **07-20** [Lucid Motors' Mike Bell on Software-Defined Innovation for the Luxury EV Brand](https://blogs.nvidia.com/blog/lucid-motors-podcast/) — AI Podcast：Lucid 的 Mike Bell 谈软件定义的豪华电动车。
+- **07-21** [Get Battle Ready With New GeForce NOW Fortnite Reward](https://blogs.nvidia.com/blog/geforce-now-thursday-july-21/) — GeForce NOW《堡垒之夜》新奖励，安卓设备支持 120 FPS。
+- **07-21** [Shifting Into High Gear: Lunit, Maker of FDA-Cleared AI for Cancer Analysis, Goes Public in Seoul](https://blogs.nvidia.com/blog/lunit-healthcare-ai-ipo/) — Inception 成员、癌症影像 AI 公司 Lunit 在首尔上市。
+- **07-21** [Researchers Use GPUs to Give Earbud Users a ‘Mute Button’ for Background Noise](https://blogs.nvidia.com/blog/mute-button-clearbuds/) — ClearBuds：用 GPU 训练的 AI 为耳机提供“背景噪声静音键”。
+- **07-25** [Digital Sculptor Does Heavy Lifting With Lightweight Mobile Workstation](https://blogs.nvidia.com/blog/marlon-nunez-rtx/) — 数字雕塑家用 RTX 移动工作站随时创作。
+- **07-26** [July NVIDIA Studio Driver Improves Performance for Chaos V-Ray 6 for 3ds Max](https://blogs.nvidia.com/blog/in-the-nvidia-studio-july-26/) — 7 月 Studio 驱动提升 V-Ray 6 for 3ds Max 性能。
+- **07-26** [What Is an Exaflop?](https://blogs.nvidia.com/blog/what-is-an-exaflop/) — 科普：什么是 exaflop（每秒百亿亿次浮点运算）。
+- **07-28** [NVIDIA Studio Laptops Offer Students AI, Creative Capabilities That Are Best in... Class](https://blogs.nvidia.com/blog/back-to-school-buying-guide/) — 返校季：Studio 笔记本为学生提供 AI 和创作能力。
+- **07-28** [1,650+ Global Interns Gleam With NVIDIA Green](https://blogs.nvidia.com/blog/internship-virtual-2022/) — 1,650 多名全球实习生加入 NVIDIA，规模创纪录。
+- **07-28** [Pony.ai Express: New Autonomous Trucking Collaboration Powered by NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/pony-ai-sany-autonomous-trucking-drive-orin/) — 小马智行与三一合资生产基于 DRIVE Orin 的自动驾驶卡车。
+- **07-28** [How’s That? Startup Ups Game for Cricket, Football and More With Vision AI](https://blogs.nvidia.com/blog/tvconal-sports-video-analytics/) — 新加坡 TVConal 用 Metropolis 和 TAO 做板球、足球等体育视频分析。
+- **07-29** [What Is a QPU?](https://blogs.nvidia.com/blog/what-is-a-qpu/) — 科普：什么是 QPU（量子处理器）。
+
+## 8 月（49 篇）
+
+- **08-01** [Meet the Omnivore: Developer Builds Bots With NVIDIA Omniverse and Isaac Sim](https://blogs.nvidia.com/blog/omniverse-developer-antonio-serrano-munoz/) — Omnivore 系列：博士生用 Omniverse 和 Isaac Sim 开发机器人。
+- **08-02** [Sensational Surrealism Astonishes This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-aug-02/) — In the NVIDIA Studio：3D 艺术家 FESQ 的超现实作品。
+- **08-02** [Dawn of a New Stage: Versatile Media Expands Virtual Production With NVIDIA RTX](https://blogs.nvidia.com/blog/versatile-media-rtx/) — Versatile Media 用 RTX 扩展虚拟制作。
+- **08-03** [Music to the Gears: NVIDIA’s Clément Farabet on Orchestrating AI Training for Autonomous Vehicles](https://blogs.nvidia.com/blog/clement-farabet-ai-training-av/) — AI Podcast：NVIDIA 的 Clément Farabet 谈自动驾驶 AI 训练。
+- **08-03** [NVIDIA Jetson AGX Orin 32GB Production Modules Now Available; Partner Ecosystem Appliances and Servers Arrive](https://blogs.nvidia.com/blog/nvidia-jetson-agx-orin-32gb-production-modules/) — Jetson AGX Orin 32GB 量产模块上市，伙伴设备和服务器到位。
+- **08-04** [Dive Into AI, Avatars and the Metaverse With NVIDIA at SIGGRAPH](https://blogs.nvidia.com/blog/ai-avatars-metaverse-siggraph/) — SIGGRAPH 预告：AI、数字人和元宇宙。
+- **08-04** [What Is Direct and Indirect Lighting?](https://blogs.nvidia.com/blog/direct-indirect-lighting/) — 科普：什么是直接光照和间接光照。
+- **08-04** [Rush Into August This GFN Thursday With 38 New Games on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-august-4/) — GFN Thursday：8 月新增 38 款游戏。
+- **08-04** [Pinterest Boosts Home Feed Engagement 16% With Switch to GPU Acceleration of Recommenders](https://blogs.nvidia.com/blog/pinterest-gpu-acceleration-recommenders/) — Pinterest 改用 GPU 加速推荐模型，首页参与度提升 16%。
+- **08-05** [NVIDIA Instant NeRF Wins Best Paper at SIGGRAPH, Inspires Creative Wave Amid Tens of Thousands of Downloads](https://blogs.nvidia.com/blog/instant-nerf-creators-siggraph/) — Instant NeRF 获 SIGGRAPH 最佳论文，代码下载数万次。
+- **08-08** [How to Start a Career in AI](https://blogs.nvidia.com/blog/how-to-start-a-career-in-ai/) — 如何开启 AI 职业：四个关键步骤。
+- **08-09** [NVIDIA AI Makes Performance Capture Possible With Any Camera](https://blogs.nvidia.com/blog/ai-performance-capture/) — NVIDIA AI 让任何摄像头都能做动作捕捉。
+- **08-09** [As Far as the AI Can See: ILM Uses Omniverse DeepSearch to Create the Perfect Sky](https://blogs.nvidia.com/blog/ilm-omniverse-deepsearch/) — 工业光魔用 Omniverse DeepSearch 从海量素材中搜寻天空素材。
+- **08-09** [Future of Creativity on Display ‘In the NVIDIA Studio’ During SIGGRAPH Special Address](https://blogs.nvidia.com/blog/in-the-nvidia-studio-august-9/) — SIGGRAPH 特别演讲：Omniverse 重大更新和 8 月 Studio 驱动。
+- **08-09** [New NVIDIA Neural Graphics SDKs Make Metaverse Content Creation Available to All](https://blogs.nvidia.com/blog/neural-graphics-sdk-metaverse-content/) — 新的神经图形 SDK（NeuralVDB、Kaolin Wisp 等）让人人都能创作 3D 内容。
+- **08-09** [Upping the Standard: NVIDIA Introduces NeuralVDB, Bringing AI and GPU Optimization to Award-Winning OpenVDB](https://blogs.nvidia.com/blog/neuralvdb-ai/) — NeuralVDB：把 AI 引入 OpenVDB，体积数据内存占用最多减少 100 倍。
+- **08-09** [NVIDIA Unveils Powerful AI, Simulation and Creative Tools for Creators and Developers of Virtual Worlds](https://blogs.nvidia.com/blog/omniverse-siggraph/) — SIGGRAPH 2022：Omniverse 推出强大的 AI、仿真和创作工具。
+- **08-09** [At SIGGRAPH, Jensen Huang Illuminates a Revolution in Graphics](https://blogs.nvidia.com/blog/siggraph-huang-metaverse-ai/) — SIGGRAPH 2022 黄仁勋演讲：AI、元宇宙和数字人将改变图形学。
+- **08-10** [Design in the Age of Digital Twins: A Conversation With Graphics-Pioneer Donald Greenberg](https://blogs.nvidia.com/blog/greenberg-siggraph-omniverse/) — 图形学先驱 Donald Greenberg 谈数字孪生时代的设计。
+- **08-10** [AI Flying Off the Shelves: Restocking Robot Rolls Out to Hundreds of Japanese Convenience Stores](https://blogs.nvidia.com/blog/telexistence-convenience-store-robotics/) — Telexistence 将在数百家日本便利店部署 NVIDIA AI 补货机器人。
+- **08-11** [Applications Open for $50,000 NVIDIA Graduate Fellowship Awards](https://blogs.nvidia.com/blog/22nd-graduate-fellowship-awards/) — 第 22 届 NVIDIA 研究生奖学金开放申请。
+- **08-11** [GFN Thursday Brings Thunder to the Cloud With ‘Rumbleverse’ Arriving on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-august-11/) — GFN Thursday：《Rumbleverse》上线。
+- **08-11** [Top Israel Medical Center Partners with AI Startups to Help Detect Brain Bleeds, Other Critical Cases](https://blogs.nvidia.com/blog/israel-medical-center-ai-startups-radiology/) — 以色列最大私立医疗中心与 AI 初创公司合作检测脑出血等危急情况。
+- **08-12** [From Sapling to Forest: Five Sustainability and Employment Initiatives We’re Nurturing in India](https://blogs.nvidia.com/blog/sustainability-investments-india/) — NVIDIA 在印度支持五个可持续发展和就业项目。
+- **08-16** [Digital Art Professor Kate Parsons Inspires Next Generation of Creators This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-august-16/) — In the NVIDIA Studio：数字艺术教授 Kate Parsons 的 VR 音乐视频。
+- **08-16** [Smart Manufacturing for Smart Devices: Pegatron Taps AI, Digital Twins](https://blogs.nvidia.com/blog/pegatron-ai-omniverse/) — 和硕用 AI 和 Omniverse 数字孪生打造智能制造。
+- **08-16** [AI Shows the Way: Seoul Robotics Helps Cars Move, Park on Their Own](https://blogs.nvidia.com/blog/seoul-robotics-autonomy-through-infrastructure/) — Seoul Robotics 用基础设施端感知让汽车自动移动和泊车。
+- **08-17** [Immunai Co-Founder Luis Voloch on Using Deep Learning to Develop New Drugs](https://blogs.nvidia.com/blog/immunai-luis-voloch/) — AI Podcast：Immunai 联合创始人谈用深度学习开发新药。
+- **08-18** [Startup’s Vision AI Software Trains Itself — in One Hour — to Detect Manufacturing Defects in Real Time](https://blogs.nvidia.com/blog/covision-visual-inspection-for-manufacturing/) — Covision 的视觉 AI 一小时自训练，实时检测制造缺陷，漏检率最多降 90%。
+- **08-18** [Boldly Go: Discover New Frontiers in AI-Powered Transportation at GTC](https://blogs.nvidia.com/blog/discover-frontiers-ai-autonomous-vehicles-gtc/) — GTC 2022 秋季智能交通议程预告。
+- **08-18** [Easy A: GeForce NOW Brings Higher Resolution and Frame Rates for Browser Streaming on PC](https://blogs.nvidia.com/blog/geforce-now-thursday-august-18/) — GeForce NOW 提升 PC 浏览器串流的分辨率和帧率。
+- **08-18** [Startup Digs Into Public Filings With GPU-Driven Machine Learning to Serve Up Alternative Financial Data Services](https://blogs.nvidia.com/blog/gpu-driven-machine-learning-alternative-financial-data-services/) — Intrinio 用 GPU 机器学习挖掘上市公司公告，提供另类金融数据。
+- **08-19** [NVIDIA to Share New Details on Grace CPU, Hopper GPU, NVLink Switch, Jetson Orin Module at Hot Chips](https://blogs.nvidia.com/blog/grace-hopper-nvswitch-hot-chips/) — Hot Chips：NVIDIA 将公布 Grace CPU、Hopper GPU、NVLink Switch 和 Jetson Orin 的新细节。
+- **08-19** [Meet the Omnivore: Startup in3D Turns Selfies Into Talking, Dancing Avatars With NVIDIA Omniverse](https://blogs.nvidia.com/blog/omniverse-developer-in3d/) — Omnivore 系列：in3D 用手机扫描把自拍变成会说话、会跳舞的数字人。
+- **08-22** [An AI-Enabled Drone Could Soon Become Every Rhino Poacher's… Horn Enemy](https://blogs.nvidia.com/blog/ai-drone-rhino-poachers/) — AI 无人机或成犀牛盗猎者的克星。
+- **08-23** [Shelter From the Storm: AI Helps Gauge Catastrophe Risks](https://blogs.nvidia.com/blog/ai-catastrophe-risk-masterful/) — Masterful AI 等公司用 NVIDIA 技术评估巨灾风险。
+- **08-23** [Predict, Detect, Mitigate: AI for Climate Science Takes the Stage at NVIDIA GTC](https://blogs.nvidia.com/blog/ai-for-climate-science-gtc/) — GTC 上十多场气候科学 AI 讲座。
+- **08-23** [Learn How Leading Companies Are Building AI Centers of Excellence, at NVIDIA GTC](https://blogs.nvidia.com/blog/gtc-ai-centers-of-excellence/) — GTC：AT&T、字节跳动、德意志银行等如何建立 AI 卓越中心。
+- **08-23** [3D Artists Reimagine, Remaster Iconic European Architecture This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-august-23/) — In the NVIDIA Studio：三位艺术家重现欧洲标志性建筑。
+- **08-25** [Fintech Company Blocks Fraud Attacks for Financial Institutions With AI and NVIDIA GPUs](https://blogs.nvidia.com/blog/featurespace-blocks-financial-fraud/) — Featurespace 用 AI 和 GPU 帮金融机构拦截欺诈和洗钱。
+- **08-25** [GFN Thursday Adds ‘Saints Row,’ ‘Genshin Impact’ on Mobile With Touch Controls](https://blogs.nvidia.com/blog/geforce-now-thursday-august-25/) — GFN Thursday：《黑道圣徒》上线，《原神》支持手机触控。
+- **08-25** [3D Artist Creates Blooming, Generative Sculptures With NVIDIA RTX and AI](https://blogs.nvidia.com/blog/generative-art-rtx-ai/) — 艺术家用 RTX 和 AI 制作 3D 打印的生成式花卉雕塑。
+- **08-26** [NVIDIA GTC Showcases Next Wave of AI Innovators](https://blogs.nvidia.com/blog/gtc-next-wave-of-ai-innovators/) — GTC：Verizon、极星、福克斯体育等新一波 AI 创新者。
+- **08-29** [Meet the Omnivore: Artist Fires Up NVIDIA Omniverse to Glaze Animated Ceramics](https://blogs.nvidia.com/blog/omniverse-creator-vanessa-rosa/) — Omnivore 系列：艺术家用 Omniverse 和 Audio2Face 为陶瓷作品制作动画。
+- **08-30** [NVIDIA and VMware CEOs Discuss New Era of Enterprise Computing](https://blogs.nvidia.com/blog/nvidia-vmware-new-era-enterprise-computing/) — NVIDIA 与 VMware CEO 对谈企业计算新时代（Project Monterey 上市）。
+- **08-31** [Fraunhofer Research Leads Way Into Future of Robotics](https://blogs.nvidia.com/blog/fraunhofer-research-robotics/) — 弗劳恩霍夫研究所引领机器人研究的未来。
+- **08-31** [OBS Studio to Release Software Update 28.0 With NVIDIA Broadcast Features ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-august-31/) — OBS Studio 28.0 集成 NVIDIA Broadcast 功能。
+- **08-31** [Rendered.ai Founder and CEO Nathan Kundtz on Using AI to Build Better AI](https://blogs.nvidia.com/blog/rendered-ai/) — AI Podcast：Rendered.ai CEO 谈用合成数据构建更好的 AI。
+- **08-31** [UN Economic Commission for Africa Engages NVIDIA to Boost Data Science in 10 Nations](https://blogs.nvidia.com/blog/united-nations-ai-data-science-africa/) — 联合国非洲经济委员会与 NVIDIA 合作，提升 10 国数据科学能力。
+
+## 9 月（43 篇）
+
+- **09-01** [GFN Thursday Slides Into September With 22 New Games](https://blogs.nvidia.com/blog/geforce-now-thursday-september-1/) — GFN Thursday：9 月新增 22 款游戏。
+- **09-01** [NVIDIA GTC Dives Into the Industrial Metaverse, Digital Twins](https://blogs.nvidia.com/blog/gtc-digital-twins/) — GTC 聚焦工业元宇宙和数字孪生。
+- **09-06** [Model Teachers: AI Startups Make Schools Smarter With Machine Learning](https://blogs.nvidia.com/blog/ai-startups-education/) — SimInsights、Photomath 等初创公司用 AI 改进教育。
+- **09-06** [Ridiculously Realistic Renders Rule This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-september-6/) — In the NVIDIA Studio：用 UE5 制作的写实场景《越中大门站》。
+- **09-08** [GeForce NOW Supports Over 1,400 Games Streaming Instantly](https://blogs.nvidia.com/blog/geforce-now-thursday-september-8/) — GeForce NOW 支持超过 1,400 款即点即玩游戏。
+- **09-08** [NVIDIA Hopper Sweeps AI Inference Benchmarks in MLPerf Debut](https://blogs.nvidia.com/blog/hopper-mlperf-inference/) — H100 首次参加 MLPerf 推理即创下世界纪录。
+- **09-13** [Get Up to Speed: Five Reasons Not to Miss NVIDIA CEO Jensen Huang’s GTC Keynote Sept. 20](https://blogs.nvidia.com/blog/gtc-keynote-2/) — 不要错过 9 月 20 日 GTC 主题演讲的五个理由。
+- **09-13** [AI on the Stars: Hyperrealistic Avatars Propel Startup to ‘America’s Got Talent’ Finals](https://blogs.nvidia.com/blog/metaphysic-ai-avatars-americas-got-talent/) — Metaphysic 的超写实 AI 数字人进入《美国达人秀》决赛。
+- **09-14** [Reinventing the Wheel: Gatik’s Apeksha Kumavat Accelerates Autonomous Delivery for Wal-Mart and More](https://blogs.nvidia.com/blog/gatik-podcast/) — AI Podcast：Gatik 为沃尔玛等提供自动驾驶短途配送。
+- **09-15** [Meet the Omnivore: Christopher Scott Constructs Architectural Designs, Virtual Environments With NVIDIA Omniverse](https://blogs.nvidia.com/blog/christopher-scott-omniverse-creator/) — Omnivore 系列：技术总监用 Omniverse 做建筑设计和虚拟环境。
+- **09-15** [GFN Thursday Delivers Seven New Games This Week](https://blogs.nvidia.com/blog/geforce-now-thursday-september-15/) — GFN Thursday：本周新增 7 款游戏。
+- **09-20** [NVIDIA Expands Large Language Models to Biology](https://blogs.nvidia.com/blog/bionemo-large-language-models-drug-discovery/) — NVIDIA 把大语言模型扩展到生物学，发布 BioNeMo。
+- **09-20** [NVIDIA Introduces Open-Source Project to Accelerate Computer Vision Cloud Applications](https://blogs.nvidia.com/blog/computer-vision-cloud/) — NVIDIA 推出开源项目 CV-CUDA，加速云端计算机视觉应用。
+- **09-20** [Growing Range of Researchers, Scientists Adopt NVIDIA cuQuantum and QODA](https://blogs.nvidia.com/blog/cuquantum-cuda-quantum-adoption-accelerates/) — 越来越多研究者采用 cuQuantum 和 QODA（今 CUDA-Q）。
+- **09-20** [On Track: Digitale Schiene Deutschland Building Digital Twin of Rail Network in NVIDIA Omniverse](https://blogs.nvidia.com/blog/deutsche-bahn-railway-system-digital-twin/) — 德国铁路数字化部门在 Omniverse 中构建铁路网数字孪生。
+- **09-20** [New NVIDIA DGX System Software and Infrastructure Solutions Supercharge Enterprise AI](https://blogs.nvidia.com/blog/dgx-system-software-and-infrastructure-updates/) — 新的 DGX 系统软件和基础设施方案，Adept、现代汽车、KT 等部署 DGX。
+- **09-20** [Experience the Future of Vehicle Infotainment: NVIDIA DRIVE Concierge Brings Customized AI to Every Seat](https://blogs.nvidia.com/blog/drive-concierge-ai-experience/) — DRIVE Concierge 为每个座位提供定制 AI 信息娱乐体验。
+- **09-20** [Reconstructing the Real World in DRIVE Sim With AI](https://blogs.nvidia.com/blog/drive-sim-neural-reconstruction-engine/) — DRIVE Sim 神经重建引擎：直接从真实数据构建仿真场景。
+- **09-20** [NVIDIA DRIVE Thor Strikes AI Performance Balance, Uniting AV and Cockpit on a Single Computer](https://blogs.nvidia.com/blog/drive-thor/) — GTC 2022 秋季发布 DRIVE Thor 超级芯片，把自动驾驶和座舱统一到一台计算机。
+- **09-20** [Why the NVIDIA Grace Hopper Superchip Is Ideal for Next-Gen Recommender Systems](https://blogs.nvidia.com/blog/grace-hopper-recommender-systems/) — 为什么 Grace Hopper 超级芯片适合下一代推荐系统。
+- **09-20** [HEAVY.AI Delivers Digital Twin for Telco Network Planning and Operations Based on NVIDIA Omniverse](https://blogs.nvidia.com/blog/heavy-ai-digital-twin-omniverse/) — HEAVY.AI 基于 Omniverse 为电信网络规划提供数字孪生。
+- **09-20** [NVIDIA Medical Edge AI Computing Platform Selected by Top Robotic and Digital Surgery Startups](https://blogs.nvidia.com/blog/igx-clara-holoscan-edge-ai-robotic-surgery/) — Activ Surgical 等手术机器人公司采用 IGX 和 Clara Holoscan 医疗边缘 AI 平台。
+- **09-20** [New NVIDIA IGX Platform Helps Create Safe, Autonomous Factories of the Future](https://blogs.nvidia.com/blog/igx-industrial-edge-ai/) — IGX 平台发布：高精度边缘 AI，打造安全的自主工厂。
+- **09-20** [Keynote Wrap-Up: NVIDIA CEO Unveils Next-Gen RTX GPUs, AI Workflows in the Cloud](https://blogs.nvidia.com/blog/keynote-gtc-nvidia-ceo/) — GTC 2022 秋季主题演讲回顾：GeForce RTX 40 系列、云端 AI 工作流服务等。
+- **09-20** [No Hang Ups With Hangul: KT Trains Smart Speakers, Customer Call Centers With NVIDIA AI](https://blogs.nvidia.com/blog/kt-large-language-models/) — 韩国 KT 用 NVIDIA AI 训练数十亿参数韩语大模型，用于智能音箱和客服。
+- **09-20** [Reinventing Retail: Lowe’s Teams With NVIDIA and Magic Leap to Create Interactive Store Digital Twins](https://blogs.nvidia.com/blog/lowes-retail-digital-twins-omniverse/) — 劳氏与 NVIDIA、Magic Leap 用 Omniverse Enterprise 打造交互式门店数字孪生。
+- **09-20** [New NVIDIA Maxine Cloud-Native Architecture Delivers Breakthrough Audio and Video Quality at Scale](https://blogs.nvidia.com/blog/maxine-cloud-native/) — Maxine 云原生架构：规模化提供高质量音视频。
+- **09-20** [NVIDIA Isaac Nova Orin Opens New Era of Innovation for Autonomous Mobile Robots](https://blogs.nvidia.com/blog/nvidia-isaac-nova-orin/) — Isaac Nova Orin 开启自主移动机器人创新新时代。
+- **09-20** [NVIDIA Robotics Software Jumps to the Cloud, Enabling Collaborative, Accelerated Development of Robots](https://blogs.nvidia.com/blog/nvidia-isaac-sim-robotics-simulation/) — Isaac Sim 上云，全球团队可协同开发机器人。
+- **09-20** [Creativity Redefined: New GeForce RTX 40 Series GPUs and NVIDIA Studio Updates Accelerate AI Revolution](https://blogs.nvidia.com/blog/nvidia-studio-geforce-rtx-40-series/) — GeForce RTX 40 系列和 Studio 更新：新一代光追与 Tensor Core、双 AV1 编码器。
+- **09-20** [NVIDIA Omniverse ACE Enables Easier, Faster Deployment of Interactive Avatars](https://blogs.nvidia.com/blog/omniverse-ace-interactive-avatars/) — Omniverse ACE：更轻松地部署交互式数字人和虚拟助手。
+- **09-21** [A Podcast With Teeth: How Overjet Brings AI to Dentists’ Offices](https://blogs.nvidia.com/blog/ai-podcast-overjet/) — AI Podcast：Overjet 把 AI 带进牙科诊所。
+- **09-21** [Inside AI: NVIDIA DRIVE Ecosystem Creates Pioneering In-Cabin Features With NVIDIA DRIVE IX](https://blogs.nvidia.com/blog/drive-ix-ecosystem/) — Cerence、Smart Eye 等用 DRIVE IX 打造智能座舱功能。
+- **09-21** [HARMAN to Deliver Immersive In-Vehicle Experience With NVIDIA DRIVE IX](https://blogs.nvidia.com/blog/harman-vehicle-experience-drive-ix/) — 哈曼用 DRIVE IX 提供沉浸式车内体验。
+- **09-21** [Now You’re Speaking My Language: NVIDIA Riva Sets New Bar for Fully Customizable Speech AI](https://blogs.nvidia.com/blog/riva-speech-ai/) — GTC：Riva 新增功能，树立可完全定制语音 AI 的新标杆。
+- **09-22** [Continental and AEye Join NVIDIA DRIVE Sim Sensor Ecosystem, Providing Rich Capabilities for AV Development](https://blogs.nvidia.com/blog/continental-aeye-drive-sim-sensor-ecosystem/) — 大陆集团和 AEye 加入 DRIVE Sim 传感器生态。
+- **09-22** [Go Hands On: Logitech G CLOUD Launches With Support for GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-september-22/) — 罗技 G CLOUD 掌机支持 GeForce NOW，《Portal with RTX》将登陆。
+- **09-23** [World-Class: NVIDIA Research Builds AI Model to Populate Virtual Worlds With 3D Objects, Characters](https://blogs.nvidia.com/blog/3d-generative-ai-research-virtual-worlds/) — GET3D：NVIDIA 研究生成带高质量纹理的 3D 物体和角色。
+- **09-23** [An Elevated Experience: XPENG Launches G9 EV, Taking Innovation Even Higher with NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/xpeng-g9-ev-innovation-drive-orin/) — 小鹏 G9 搭载 DRIVE Orin。
+- **09-28** [NVIDIA and Lenovo Deliver Advanced Extended-Reality Streaming With ThinkReality VRX and CloudXR](https://blogs.nvidia.com/blog/cloudxr-lenovo-thinkreality-vrx/) — NVIDIA 与联想用 ThinkReality VRX 和 CloudXR 提供 XR 串流。
+- **09-28** [Video Virtuoso Sabour Amirazodi Shares AI-Powered Editing Tips This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-september-28/) — In the NVIDIA Studio：视频剪辑师分享 AI 剪辑技巧。
+- **09-29** [All This and Mor-a Are Yours With Exclusive ‘Genshin Impact’ GeForce NOW Membership Reward](https://blogs.nvidia.com/blog/geforce-now-thursday-september-29/) — GeForce NOW 会员专属《原神》两周年奖励。
+- **09-29** [‘Racer RTX’ Demo Built on NVIDIA Omniverse](https://blogs.nvidia.com/blog/racer-rtx-demo/) — 30 多位 NVIDIA 艺术家在 Omniverse 中打造可玩的《Racer RTX》演示。
+
+## 10 月（33 篇）
+
+- **10-04** [Creator EposVox Shares Streaming Lessons, Successes This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-october-04/) — In the NVIDIA Studio：创作者 EposVox 分享直播经验。
+- **10-04** [Searidge Technologies Offers a Safety Net for Airports](https://blogs.nvidia.com/blog/searidge-technologies-safety-net-for-airports/) — Searidge 的视觉 AI 提升机场空管和停机坪交通安全。
+- **10-05** [Researchers Use AI to Help Earbud Users Mute Background Noise](https://blogs.nvidia.com/blog/ai-clearbuds/) — AI Podcast：ClearBuds 耳机降噪技术的疫情起源故事。
+- **10-05** [AI Esperanto: Large Language Models Read Data With NVIDIA Triton](https://blogs.nvidia.com/blog/ai-large-language-models-triton/) — 多家公司用 Triton 部署大语言模型推理。
+- **10-05** [NVIDIA at Microsoft Ignite: Explore the Power of AI, Virtual Worlds and Visualization](https://blogs.nvidia.com/blog/microsoft-ignite-ai-virtual-worlds-visualization/) — Microsoft Ignite：NVIDIA 的 AI、虚拟世界和可视化。
+- **10-05** [Meet the Omnivore: Ph.D. Student Lets Anyone Bring Simulated Bots to Life With NVIDIA Omniverse Extension](https://blogs.nvidia.com/blog/yizhou-zhao-omniverse-developer/) — Omnivore 系列：UCLA 博士生的 IndoorKit 扩展赢得 #ExtendOmniverse 比赛。
+- **10-06** [Fall Into October With 25 New Games Streaming on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-oct-6/) — GFN Thursday：10 月新增 25 款游戏，《瘟疫传说：安魂曲》支持光追。
+- **10-10** [Beyond Words: Large Language Models Expand AI’s Horizon](https://blogs.nvidia.com/blog/llms-ai-horizon/) — 大语言模型的影响正扩展到医疗等更多领域。
+- **10-11** [NVIDIA Unlocks the Potential of AI-Powered Banking at Money20/20](https://blogs.nvidia.com/blog/nvidia-at-money2020/) — Money20/20：AI 推动金融服务创新。
+- **10-12** [NVIDIA CloudXR and Autodesk VRED Now Available on Amazon Web Services](https://blogs.nvidia.com/blog/cloudxr-autodesk-vred-aws/) — CloudXR 和 Autodesk VRED 上架 AWS。
+- **10-12** [GeForce RTX 4090 GPU Arrives, Enabling New World-Building Possibilities for 3D Artists This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-october-12/) — GeForce RTX 4090 上市，为 3D 艺术家带来新可能。
+- **10-12** [Large and Fully Charged: Polestar 3 Sets New Standard for Premium Electric SUVs](https://blogs.nvidia.com/blog/polestar-3-premium-electric-suv-nvidia-drive/) — 极星 3 是该品牌首款采用 DRIVE 集中式计算的车型。
+- **10-12** [What Is Green Computing?](https://blogs.nvidia.com/blog/what-is-green-computing/) — 科普：什么是绿色计算。
+- **10-13** [Learn How NVIDIA Advances AI for Enterprises, at Oracle CloudWorld](https://blogs.nvidia.com/blog/ai-advances-oracle-cloudworld/) — Oracle CloudWorld：NVIDIA 与甲骨文合作推进企业 AI。
+- **10-13** [Press Art to Continue: New AI Tools Promise Art With the Push of a Button — But Reality Is More Complicated](https://blogs.nvidia.com/blog/ai-art/) — 新 AI 绘画工具号称一键出图，但现实更复杂：创作者的实践。
+- **10-13** [GeForce NOW Streams High-Res, 120-FPS PC Gaming to World’s First Cloud Gaming Chromebooks](https://blogs.nvidia.com/blog/geforce-now-thursday-oct-13/) — GeForce NOW 支持首批云游戏 Chromebook，120 FPS 串流。
+- **10-13** [Hello, World: NIO Expands Global Footprint With Intelligent Vehicle Experiences](https://blogs.nvidia.com/blog/hello-world-nio-expands-global-footprint-with-intelligent-vehicle-experiences/) — 蔚来进入丹麦、德国、荷兰、瑞典。
+- **10-15** [AI Supercomputer to Power $200 Million Oregon State University Innovation Complex](https://blogs.nvidia.com/blog/ai-supercomputer-oregon-state/) — 黄仁勋夫妇捐赠支持俄勒冈州立大学 2 亿美元创新中心，配备 AI 超算。
+- **10-18** [Adobe MAX Kicks Off With Creative App Updates and 3D Artist Anna Natter Impresses This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-october-18/) — Adobe MAX：创作应用更新，RTX 4090 改变内容创作。
+- **10-18** [Meta’s Grand Teton Brings NVIDIA Hopper to Its Data Centers](https://blogs.nvidia.com/blog/meta-grand-teton/) — Meta 的 Grand Teton AI 平台采用 H100。
+- **10-18** [NVIDIA, Oracle CEOs in Fireside Chat Light Pathways to Enterprise AI](https://blogs.nvidia.com/blog/oracle-catz-nvidia-huang/) — 甲骨文 CEO Safra Catz 与黄仁勋对谈企业 AI 合作。
+- **10-18** [Souped-Up Auto Quotes: ProovStation Delivers GPU-Driven AI Appraisals](https://blogs.nvidia.com/blog/proovstation-gpu-ai-appraisals/) — ProovStation 用 GPU AI 做车辆估值检测。
+- **10-19** [How Tarteel Uses AI to Help Arabic Learners Perfect Their Pronunciation](https://blogs.nvidia.com/blog/ai-tarteel/) — AI Podcast：Tarteel 用 AI 帮学习者纠正阿拉伯语诵读发音。
+- **10-20** [Get in Touch With New Mobile Gaming Controls on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-oct-20/) — GeForce NOW 新增手机触控方案，雷蛇 Edge 5G 掌机发布。
+- **10-24** [Keep On Trucking: SenSen Harnesses Drones, NVIDIA Jetson, Metropolis to Inspect Trucks](https://blogs.nvidia.com/blog/sensen-inspects-trucks-with-ai/) — SenSen 用无人机、Jetson 和 Metropolis 检查卡车。
+- **10-24** [What Are Graph Neural Networks?](https://blogs.nvidia.com/blog/what-are-graph-neural-networks/) — 科普：什么是图神经网络。
+- **10-25** [3D Artist SouthernShotty Creates Wholesome Characters This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-october-25/) — In the NVIDIA Studio：3D 艺术家 SouthernShotty 的温暖角色。
+- **10-26** [Jetson-Driven Grub Getter: Cartken Rolls Out Robots-as-a-Service for Deliveries](https://blogs.nvidia.com/blog/cartken-robots-as-a-service-for-deliveries/) — Cartken 基于 Jetson 推出配送机器人即服务。
+- **10-27** [Make Gaming a Priority: Special Membership Discount Hits GeForce NOW for Limited Time](https://blogs.nvidia.com/blog/geforce-now-thursday-oct-27/) — GeForce NOW 半年 Priority 会员限时 6 折。
+- **10-27** [Neural NETA: Hozon Auto Selects NVIDIA DRIVE Orin for AI-Powered Vehicles](https://blogs.nvidia.com/blog/neta-selects-drive-orin-ai-vehicles/) — 哪吒汽车选用 DRIVE Orin。
+- **10-27** [Microsoft Experience Centers Display Scalable, Real-Time Graphics With NVIDIA RTX and Mosaic Technology](https://blogs.nvidia.com/blog/rtx-microsoft-experience-centers/) — 微软体验中心用 RTX 和 Mosaic 技术展示实时图形。
+- **10-31** [GeForce RTX 40 Series Receives Massive Creator App Benefits This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-october-31/) — GeForce RTX 40 系列为创作应用带来大幅提升。
+- **10-31** [Think Fast: Lotus Eletre Tops Charts in Driving and AI Compute Speeds, Powered by NVIDIA DRIVE Orin](https://blogs.nvidia.com/blog/lotus-eletre-ai-drive-orin/) — 路特斯 Eletre 搭载 DRIVE Orin。
+
+## 11 月（38 篇）
+
+- **11-01** [Stormy Weather? Scientist Sharpens Forecasts With AI](https://blogs.nvidia.com/blog/ai-weather-forecasts-durran/) — 气象学家 Dale Durran 用机器学习改进天气预报。
+- **11-01** [At NetApp INSIGHT 2022, Dive Into NVIDIA DGX BasePOD and NetApp ONTAP AI](https://blogs.nvidia.com/blog/netapp-insight-dgx-basepod/) — NetApp INSIGHT 2022：DGX BasePOD 与 ONTAP AI。
+- **11-03** [Take the Green Train: NVIDIA BlueField DPUs Drive Data Center Efficiency](https://blogs.nvidia.com/blog/bluefield-dpus-energy-efficiency/) — 与爱立信、红帽、VMware 的测试显示 BlueField DPU 提升数据中心能效。
+- **11-03** [NVIDIA GeForce NOW: 26 New Games](https://blogs.nvidia.com/blog/geforce-now-thursday-nov-3/) — GeForce NOW 11 月新增 26 款游戏。
+- **11-03** [Unearthing Data: Vision AI Startup Digs Into Digital Twins for Mining and Construction](https://blogs.nvidia.com/blog/skycatch-vision-ai-digital-twins/) — Skycatch 用视觉 AI 和 Omniverse 数字孪生服务采矿和建筑业。
+- **11-04** [Meet the Omnivore: Indie Showrunner Transforms Napkin Doodles Into Animated Shorts With NVIDIA Omniverse](https://blogs.nvidia.com/blog/rafi-nizam-omniverse-creator/) — Omnivore 系列：英国创作者用 Omniverse 把餐巾纸涂鸦变成动画短片。
+- **11-07** [Tiny Computer, Huge Learnings: Students at SMU Build Baby Supercomputer With NVIDIA Jetson Edge AI Platform](https://blogs.nvidia.com/blog/smu-tiny-supercomputer/) — 南方卫理公会大学学生用 Jetson 搭建迷你超算。
+- **11-08** [3D Illustrator Juliestrator Makes Marvelous Mushroom Magic This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-november-08/) — Omniverse 测试版支持 DLSS 3，3D 插画师 Juliestrator 的蘑菇作品。
+- **11-09** [HORN Free! Roaming Rhinos Could Be Guarded by AI Drones](https://blogs.nvidia.com/blog/ai-equipped-drones-rhinos/) — 研究者提出用 AI 无人机追踪黑犀牛。
+- **11-09** [NVIDIA Hopper, Ampere GPUs Sweep Benchmarks in AI Training](https://blogs.nvidia.com/blog/mlperf-ai-training-hpc-hopper/) — MLPerf 训练：H100 创下企业负载世界纪录。
+- **11-09** [NVIDIA AI Turbocharges Industrial Research, Scientific Discovery in the Cloud on Rescale HPC-as-a-Service Platform](https://blogs.nvidia.com/blog/rescale-cloud-hpc/) — NVIDIA AI 登陆 Rescale 的云端 HPC 服务。
+- **11-09** [New Volvo EX90 SUV Heralds AI Era for Swedish Automaker, Built on NVIDIA DRIVE](https://blogs.nvidia.com/blog/volvo-ex90-suv-ai-nvidia-drive/) — 沃尔沃 EX90 基于 DRIVE 集中式计算，开启 AI 时代。
+- **11-09** [What Is Denoising?](https://blogs.nvidia.com/blog/what-is-denoising/) — 科普：什么是降噪（渲染去噪）。
+- **11-10** [Give the Gift of Gaming With GeForce NOW Gift Cards](https://blogs.nvidia.com/blog/geforce-now-thursday-nov-10/) — GeForce NOW 礼品卡上线。
+- **11-14** [NVIDIA and Dell Technologies Deliver AI and HPC Performance in Leaps and Bounds With Hopper, at SC22](https://blogs.nvidia.com/blog/dell-hopper-hpc-ai-sc22/) — SC22：戴尔首款八 GPU 系统 PowerEdge XE9680 基于 HGX H100。
+- **11-14** [Speaking the Language of the Genome: Gordon Bell Winner Applies Large Language Models to Predict New COVID Variants](https://blogs.nvidia.com/blog/genomic-large-language-model-predicts-covid-variants/) — 戈登·贝尔新冠特别奖得主用基因组大模型预测新冠变种。
+- **11-14** [Going Green: New Generation of NVIDIA-Powered Systems Show Way Forward](https://blogs.nvidia.com/blog/green/) — 新一代 NVIDIA 系统指明绿色计算方向。
+- **11-14** [Going the Distance: NVIDIA Platform Solves HPC Problems at the Edge](https://blogs.nvidia.com/blog/hpc-at-the-edge/) — NVIDIA 平台在边缘解决 HPC 问题（科学仪器）。
+- **11-14** [Supercomputing Superpowers: NVIDIA Brings Digital Twin Simulation to HPC Data Center Operators](https://blogs.nvidia.com/blog/omniverse-digital-twin-data-center/) — Omniverse 为 HPC 数据中心运营者带来数字孪生仿真。
+- **11-15** [Attention, Sports Fans! WSC Sports’ Amos Bercovich on How AI Keeps the Highlights Coming](https://blogs.nvidia.com/blog/sports-highlights/) — AI Podcast：WSC Sports 用 AI 自动生成体育集锦。
+- **11-16** [GeForce RTX 4080 GPU Launches, Unlocking 1.6x Performance for Creators This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-november-16/) — GeForce RTX 4080 上市，创作者性能提升 1.6 倍。
+- **11-17** [Lockheed Martin, NVIDIA to Help US Speed Climate Data to Researchers](https://blogs.nvidia.com/blog/climate-data-speed/) — 洛克希德·马丁和 NVIDIA 为美国 NOAA 构建原型，加速气候数据交付。
+- **11-17** [Get the Big Picture: Stream GeForce NOW in 4K Resolution on Samsung Smart TVs](https://blogs.nvidia.com/blog/geforce-now-thursday-nov-17/) — GeForce NOW 在三星智能电视上支持 4K 串流。
+- **11-17** [A Force to Be Reckoned With: Lucid Group Reveals Gravity SUV, Built on NVIDIA DRIVE](https://blogs.nvidia.com/blog/lucid-gravity-suv-nvidia-drive/) — Lucid 发布基于 DRIVE 的 Gravity SUV。
+- **11-17** [MoMA Installation Marks Breakthrough for AI Art](https://blogs.nvidia.com/blog/moma-ai-art/) — AI 艺术家 Refik Anadol 在纽约现代艺术博物馆的装置作品。
+- **11-17** [Cloud Streams and Photorealistic Scenes: Four Technologies That Elevate XR Experiences](https://blogs.nvidia.com/blog/xr-technologies/) — 提升 XR 体验的四项技术：云串流、协作工具、照片级场景等。
+- **11-18** [See a Sea Change: 3D Researchers Bring Naval History to Life](https://blogs.nvidia.com/blog/3d-shipwrecks-perth/) — 研究者用 50 万张照片和加速计算把两艘沉船做成 VR/AR 展览。
+- **11-21** [Startup Uses Speech AI to Coach Contact-Center Agents Into Boosting Customer Satisfaction](https://blogs.nvidia.com/blog/minervacq/) — Minerva CQ 用 Riva 实时语音识别指导客服人员。
+- **11-22** [Creators and Artists Take the Spotlight This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-november-22/) — In the NVIDIA Studio：创作者作品与 RTX 40 系列。
+- **11-22** [What Is a Smart Hospital?](https://blogs.nvidia.com/blog/what-is-a-smart-hospital/) — 科普：什么是智慧医院。
+- **11-24** [Turn Black Friday Into Green Thursday With New GeForce NOW Deal](https://blogs.nvidia.com/blog/geforce-now-thursday-nov-24/) — GeForce NOW 黑色星期五优惠。
+- **11-28** [MAP Once, Run Anywhere: MONAI Introduces Framework for Deploying Medical Imaging AI Apps](https://blogs.nvidia.com/blog/monai-deploy-framework-medical-imaging-ai-apps/) — MONAI 推出医学影像 AI 应用部署框架（MAP），UCSF 等采用。
+- **11-28** [NVIDIA Wins NeurIPS Awards for Research on Generative AI, Generalist AI Agents](https://blogs.nvidia.com/blog/nvidia-neurips-research/) — NVIDIA 在 NeurIPS 获奖：生成式 AI 和通用 AI agent 研究（MineDojo 等）。
+- **11-28** [NVIDIA Partners With NHS Trusts to Deploy AI Platform in UK Hospitals](https://blogs.nvidia.com/blog/nvidia-partners-with-nhs-trusts-to-deploy-ai-platform-in-uk-hospitals/) — 英国 NHS 在医院部署基于 MONAI 的 AIDE 平台。
+- **11-29** [3D Artist and Educator Hsin-Chien Huang Takes VR to the World Stage This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-november-29/) — In the NVIDIA Studio：VR 艺术家黄心健。
+- **11-29** [Siemens Taps Omniverse Replicator on AWS for Synthetic Data Generation to Accelerate Defect Detection Model Development by 5x](https://blogs.nvidia.com/blog/siemens-omniverse-replicator-aws-synthetic-data-generation/) — 西门子在 AWS 上用 Omniverse Replicator 生成合成数据，缺陷检测模型开发提速 5 倍。
+- **11-30** [Qubit Pharmaceuticals Accelerates Drug Discovery With Hybrid Quantum Computing](https://blogs.nvidia.com/blog/qubit-pharmaceuticals-accelerates-drug-discovery-quantum-computing/) — Qubit Pharmaceuticals 用混合量子计算加速药物发现。
+- **11-30** [New NVIDIA RTX Enterprise Driver Enhances Graphics Workflows With Support for Latest RTX 6000 Ada Generation GPU](https://blogs.nvidia.com/blog/rtx-enterprise-driver-release/) — R525 企业驱动支持 RTX 6000 Ada。
+
+## 12 月（35 篇）
+
+- **12-01** [NVIDIA Showcases Expertise and Solutions to Speed Returns on AI Investments, at Gartner IT IOCS](https://blogs.nvidia.com/blog/gartner-it-iocs/) — Gartner IT IOCS：加快 AI 投资回报的策略。
+- **12-01** [Meet the Omnivore: Cloud Architect Takes Infrastructure Visualization to New Heights With NVIDIA Omniverse](https://blogs.nvidia.com/blog/gavin-stevens-omniverse-developer/) — Omnivore 系列：云架构师用 Omniverse 可视化云基础设施。
+- **12-01** [GFN Thursday Dashes Into December With 22 New Games, Including ‘Marvel's Midnight Suns’ Streaming Soon](https://blogs.nvidia.com/blog/geforce-now-thursday-december-1/) — GFN Thursday：12 月新增 22 款游戏。
+- **12-01** [Cheers to AI: Monarch Tractor Launches First Commercially Available Electric, ‘Driver Optional’ Smart Tractor](https://blogs.nvidia.com/blog/mondavi-monarch-smart-electric-jetson-tractor/) — Monarch 推出首款商用电动“可选驾驶员”智能拖拉机（基于 Jetson）。
+- **12-02** [Speech AI Expands Global Reach With Telugu Language Breakthrough](https://blogs.nvidia.com/blog/speech-ai-telugu-language-breakthrough/) — 基于 NeMo 的泰卢固语语音识别模型准确率居榜首。
+- **12-05** [AI at the Point of Care: Startup’s Portable Scanner Diagnoses Brain Stroke in Minutes](https://blogs.nvidia.com/blog/emvision-portable-brain-scanner/) — 澳大利亚 EMVision 的便携脑部扫描仪基于 Jetson，几分钟诊断中风。
+- **12-05** [NVIDIA Expands vGPU Software for Virtual Desktops, Delivers Powerful Graphics and Visualization Performance for Hybrid Workers](https://blogs.nvidia.com/blog/virtual-gpu-software-release/) — 新版 vGPU 软件为混合办公提供强大图形性能。
+- **12-07** [License for the AI Autobahn: NVIDIA AI Enterprise 3.0 Introduces New Tools to Speed Success](https://blogs.nvidia.com/blog/ai-enterprise-software-3/) — NVIDIA AI Enterprise 3.0 发布。
+- **12-07** [Hittin’ the Sim: NVIDIA’s Matt Cragun on Conditioning Autonomous Vehicles in Simulation](https://blogs.nvidia.com/blog/autonomous-vehicles-simulation/) — AI Podcast：NVIDIA 的 Matt Cragun 谈在仿真中训练自动驾驶。
+- **12-07** [Banking on AI: Deutsche Bank, NVIDIA to Accelerate Adoption of AI for Financial Services](https://blogs.nvidia.com/blog/deutsche-bank/) — 德意志银行与 NVIDIA 合作，加速金融服务中的 AI 应用。
+- **12-07** [Visual Effects Artist Jay Lippman Takes Viewers Behind the Camera This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-december-07/) — In the NVIDIA Studio：视效艺术家 Jay Lippman，Omniverse Unreal Connector 更新。
+- **12-08** [‘23 and AV: Transportation Industry to Drive Into Metaverse, Cloud Technologies](https://blogs.nvidia.com/blog/2023-av-transportation-industry-metaverse-cloud/) — 2023 年交通运输业将走向元宇宙和云技术。
+- **12-08** [The Hunt Is On: ‘The Witcher 3: Wild Hunt’ Next-Gen Update Coming to GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-december-8/) — 《巫师 3》次世代更新将登陆 GeForce NOW。
+- **12-08** [What Is a Pretrained AI Model?](https://blogs.nvidia.com/blog/what-is-a-pretrained-ai-model/) — 科普：什么是预训练 AI 模型。
+- **12-13** [2023 Predictions: AI That Bends Reality, Unwinds the Golden Screw and Self-Replicates](https://blogs.nvidia.com/blog/2023-ai-predictions/) — 15 位 NVIDIA 专家预测 2023 年 AI：数字孪生和生成式 AI。
+- **12-13** [A Ferrari in Finance: Accelerated Computing Drives Milan Bank Forward](https://blogs.nvidia.com/blog/accelerated-computing-milan-bank/) — 米兰 Mediobanca 银行用 GPU 实时分析市场。
+- **12-13** [Face All Fears With Creative Studio Fabian&Fred This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-december-13/) — In the NVIDIA Studio：Fabian&Fred 的短片《我不怕！》。
+- **12-14** [NVIDIA Awards $50,000 Research Fellowships to PhD Students](https://blogs.nvidia.com/blog/nvidia-awards-research-fellowships-2022/) — NVIDIA 研究生奖学金累计向近 200 名学生发放 600 万美元。
+- **12-15** [Have a Holly, Jolly Holiday Streaming Top Titles on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-december-15/) — GFN Thursday：节日新游戏。
+- **12-16** [Accelerated Computing, AI and Digital Twins: A Recipe for US Manufacturing Leadership](https://blogs.nvidia.com/blog/ai-us-manufacturing/) — 加速计算、AI 和数字孪生是美国制造业领先的关键。
+- **12-16** [Safe Travels: NVIDIA DRIVE OS Receives Premier Safety Certification](https://blogs.nvidia.com/blog/nvidia-drive-os-tuv-sud-safety-certification/) — DRIVE OS 获 TÜV SÜD 的 ISO 26262 ASIL B 功能安全认证。
+- **12-16** [AI’s Highlight Reel: Top 5 NVIDIA Videos of 2022](https://blogs.nvidia.com/blog/top-five-nvidia-ai-videos/) — 2022 年 NVIDIA 最受欢迎的五个视频。
+- **12-19** [Top 5 Edge AI Trends to Watch in 2023](https://blogs.nvidia.com/blog/edge-ai-trends-2023/) — 2023 年五大边缘 AI 趋势。
+- **12-20** [3D Artist Edward McEvenue Animates Holiday Cheer This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-december-20/) — In the NVIDIA Studio：3D 艺术家用 Omniverse 制作节日动画。
+- **12-21** [Doing the Best They Can: EverestLabs Ensures Fewer Recyclables Go to Landfills](https://blogs.nvidia.com/blog/everestlabs/) — AI Podcast：EverestLabs 用 AI 减少可回收物进入填埋场。
+- **12-21** [Top 5 Robots of 2022: Watch Them Change the World](https://blogs.nvidia.com/blog/top-5-robots/) — 2022 年五大机器人。
+- **12-22** [Make Your Spirit Merry and Bright With Hit Games on GeForce NOW This Holiday Season](https://blogs.nvidia.com/blog/geforce-now-thursday-december-22/) — GeForce NOW 节日季热门游戏。
+- **12-22** [Top Food Stories From 2022: Meet 4 Startups Putting AI on the Plate](https://blogs.nvidia.com/blog/top-ai-food-stories/) — 2022 年四个把 AI 用于餐饮的初创公司。
+- **12-22** [Toy Jensen Rings in Holidays With AI-Powered ‘Jingle Bells’](https://blogs.nvidia.com/blog/toy-jensen-jingle-bells/) — “玩具黄仁勋”用 AI 演唱《铃儿响叮当》。
+- **12-27** [11 Essential Explainers to Keep You in the Know in 2023](https://blogs.nvidia.com/blog/11-explainers-ai-2023/) — 2023 年必读的 11 篇科普文章。
+- **12-27** [3D Artist Zhelong Xu Revives Chinese Relics This Week ‘In the NVIDIA Studio’](https://blogs.nvidia.com/blog/in-the-nvidia-studio-december-27/) — In the NVIDIA Studio：3D 艺术家徐哲龙用 Omniverse 复活中国文物。
+- **12-28** [These 7 NVIDIA Jetson Users Win Big at CES in Las Vegas](https://blogs.nvidia.com/blog/jetson-innovation-awards-ces/) — 7 个 Jetson 用户获 CES 创新奖。
+- **12-29** [Now Hear This: Top Five AI Podcasts of 2022](https://blogs.nvidia.com/blog/ai-podcast-top-five-episodes-2/) — 2022 年 AI Podcast 五大热门节目。
+- **12-29** [NVIDIA to Reveal Consumer, Creative, Auto, Robotics Innovations at CES](https://blogs.nvidia.com/blog/ces/) — 预告：NVIDIA 将在 CES 发布游戏、创作、汽车和机器人新品。
+- **12-30** [Meet the Omnivore: Music Producer Remixes the Holidays With Newfound Passion for 3D Content Creation](https://blogs.nvidia.com/blog/stephen-tong-omniverse-creator/) — Omnivore 系列：音乐制作人用 Omniverse 创作节日数字艺术。

@@ -1,0 +1,468 @@
+# NVIDIA 开发者技术博客 · 2022
+
+> 来源：developer.nvidia.com/blog。本文件 418 篇，按发布日期排列。
+>
+> 每篇一条：日期、原文标题（链接）、一句中文摘要。摘要依据官方摘要和开头段落，不是全文精读或翻译；数字和结论以原文为准。
+>
+> 返回 [总览](index.md)
+
+## 这一年的主线
+
+- **Hopper 与 Grace**：3 月 Hopper 架构深入解析（H100、Transformer Engine、FP8），8 月 Grace CPU、11 月 Grace Hopper 超级芯片。
+- **开源与新平台**：5 月开源 GPU 内核模块；QODA（今 CUDA-Q）混合量子编程（7 月）；Isaac、Holoscan 医疗边缘平台、Omniverse。
+- **语音 AI 爆发**：Riva、NeMo 的多语言 ASR/TTS 和大量语音 AI 案例。
+- **推理部署**：Triton、TAO、Jetson AGX Orin 和 Orin Nano 是全年高频主题。
+
+## 1 月（33 篇）
+
+- **01-04** [Improving Aiming Time on Small FPS Targets with Higher Resolutions and Larger Screen Sizes](https://developer.nvidia.com/blog/improving-aiming-time-on-small-fps-targets-with-higher-resolutions-and-larger-screen-sizes/) — 更高分辨率和更大屏幕能缩短射击游戏中瞄准小目标的时间。
+- **01-04** [Neural Network Pinpoints Artist by Examining a Painting’s Brushstrokes](https://developer.nvidia.com/blog/neural-network-pinpoints-artist-by-examining-a-paintings-brushstrokes/) — 研究者用 AI 通过笔触识别画家。
+- **01-04** [NVIDIA Metropolis Partners Showcase Vision AI Traffic Optimization at CES 2022](https://developer.nvidia.com/blog/nvidia-metropolis-partners-showcase-vision-ai-traffic-optimization-at-ces-2022/) — Metropolis 伙伴在 CES 2022 展示视觉 AI 交通优化。
+- **01-04** [Simplifying Realistic Character Creation with NVIDIA Omniverse Reallusion Connector](https://developer.nvidia.com/blog/simplifying-realistic-character-creation-with-nvidia-omniverse-reallusion-connector/) — Omniverse Reallusion 连接器简化逼真角色创作。
+- **01-05** [Get Started on NVIDIA Triton with an Introductory Course from NVIDIA DLI](https://developer.nvidia.com/blog/getting-started-on-nvidia-triton-with-an-introductory-course-from-nvidia-dli/) — DLI 入门课程：用 Triton 部署模型。
+- **01-06** [RAPIDS Accelerator for Apache Spark Release v21.10](https://developer.nvidia.com/blog/rapids-accelerator-for-apache-spark-release-v21-10/) — Spark RAPIDS 加速器 21.10 发布。
+- **01-07** [Maximize Network Automation Efficiency with Digital Twins on NVIDIA Air](https://developer.nvidia.com/blog/maximize-network-automation-efficiency-with-digital-twins/) — 用 NVIDIA Air 数字孪生提高网络自动化效率。
+- **01-10** [Managing Video Streams in Runtime with the NVIDIA DeepStream SDK](https://developer.nvidia.com/blog/managing-video-streams-in-runtime-with-the-deepstream-sdk/) — 用 DeepStream 在运行时增删视频流。
+- **01-11** [Detecting Objects in Point Clouds with NVIDIA CUDA-Pointpillars](https://developer.nvidia.com/blog/detecting-objects-in-point-clouds-with-cuda-pointpillars/) — 用 CUDA-PointPillars 在点云中检测物体。
+- **01-12** [Developing Accelerated Code with Standard Language Parallelism](https://developer.nvidia.com/blog/developing-accelerated-code-with-standard-language-parallelism/) — 用标准语言并行开发加速代码（C++、Fortran 标准并行）。
+- **01-13** [Accelerating Trustworthy AI for Credit Risk Management](https://developer.nvidia.com/blog/accelerating-trustworthy-ai-for-credit-risk-management/) — 加速可信 AI 用于信用风险管理。
+- **01-13** [Global AI Weather Forecaster Makes Predictions in Seconds](https://developer.nvidia.com/blog/global-ai-weather-forecaster-makes-predictions-in-seconds/) — 研究者的 AI 全球天气预报算法数秒内预测未来 4–6 周。
+- **01-14** [Expanding the NVIDIA DOCA Community for Developers in China](https://developer.nvidia.com/blog/expanding-the-nvidia-doca-community-for-developers-in-china/) — DOCA 开发者社区在中国扩展。
+- **01-17** [CUDA 11.6 Toolkit New Release Revealed](https://developer.nvidia.com/blog/cuda-11-6-toolkit-new-release-revealed-2/) — CUDA 11.6 发布。
+- **01-18** [Accelerating Medical Image Processing with NVIDIA DALI](https://developer.nvidia.com/blog/accelerating-medical-image-processing-with-dali/) — 用 DALI 加速医学图像处理。
+- **01-18** [Clara Parabricks 3.7 Brings Optimized and Accelerated Workflows for Gene Panels](https://developer.nvidia.com/blog/clara-parabricks-3-7-brings-optimized-and-accelerated-workflows-for-gene-panels/) — Clara Parabricks 3.7 支持基因 panel 等工作流。
+- **01-18** [GANcraft: Turning Gamers into 3D Artists](https://developer.nvidia.com/blog/gancraft-turning-gamers-into-3d-artists/) — GANcraft：用神经渲染把《我的世界》场景变成逼真画面。
+- **01-19** [New AI Breast Cancer Model is the First to Show Diagnostic Process](https://developer.nvidia.com/blog/new-ai-breast-cancer-model-is-the-first-to-show-diagnostic-process/) — 新的乳腺癌 AI 模型首次展示诊断推理过程。
+- **01-20** [2021 Marked the Year of Virtual Worlds with Innovations from NVIDIA Omniverse](https://developer.nvidia.com/blog/2021-marked-the-year-of-virtual-worlds-with-innovations-from-nvidia-omniverse/) — 2021 年 Omniverse 回顾：虚拟世界元年。
+- **01-20** [Data Science Best Practices for an Intelligent Edge Solution](https://developer.nvidia.com/blog/data-science-best-practices-for-an-intelligent-edge-solution/) — 智能边缘方案的数据科学最佳实践。
+- **01-20** [Natural Language Processing First Steps: How Algorithms Understand Text](https://developer.nvidia.com/blog/natural-language-processing-first-steps-how-algorithms-understand-text/) — NLP 入门：算法如何把文本转成向量。
+- **01-25** [Learn to Build Real-Time Video AI Applications](https://developer.nvidia.com/blog/learn-to-build-real-time-video-ai-applications/) — DLI 课程：构建实时视频 AI 应用。
+- **01-25** [NVIDIA Nsight Graphics 2022.1 Supports Latest Vulkan Ray Tracing Extension](https://developer.nvidia.com/blog/nvidia-nsight-graphics-2022-1-supports-latest-vulkan-ray-tracing-extension/) — Nsight Graphics 2022.1 支持最新 Vulkan 光追扩展。
+- **01-25** [NVIDIA Nsight Systems 2022.1 Introduces Vulkan 1.3 and Linux Backtrace Sampling and Profiling Improvements](https://developer.nvidia.com/blog/nvidia-nsight-systems-2022-1-introduces-vulkan-1-3-and-linux-backtrace-sampling-and-profiling-improvements/) — Nsight Systems 2022.1 支持 Vulkan 1.3 和 Linux 回溯采样。
+- **01-25** [Overcoming Data Collection and Augmentation Roadblocks with NVIDIA TAO Toolkit and Appen Data Annotation Platform](https://developer.nvidia.com/blog/overcoming-data-collection-and-augmentation-roadblocks-with-tao-toolkit-and-appen-data-annotation-platform/) — 用 TAO 和 Appen 数据标注平台解决数据收集与增强难题。
+- **01-25** [Vulkan 1.3 Broadens Cross-Platform Functionality with Developer-Requested Features](https://developer.nvidia.com/blog/vulkan-1-3-broadens-cross-platform-functionality-with-developer-requested-features/) — Vulkan 1.3 发布：简化渲染通道和同步。
+- **01-26** [New on NGC: Security Reports, Latest Containers for PyTorch, TensorFlow, HPC and More](https://developer.nvidia.com/blog/new-on-ngc-security-reports-latest-containers-for-pytorch-tensorflow-hpc-and-more/) — NGC 新增安全报告和最新容器。
+- **01-27** [Advanced Kernel Profiling with the Latest Nsight Compute](https://developer.nvidia.com/blog/advanced-kernel-profiling-with-the-latest-nsight-compute/) — 最新 Nsight Compute：范围重放、内存分析和引导分析增强。
+- **01-27** [Edge Computing Fuels a Sustainable Future for Energy](https://developer.nvidia.com/blog/edge-computing-fuels-a-sustainable-future-for-energy/) — 边缘计算助力可持续能源。
+- **01-27** [NVIDIA Jetson-based Robots Excel in DARPA Underground Competition](https://developer.nvidia.com/blog/jetson-robots-darpa-underground-competition/) — 基于 Jetson 的机器人在 DARPA 地下挑战赛中表现出色。
+- **01-27** [Multinode Multi-GPU: Using NVIDIA cuFFTMp FFTs at Scale](https://developer.nvidia.com/blog/multinode-multi-gpu-using-nvidia-cufftmp-ffts-at-scale/) — cuFFTMp：多节点多 GPU 的大规模 FFT。
+- **01-31** [Developer Meetup: Learn How Metropolis Boosts Go-to-Market Efforts​](https://developer.nvidia.com/blog/developer-meetup-learn-how-metropolis-boosts-go-to-market-efforts/) — 开发者见面会：Metropolis 如何助力上市。
+- **01-31** [High-precision Image Editing with AI: EditGAN](https://developer.nvidia.com/blog/high-precision-image-editing-with-ai-editgan/) — EditGAN：高精度 AI 图像编辑。
+
+## 2 月（27 篇）
+
+- **02-01** [Develop the Future of Virtual Worlds with Omniverse Code App](https://developer.nvidia.com/blog/develop-the-future-of-virtual-worlds-with-omniverse-code-app/) — Omniverse Code：构建 Omniverse 扩展的集成开发环境。
+- **02-01** [Developing Applications with NVIDIA BlueField DPU and NVIDIA DOCA Libraries](https://developer.nvidia.com/blog/developing-applications-with-bluefield-dpu-and-doca-libraries/) — 用 BlueField DPU 和 DOCA 库开发应用。
+- **02-01** [Developing Applications with NVIDIA BlueField DPU and DPDK](https://developer.nvidia.com/blog/developing-applications-with-nvidia-bluefield-dpu-and-dpdk/) — 用 BlueField DPU 和 DPDK 开发应用。
+- **02-02** [Autonomous Robot Improves Surgical Precision Using AI](https://developer.nvidia.com/blog/autonomous-robot-improves-surgical-precision-using-ai/) — 自主手术机器人借助 AI 成功完成吻合手术。
+- **02-02** [Jetson Project of the Month: Detecting Acute Lymphoblastic Leukemia with NVIDIA Jetson](https://developer.nvidia.com/blog/detecting-leukemia-jetson-nano/) — Jetson 月度项目：用 Jetson 检测急性淋巴细胞白血病。
+- **02-02** [Real-time Serving for XGBoost, Scikit-Learn RandomForest, LightGBM, and More](https://developer.nvidia.com/blog/real-time-serving-for-xgboost-scikit-learn-randomforest-lightgbm-and-more/) — 用 Triton 实时服务 XGBoost、随机森林、LightGBM 等树模型（FIL 后端）。
+- **02-02** [Rethinking Remote Console for Edge Computing](https://developer.nvidia.com/blog/rethinking-remote-console-for-edge-computing/) — 重新思考边缘计算的远程控制台。
+- **02-07** [Analyzing Fabric-wide Network Latency with NetQ 4.1.0](https://developer.nvidia.com/blog/analyzing-fabric-wide-network-latency-with-netq-4-1-0/) — NetQ 4.1.0：全网延迟与缓冲区占用分析。
+- **02-07** [Create Speech AI Applications in Multiple Languages and Customize Text-to-Speech with Riva](https://developer.nvidia.com/blog/create-speech-ai-applications-in-multiple-languages-and-customize-text-to-speech-with-riva/) — Riva 推出西班牙语、德语、俄语语音识别，支持定制 TTS。
+- **02-07** [Get Started on NLP and Conversational AI with NVIDIA DLI Courses](https://developer.nvidia.com/blog/get-started-on-nlp-and-conversational-ai-with-free-courses-from-nvidia-dli/) — DLI 课程：NLP 与对话 AI 入门。
+- **02-09** [A Data Scientist’s Guide to Gradient Descent and Backpropagation Algorithms](https://developer.nvidia.com/blog/a-data-scientists-guide-to-gradient-descent-and-backpropagation-algorithms/) — 数据科学家的梯度下降与反向传播指南。
+- **02-09** [Airborne Sensors Accurately Monitor Crops in Real Time](https://developer.nvidia.com/blog/airborne-sensors-accurately-monitor-crops-in-real-time/) — 研究者用机载传感器和机器学习实时监测作物氮含量。
+- **02-10** [Implementing High-Precision Decimal Arithmetic with CUDA int128](https://developer.nvidia.com/blog/implementing-high-precision-decimal-arithmetic-with-cuda-int128/) — 用 CUDA int128 实现高精度十进制运算。
+- **02-10** [Latest Releases and Resources: Feb. 3-10](https://developer.nvidia.com/blog/latest-releases-and-resources-feb-3-10/) — 最新发布与资源（2 月 3–10 日）：nvCOMP 2.2 等。
+- **02-15** [Time Series Forecasting with the NVIDIA Time Series Prediction Platform and Triton Inference Server](https://developer.nvidia.com/blog/time-series-forecasting-with-the-nvidia-time-series-prediction-platform-and-triton-inference-server/) — 用时间序列预测平台和 Triton 做时序预测。
+- **02-16** [Different Types of Edge Computing](https://developer.nvidia.com/blog/different-types-of-edge-computing/) — 边缘计算的不同类型。
+- **02-17** [Autonomous AI Outraces Gran Turismo World Champs](https://developer.nvidia.com/blog/autonomous-ai-outraces-gran-turismo-world-champs/) — 索尼 AI 的 GT Sophy 用强化学习击败《GT 赛车》世界冠军。
+- **02-17** [Latest Releases and Resources: Jetson Developer Day, DLI Early-Bird Pricing](https://developer.nvidia.com/blog/latest-releases-and-resources-jetson-developer-day-dli-early-bird-pricing/) — 最新发布与资源：GTC Jetson 开发者日、DLI 早鸟价。
+- **02-17** [Three Approaches to Encoding Time Information as Features for ML Models](https://developer.nvidia.com/blog/three-approaches-to-encoding-time-information-as-features-for-ml-models/) — 把时间信息编码为特征的三种方法（哑变量、正余弦等）。
+- **02-22** [Expanding Accelerated Genomic Analysis to RNA, Gene Panels, and Annotation](https://developer.nvidia.com/blog/expanding-accelerated-genomic-analysis-to-rna-gene-panels-and-annotation/) — Parabricks 扩展到 RNA、基因 panel 和注释。
+- **02-24** [Accelerating Cloud Networking the Right Way](https://developer.nvidia.com/blog/accelerating-cloud-networking-the-right-way/) — 正确加速云网络：SDN 性能基准领先。
+- **02-24** [From Earth Sciences to Factory Production: GPU Hackathon Optimizes Modeling Results](https://developer.nvidia.com/blog/from-earth-sciences-to-factory-production-gpu-hackathon-optimizes-modeling-results/) — 台湾云 GPU 黑客松帮助 12 支队伍优化 HPC 与 AI 项目。
+- **02-24** [Speeding up Numerical Computing in C++ with a Python-like Syntax in NVIDIA MatX](https://developer.nvidia.com/blog/speeding-up-numerical-computing-in-c-with-a-python-like-syntax-in-nvidia-matx/) — MatX：用类 Python 语法在 C++ 中编写高性能 GPU 数值代码。
+- **02-24** [Using Semaphore and Memory Sharing Extensions for Vulkan Interop with NVIDIA OpenCL](https://developer.nvidia.com/blog/using-semaphore-and-memory-sharing-extensions-for-vulkan-interop-with-opencl/) — OpenCL 用信号量和内存共享扩展与 Vulkan 互操作。
+- **02-28** [Curating Data for Transfer Learning with the NVIDIA TAO Toolkit and Innotescus](https://developer.nvidia.com/blog/curating-data-for-transfer-learning-with-the-nvidia-tao-toolkit-and-innotescus/) — 结合 TAO 与 Innotescus 为迁移学习整理数据。
+- **02-28** [Deep Learning Study Could Spark New Dinosaur Discoveries](https://developer.nvidia.com/blog/deep-learning-study-could-spark-new-dinosaur-discoveries/) — 研究者结合 CT 与深度学习分析恐龙化石。
+- **02-28** [Doubling all2all Performance with NVIDIA Collective Communication Library 2.12](https://developer.nvidia.com/blog/doubling-all2all-performance-with-nvidia-collective-communication-library-2-12/) — NCCL 2.12 的 PXN 特性让 all2all 性能翻倍。
+
+## 3 月（41 篇）
+
+- **03-01** [Saving Time and Money in the Cloud with the Latest NVIDIA-Powered Instances](https://developer.nvidia.com/blog/saving-time-and-money-in-the-cloud-with-the-latest-nvidia-powered-instances/) — 新一代 GPU 云实例虽单价高但更省时省钱。
+- **03-02** [3 Methods for Speeding up AI Model Development with TAO Toolkit](https://developer.nvidia.com/blog/3-methods-speeding-up-ai-model-development-tao-toolkit-whitepaper/) — 用 TAO 加快 AI 模型开发的三种方法。
+- **03-02** [Scaling Quantum Circuit Simulation with NVIDIA cuTensorNet](https://developer.nvidia.com/blog/scaling-quantum-circuit-simulation-with-cutensornet/) — 用 cuTensorNet 扩展量子电路模拟。
+- **03-02** [Validate Applications for Secure Edge Deployments with the Expanded NVIDIA Metropolis Partner Program](https://developer.nvidia.com/blog/validate-applications-for-secure-edge-deployments-with-the-expanded-nvidia-metropolis-partner-program/) — Metropolis 伙伴计划新增认证，确保边缘应用安全部署。
+- **03-03** [Latest Releases and Resources: March 3-9](https://developer.nvidia.com/blog/latest-releases-and-resources-march-3-9/) — 最新发布与资源（3 月 3–9 日）。
+- **03-07** [Deploy AI Workloads at Scale with Bottlerocket and NVIDIA-Powered Amazon EC2 Instances](https://developer.nvidia.com/blog/deploy-ai-workloads-at-scale-with-bottlerocket-and-nvidia-powered-amazon-ec2-instances/) — AWS 与 NVIDIA 合作的 Bottlerocket 容器系统支持所有 NVIDIA GPU 实例。
+- **03-09** [Accelerating Quantum Circuit Simulation with NVIDIA cuStateVec](https://developer.nvidia.com/blog/accelerating-quantum-circuit-simulation-with-nvidia-custatevec/) — 用 cuStateVec 加速基于状态向量的量子电路模拟。
+- **03-09** [Do I Need to Update My Data Center Network?](https://developer.nvidia.com/blog/do-i-need-to-update-my-data-center-network/) — 数据中心网络需要升级吗？
+- **03-09** [Insider’s Guide to GTC: Computer Vision, NLP, Recommenders, and Robotics](https://developer.nvidia.com/blog/insiders-guide-to-gtc-computer-vision-nlp-recommenders-and-robotics/) — GTC 指南：计算机视觉、NLP、推荐与机器人。
+- **03-10** [AI and Drug Discovery Q&A: NVIDIA Genomics with Johnny Israeli](https://developer.nvidia.com/blog/ai-and-drug-discovery-qa-nvidia-genomics-with-jonny-israeli/) — AI 与药物发现问答：NVIDIA 基因组团队 Johnny Israeli。
+- **03-10** [Insider’s Guide to GTC: AR/VR, Rendering, Simulation, and Video Streaming](https://developer.nvidia.com/blog/insiders-guide-to-gtc-ar-vr-rendering-simulation-and-video-streaming/) — GTC 指南：AR/VR、渲染、仿真与视频串流。
+- **03-10** [Insider’s Guide to GTC: Cybersecurity, Data Center, Data Science, and Networking](https://developer.nvidia.com/blog/insiders-guide-to-gtc-cybersecurity-data-center-data-science-and-networking/) — GTC 指南：网络安全、数据中心、数据科学与网络。
+- **03-10** [Latest Releases and Resources: March 10-16](https://developer.nvidia.com/blog/latest-releases-and-resources-march-10-16/) — 最新发布与资源（3 月 10–16 日）。
+- **03-10** [Learn to Build in the Omniverse from Experts in 3D Design and Simulation at NVIDIA GTC](https://developer.nvidia.com/blog/learn-to-build-in-the-omniverse-from-experts-in-3d-design-and-simulation-at-nvidia-gtc/) — GTC Omniverse 开发者日。
+- **03-11** [Managing Edge AI with the NVIDIA LaunchPad Free Trial](https://developer.nvidia.com/blog/managing-edge-ai-with-fleet-command-and-launchpad/) — 在 LaunchPad 上免费试用 Fleet Command。
+- **03-14** [Delivering One-Click VR Streaming Using Innoactive Portal and NVIDIA CloudXR](https://developer.nvidia.com/blog/delivering-one-click-vr-streaming-using-innoactive-portal-and-nvidia-cloudxr/) — 用 Innoactive Portal 和 CloudXR 实现一键 VR 串流。
+- **03-14** [Expanding Hybrid-Cloud Support in Virtualized Data Centers with New NVIDIA AI Enterprise Integrations](https://developer.nvidia.com/blog/expanding-hybrid-cloud-support-in-virtualized-data-centers-with-new-nvidia-ai-enterprise-integrations/) — AI Enterprise 新增 VMware Cloud Foundation 等混合云集成。
+- **03-14** [Jetson Project of the Month: Creating Intelligent Music with the Neurorack Deep AI-based Synthesizer](https://developer.nvidia.com/blog/jetson-neurorack-deep-ai-synthesizer/) — Jetson 月度项目：Neurorack，基于深度生成模型的合成器。
+- **03-16** [Send Instant Business Payments with Photon Commerce’s Financial AI Platform](https://developer.nvidia.com/blog/send-instant-business-payments-with-photon-commerces-financial-ai-platform/) — Photon Commerce 的金融 AI 平台实现即时企业支付。
+- **03-17** [Meet the Experts Leading Innovative DLI Workshops at NVIDIA GTC](https://developer.nvidia.com/blog/nvidia-certified-instructors-you-might-meet-during-dli-workshop-at-gtc/) — GTC 期间 DLI 工作坊讲师介绍。
+- **03-18** [Accelerating Lossless GPU Compression with New Flexible Interfaces in NVIDIA nvCOMP](https://developer.nvidia.com/blog/accelerating-lossless-gpu-compression-with-new-flexible-interfaces-in-nvidia-nvcomp/) — nvCOMP 新的高层和低层接口，加速 GPU 无损压缩。
+- **03-21** [Guide to Computer Vision: Why It Matters and How It Helps Solve Problems](https://developer.nvidia.com/blog/guide-to-computer-vision-why-it-matters-and-how-it-helps-solve-problems/) — 计算机视觉指南：原理、常见任务与应用。
+- **03-22** [Boosting Ultrarapid Nanopore Sequencing Analysis on NVIDIA DGX A100](https://developer.nvidia.com/blog/boosting-ultra-rapid-nanopore-sequencing-analysis-on-nvidia-dgx-a100/) — 在 DGX A100 上加速超快速纳米孔测序分析。
+- **03-22** [Create 3D Virtual Worlds with New Releases, Expansions, and Toolkits from NVIDIA Omniverse](https://developer.nvidia.com/blog/create-3d-virtual-worlds-with-new-releases-expansions-and-toolkits-from-nvidia-omniverse/) — GTC 2022：Omniverse 发布新应用、扩展和工具包。
+- **03-22** [Jumpstarting Link-Level Simulations with NVIDIA Sionna](https://developer.nvidia.com/blog/jumpstarting-link-level-simulations-with-sionna/) — Sionna：GPU 加速的开源链路级通信仿真库。
+- **03-22** [Major Updates to NVIDIA AI Software Advancing Speech, Recommenders, Inference, and More Announced at NVIDIA GTC 2022](https://developer.nvidia.com/blog/major-updates-to-nvidia-ai-software-advancing-speech-recommenders-inference-and-more-announced-at-nvidia-gtc-2022/) — GTC 2022 AI 软件更新：Riva 2.0、Merlin 1.0、Triton 新功能等。
+- **03-22** [New Sensor Partners Expand Surgical, Ultrasound, and Data Acquisition Capabilities in the NVIDIA Clara Holoscan Platform](https://developer.nvidia.com/blog/new-sensor-partners-expand-surgical-ultrasound-and-data-acquisition-capabilities-in-the-clara-holoscan-platform/) — Clara Holoscan 新增手术、超声和数据采集传感器伙伴。
+- **03-22** [NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/) — Hopper 架构深度解析：H100 GPU 的一切。
+- **03-22** [Supercharge AI-Powered Robotics Prototyping and Edge AI Applications with the Jetson AGX Orin Developer Kit](https://developer.nvidia.com/blog/supercharge-ai-powered-robotics-prototyping-and-edge-ai-applications-with-the-jetson-agx-orin-developer-kit/) — Jetson AGX Orin 开发套件：性能是上一代的 8 倍。
+- **03-23** [Boosting Application Performance with GPU Memory Prefetching](https://developer.nvidia.com/blog/boosting-application-performance-with-gpu-memory-prefetching/) — 用显式预取隐藏内存延迟，提升 CUDA 应用性能。
+- **03-23** [Creating Differentiable Graphics and Physics Simulation in Python with NVIDIA Warp](https://developer.nvidia.com/blog/creating-differentiable-graphics-and-physics-simulation-in-python-with-nvidia-warp/) — Warp：用 Python 编写可微分的图形与物理仿真代码。
+- **03-23** [Deploying XR Applications in Private Networks on a Server Platform](https://developer.nvidia.com/blog/deploying-xr-applications-in-private-networks-on-a-server-platform/) — 在服务器平台上部署私有网络 XR 应用。
+- **03-23** [Supercharging AI-Accelerated Cybersecurity Threat Detection](https://developer.nvidia.com/blog/supercharging-ai-accelerated-cybersecurity-threat-detection/) — Morpheus 正式开放下载，AI 网络威胁检测性能提升最多千倍。
+- **03-24** [Latest Releases and Resources: NVIDIA GTC 2022](https://developer.nvidia.com/blog/latest-releases-and-resources-nvidia-gtc-2022/) — GTC 2022 发布汇总：HPC SDK、cuQuantum、Nsight 2022.2 等。
+- **03-24** [New Ray-Tracing, AI, Cloud, and Virtual World Tools Simplify Game Development at GDC 2022](https://developer.nvidia.com/blog/new-ray-tracing-ai-cloud-and-virtual-world-tools-streamline-game-development-at-gdc-2022/) — GDC 2022：光追、AI、云和虚拟世界新工具简化游戏开发。
+- **03-24** [Record, Edit, and Rewind in Virtual Reality with NVIDIA VR Capture and Replay](https://developer.nvidia.com/blog/record-edit-and-rewind-in-virtual-reality-with-nvidia-vr-capture-and-replay/) — VR Capture and Replay：录制并回放 VR 会话，用于性能测试和排错。
+- **03-24** [Segment Objects without Masks and Reduce Annotation Effort Using the DiscoBox DL Framework](https://developer.nvidia.com/blog/segment-objects-without-masks-and-reduce-annotation-effort-using-the-discobox-dl-framework/) — DiscoBox：无需掩码标注的弱监督物体分割框架。
+- **03-28** [Build Speech AI in Multiple Languages and Train Large Language Models with the Latest from Riva and NeMo Framework](https://developer.nvidia.com/blog/build-speech-ai-in-multiple-languages-and-train-large-language-models-with-the-latest-from-riva-and-nemo-megatron/) — GTC 对话 AI 发布回顾：Riva 多语言语音与 NeMo 大模型训练。
+- **03-29** [Metropolis Spotlight: MarshallAI Optimizes Traffic Management while Reducing Carbon Emissions](https://developer.nvidia.com/blog/metropolis-spotlight-marshallai-optimizes-traffic-management-while-reducing-carbon-emissions/) — Metropolis 聚焦：MarshallAI 优化交通管理并减少碳排放。
+- **03-30** [Build Mainstream Servers for AI Training and 5G with the NVIDIA H100 CNX](https://developer.nvidia.com/blog/build-mainstream-servers-for-ai-training-and-5g-with-the-nvidia-h100-cnx/) — H100 CNX：把 GPU 与网卡融合，面向 AI 训练和 5G 的主流服务器。
+- **03-31** [Merge Sort Explained: A Data Scientist’s Algorithm Guide](https://developer.nvidia.com/blog/merge-sort-explained-a-data-scientists-algorithm-guide/) — 归并排序详解：数据科学家算法指南。
+
+## 4 月（31 篇）
+
+- **04-05** [Choosing a Server for Deep Learning Training](https://developer.nvidia.com/blog/choosing-a-server-for-deep-learning-training/) — 如何为深度学习训练选择服务器。
+- **04-05** [Shaping the Future of Graphics with NVIDIA Technologies in Unreal Engine 5](https://developer.nvidia.com/blog/shaping-the-future-of-graphics-with-nvidia-technologies-in-unreal-engine-5/) — 虚幻引擎 5 发布，NVIDIA 提供 RTX 关键技术支持。
+- **04-05** [Training a Recommender System on DGX A100 with 100B+ Parameters in TensorFlow 2](https://developer.nvidia.com/blog/training-a-recommender-system-on-dgx-a100-with-100b-parameters-in-tensorflow-2/) — 在 DGX A100 上用 TensorFlow 2 训练千亿参数推荐系统（模型并行加数据并行）。
+- **04-06** [Building an Edge Strategy: Cost Factors](https://developer.nvidia.com/blog/building-an-edge-strategy-cost-factors/) — 制定边缘策略：成本因素。
+- **04-06** [Getting the Best Performance on MLPerf Inference 2.0](https://developer.nvidia.com/blog/getting-the-best-performance-on-mlperf-inference-2-0/) — MLPerf 推理 2.0：NVIDIA 领先，Jetson AGX Orin 性能提升 5 倍。
+- **04-06** [Run Jupyter Notebooks on Google Cloud with New One Click Deploy Feature in the NGC Catalog](https://developer.nvidia.com/blog/run-jupyter-notebooks-on-google-cloud-with-new-one-click-deploy-feature-in-the-ngc-catalog/) — NGC 支持一键在 Google Cloud 上运行 Jupyter Notebook。
+- **04-07** [Developers Drive DPU Evolution in the NVIDIA DOCA Hackathon](https://developer.nvidia.com/blog/developers-drive-dpu-evolution-in-the-nvidia-doca-hackathon/) — 欧洲 DOCA 黑客松：视频处理、存储等 DPU 创新。
+- **04-08** [Accelerating Climate Change Mitigation with Machine Learning: The Case of Carbon Storage](https://developer.nvidia.com/blog/accelerating-climate-change-mitigation-with-machine-learning-the-case-of-carbon-storage/) — 用新型神经算子 U-FNO 加速碳封存模拟。
+- **04-08** [Choosing a Development Environment for NVIDIA BlueField DPU Applications](https://developer.nvidia.com/blog/choosing-a-development-environment-for-bluefield-dpu-applications/) — 为 BlueField DPU 应用选择开发环境。
+- **04-08** [Delivering Server-Class Performance at the Edge with NVIDIA Jetson Orin](https://developer.nvidia.com/blog/delivering-server-class-performance-at-the-edge-with-nvidia-jetson-orin/) — Jetson Orin 在边缘提供服务器级性能：四款模组开发入门。
+- **04-08** [Extending Block-Cyclic Tensors for Multi-GPU with NVIDIA cuTENSORMg](https://developer.nvidia.com/blog/extending-block-cyclic-tensors-for-multi-gpu-with-nvidia-cutensormg/) — cuTENSORMg：把张量缩并分布到多 GPU。
+- **04-12** [Capture 6x Better Temporal Resolution Cardiac Imaging at any Heart Rate with Fujifilm Healthcare Cardio StillShot](https://developer.nvidia.com/blog/capture-6x-better-temporal-resolution-cardiac-imaging-at-any-heart-rate-with-fujifilm-healthcare-cardio-stillshot/) — 富士胶片医疗用 GPU 开发 Cardio StillShot，任意心率下获得 6 倍时间分辨率心脏成像。
+- **04-13** [Fast Fine-Tuning of AI Transformers Using RAPIDS Machine Learning](https://developer.nvidia.com/blog/fast-fine-tuning-of-ai-transformers-using-rapids-machine-learning/) — 用 RAPIDS cuML 支持向量机快速微调 Transformer。
+- **04-14** [Metropolis Spotlight: Bluecity Combines Vision AI and Lidar for Real-Time Road Safety and Traffic Congestion](https://developer.nvidia.com/blog/metropolis-spotlight-bluecity-combines-vision-ai-and-lidar-for-real-time-road-safety-and-traffic-congestion/) — Metropolis 聚焦：Bluecity 结合视觉 AI 与激光雷达改善道路安全。
+- **04-14** [Scaling AI for Financial Services with Full-Stack Solutions to Implementation Challenges](https://developer.nvidia.com/blog/scaling-ai-for-financial-services-with-full-stack-solutions-to-implementation-challenges/) — 用全栈方案解决金融服务规模化 AI 的难题。
+- **04-18** [Multi-GPU Programming with Standard Parallel C++, Part 1](https://developer.nvidia.com/blog/multi-gpu-programming-with-standard-parallel-c-part-1/) — 用标准并行 C++ 进行多 GPU 编程（一）。
+- **04-18** [Multi-GPU Programming with Standard Parallel C++, Part 2](https://developer.nvidia.com/blog/multi-gpu-programming-with-standard-parallel-c-part-2/) — 用标准并行 C++ 进行多 GPU 编程（二）。
+- **04-19** [Hierarchical Risk Parity on RAPIDS: An ML Approach to Portfolio Allocation](https://developer.nvidia.com/blog/hierarchical-risk-parity-on-rapids-an-ml-approach-to-portfolio-allocation/) — 在 RAPIDS 上实现层次风险平价（HRP）投资组合配置。
+- **04-19** [Implementing Real-Time, Multi-Camera Pipelines with NVIDIA Jetson](https://developer.nvidia.com/blog/implementing-real-time-multi-camera-pipelines-with-nvidia-jetson/) — 在 Jetson 上实现实时多摄像头流水线。
+- **04-19** [Integrating the Nav2 Stack with NVIDIA Isaac ROS GEMs](https://developer.nvidia.com/blog/integrating-the-nav2-stack-with-nvidia-isaac-ros-gems/) — 把 Nav2 导航栈与 Isaac ROS GEM 集成。
+- **04-20** [Raising the Bar for Path-Traced Rendering in Unreal Engine 5: Q&A with 3D Artist Daniel Martinger](https://developer.nvidia.com/blog/raising-the-bar-for-path-traced-rendering-in-unreal-engine-5-qa-with-3d-artist-daniel-martinger/) — 访谈 3D 艺术家 Daniel Martinger：在虚幻 5 中做路径追踪渲染。
+- **04-20** [Why There is No Ideal Data Center Network Design](https://developer.nvidia.com/blog/why-there-is-no-ideal-data-center-network-design/) — 为什么没有理想的数据中心网络设计。
+- **04-21** [Building Scientifically Accurate Digital Twins Using NVIDIA PhysicsNeMo with NVIDIA Omniverse and AI](https://developer.nvidia.com/blog/building-scientifically-accurate-digital-twins-using-physicsnemo-with-omniverse-and-ai/) — 结合 Omniverse 与 AI，用物理 AI 工具包（当时名 Modulus，后为 PhysicsNeMo）构建科学精确的数字孪生。
+- **04-21** [Introducing NVIDIA HGX H100: An Accelerated Server Platform for AI and High-Performance Computing](https://developer.nvidia.com/blog/introducing-nvidia-hgx-h100-an-accelerated-server-platform-for-ai-and-high-performance-computing/) — HGX H100：基于 Hopper 的 AI 与 HPC 服务器平台。
+- **04-25** [Identifying Shader Limiters with the Shader Profiler in NVIDIA Nsight Graphics](https://developer.nvidia.com/blog/identifying-shader-limiters-with-the-shader-profiler-in-nvidia-nsight-graphics/) — 用 Nsight Graphics 着色器分析器找出着色器瓶颈。
+- **04-26** [Accelerating Cloud-Ready Infrastructure and Kubernetes with Red Hat OpenShift and the NVIDIA BlueField DPU](https://developer.nvidia.com/blog/accelerating-cloud-ready-infrastructure-and-kubernetes-with-red-hat-openshift-and-bluefield-dpu/) — 用 Red Hat OpenShift 和 BlueField DPU 加速云就绪基础设施。
+- **04-26** [Improving Diffusion Models as an Alternative To GANs, Part 1](https://developer.nvidia.com/blog/improving-diffusion-models-as-an-alternative-to-gans-part-1/) — 改进扩散模型作为 GAN 的替代（一）：扩散模型介绍。
+- **04-26** [Improving Diffusion Models as an Alternative To GANs, Part 2](https://developer.nvidia.com/blog/improving-diffusion-models-as-an-alternative-to-gans-part-2/) — 改进扩散模型作为 GAN 的替代（二）：NVIDIA 加速采样的三种技术。
+- **04-27** [Improving Player Performance with Low Latency as Evident from FPS Aim Trainer Experiments](https://developer.nvidia.com/blog/improving-player-performance-with-low-latency-as-evident-from-fps-aim-trainer-experiments/) — 瞄准训练实验证明低延迟能提升玩家表现。
+- **04-28** [Boosting Inline Packet Processing Using DPDK and GPUdev with GPUs](https://developer.nvidia.com/blog/optimizing-inline-packet-processing-using-dpdk-and-gpudev-with-gpus/) — 用 DPDK 和 GPUdev 在 GPU 上内联处理网络包。
+- **04-28** [Updating the CUDA Linux GPG Repository Key](https://developer.nvidia.com/blog/updating-the-cuda-linux-gpg-repository-key/) — CUDA Linux 软件源 GPG 签名密钥更新。
+
+## 5 月（42 篇）
+
+- **05-04** [Five Features for Enhancing Your Workspace with NVIDIA RTX Software](https://developer.nvidia.com/blog/five-features-for-enhancing-your-workspace-with-nvidia-rtx-software/) — 用 RTX Desktop Manager 和 RTX Experience 改善工作空间的五个功能。
+- **05-04** [Jetson Project of the Month: LiveChess2FEN Provides Real-Time Game Analysis](https://developer.nvidia.com/blog/jetson-project-of-the-month-livechess2fen-provides-real-time-game-analysis/) — Jetson 月度项目：LiveChess2FEN 实时数字化棋局。
+- **05-05** [Bolster Network, Storage, and Security Infrastructure Services with NVIDIA DOCA 1.3](https://developer.nvidia.com/blog/bolster-network-storage-and-security-infrastructure-services-with-nvidia-doca-1-3/) — DOCA 1.3 增强网络、存储和安全基础设施服务。
+- **05-05** [Developing and Deploying AI-powered Robots with NVIDIA Isaac Sim and NVIDIA TAO](https://developer.nvidia.com/blog/developing-and-deploying-ai-powered-robots-with-nvidia-isaac-sim-and-nvidia-tao/) — 用 Isaac Sim 合成数据和 TAO 开发、部署 AI 机器人。
+- **05-05** [Neural Network Generates Global Tree Height Map, Reveals Carbon Stock Potential](https://developer.nvidia.com/blog/neural-network-generates-global-tree-height-map-reveals-carbon-stock-potential/) — 卷积神经网络集成生成全球树高图，揭示碳储量潜力。
+- **05-05** [New on NGC: One Click Deploy, AI Models for Speech and Computer Vision, and More](https://developer.nvidia.com/blog/new-on-ngc-one-click-deploy-ai-models-for-speech-and-computer-vision-and-more/) — NGC 新增一键部署、语音与视觉模型等。
+- **05-05** [Optimizing Access to Parquet Data with fsspec](https://developer.nvidia.com/blog/optimizing-access-to-parquet-data-with-fsspec/) — 用 fsspec 的 Parquet 感知缓存优化远程数据访问。
+- **05-06** [Accelerating High-Volume Manufacturing for Inverse Lithography Technology](https://developer.nvidia.com/blog/accelerating-high-volume-manufacturing-for-inverse-lithography-technology/) — 把逆向光刻技术（ILT）引擎移植到 GPU，加速大规模制造。
+- **05-09** [Generating Synthetic Data with Transformers: A Solution for Enterprise Data Challenges](https://developer.nvidia.com/blog/generating-synthetic-data-with-transformers-a-solution-for-enterprise-data-challenges/) — 用 Transformer 生成合成表格数据，解决企业数据隐私难题。
+- **05-09** [Migrating from Onyx to NVIDIA Cumulus Linux](https://developer.nvidia.com/blog/migrating-from-onyx-to-nvidia-cumulus-linux/) — 从 Onyx 迁移到 Cumulus Linux。
+- **05-10** [Testing Container Images Against Multiple Platforms with Container Canary](https://developer.nvidia.com/blog/testing-container-images-against-multiple-platforms-with-container-canary/) — 用 Container Canary 在多平台上测试容器镜像。
+- **05-11** [Accelerating AI Inference Workloads with NVIDIA A30 GPU](https://developer.nvidia.com/blog/accelerating-ai-inference-workloads-with-nvidia-a30-gpu/) — 用 A30 GPU 加速 AI 推理工作负载。
+- **05-11** [Advanced API Performance: Clears](https://developer.nvidia.com/blog/advanced-api-performance-clears/) — 高级 API 性能：清除（Clear）操作。
+- **05-11** [Discover Industry Breakthroughs Using AI Technology at Microsoft Build 2022](https://developer.nvidia.com/blog/discover-industry-breakthroughs-using-ai-technology-at-microsoft-build-2022/) — Microsoft Build 2022 上的 NVIDIA AI 技术。
+- **05-11** [Optimize Your Ray Tracing Graphics with the New NVIDIA RTX Branch of Unreal Engine 5](https://developer.nvidia.com/blog/optimize-your-ray-tracing-graphics-with-the-new-nvidia-rtx-branch-of-unreal-engine-5/) — NVIDIA RTX 虚幻引擎 5 分支发布。
+- **05-12** [Choosing a Server for Deep Learning Inference](https://developer.nvidia.com/blog/choosing-a-server-for-deep-learning-inference/) — 如何为深度学习推理选择服务器。
+- **05-12** [Getting Started with NVIDIA Instant NeRFs](https://developer.nvidia.com/blog/getting-started-with-nvidia-instant-nerfs/) — Instant NeRF 入门实践。
+- **05-12** [Optimizing Enterprise IT Workloads with NVIDIA-Certified Systems](https://developer.nvidia.com/blog/optimizing-enterprise-it-workloads-with-nvidia-certified-systems/) — 用 NVIDIA 认证系统优化企业 IT 工作负载。
+- **05-13** [Accelerating the Pony AV Sensor Data Processing Pipeline](https://developer.nvidia.com/blog/accelerating-the-pony-av-sensor-data-processing-pipeline/) — 小马智行用 GPU 加速自动驾驶传感器数据处理。
+- **05-16** [Advanced API Performance: Variable Rate Shading](https://developer.nvidia.com/blog/advanced-api-performance-variable-rate-shading/) — 高级 API 性能：可变速率着色。
+- **05-16** [Build Scalable Immersive Experiences with Networking APIs, Swift Support, and More Using NVIDIA CloudXR 3.2](https://developer.nvidia.com/blog/build-scalable-immersive-experiences-with-networking-apis-swift-support-and-more-using-nvidia-cloudxr-3-2/) — CloudXR 3.2：网络 API、Swift 支持等。
+- **05-16** [Designing a New Net for Phishing Detection with NVIDIA Morpheus](https://developer.nvidia.com/blog/designing-a-new-net-for-phishing-detection-with-nvidia-morpheus/) — 用 Morpheus 检测钓鱼邮件，准确率达 99%。
+- **05-16** [Steps to Getting Started with Edge AI](https://developer.nvidia.com/blog/steps-to-getting-started-with-edge-ai/) — 边缘 AI 入门的五个步骤。
+- **05-17** [Enhancing Zero Trust Security with Data](https://developer.nvidia.com/blog/enhancing-zero-trust-security-with-data/) — 用数据增强零信任安全。
+- **05-17** [Step-by-Step Guide to Building a Machine Learning Application with RAPIDS](https://developer.nvidia.com/blog/step-by-step-guide-to-building-a-machine-learning-application-with-rapids/) — 用 RAPIDS 构建机器学习应用的分步指南。
+- **05-18** [Building Software-Defined Smart Grid Technology](https://developer.nvidia.com/blog/building-software-defined-smart-grid-technology/) — 边缘 AI 与 HPC 推动软件定义智能电网。
+- **05-19** [NVIDIA Releases Open-Source GPU Kernel Modules](https://developer.nvidia.com/blog/nvidia-releases-open-source-gpu-kernel-modules/) — NVIDIA 开源 Linux GPU 内核模块。
+- **05-20** [Best Practices: Explainable AI Powered by Synthetic Data](https://developer.nvidia.com/blog/best-practices-explainable-ai-powered-by-synthetic-data/) — 用合成数据验证可解释 AI 的最佳实践（金融）。
+- **05-23** [Better Together: Accelerating AI Model Development with Lexset Synthetic Data and NVIDIA TAO](https://developer.nvidia.com/blog/better-together-accelerating-ai-model-development-with-lexset-synthetic-data-and-nvidia-tao/) — 结合 Lexset 合成数据与 TAO 加速模型开发。
+- **05-23** [Identifying the Best AI Model Serving Configurations at Scale with NVIDIA Triton Model Analyzer](https://developer.nvidia.com/blog/identifying-the-best-ai-model-serving-configurations-at-scale-with-triton-model-analyzer/) — 用 Triton Model Analyzer 寻找最佳模型服务配置。
+- **05-23** [Implementing Industrial Inference Pipelines for Smart Manufacturing](https://developer.nvidia.com/blog/implementing-industrial-inference-pipelines-for-smart-manufacturing/) — Sansera 用 Triton 构建工业推理流水线，改进质检。
+- **05-23** [The Future of Computer Vision](https://developer.nvidia.com/blog/the-future-of-computer-vision/) — 计算机视觉的未来：云服务、AutoML 与 Transformer。
+- **05-24** [Improve Perception Performance for ROS 2 Applications with NVIDIA Isaac Transport for ROS](https://developer.nvidia.com/blog/improve-perception-performance-for-ros-2-applications-with-nvidia-isaac-transport-for-ros/) — Isaac Transport for ROS（NITROS）提升 ROS 2 感知性能。
+- **05-24** [NVIDIA Experts Explore Robotics, GNNs, and NLP Advancements at the WeAreDevelopers World Congress](https://developer.nvidia.com/blog/nvidia-experts-explore-robotics-gnns-and-nlp-advancements-at-the-wearedevelopers-world-congress/) — NVIDIA 专家在 WeAreDevelopers 大会讲机器人、GNN 与 NLP。
+- **05-24** [Optimizing Your Data Center Network](https://developer.nvidia.com/blog/optimizing-your-data-center-network/) — 优化数据中心网络。
+- **05-25** [An Introduction to Edge Computing: Common Questions and Resources for Success](https://developer.nvidia.com/blog/an-introduction-to-edge-computing-common-questions-and-resources-for-success/) — 边缘计算入门：常见问题与资源。
+- **05-25** [Training a State-of-the-Art ImageNet-1K Visual Transformer Model using NVIDIA DGX SuperPOD](https://developer.nvidia.com/blog/training-a-state-of-the-art-imagenet-1k-visual-transformer-model-using-nvidia-dgx-superpod/) — 在 DGX SuperPOD 上训练 ImageNet-1K 最先进的视觉 Transformer（VOLO）。
+- **05-26** [The Computational Fluid Dynamics Revolution Driven by GPU Acceleration](https://developer.nvidia.com/blog/computational-fluid-dynamics-revolution-driven-by-gpu-acceleration/) — GPU 加速推动计算流体力学革命（Ansys、西门子相继支持）。
+- **05-26** [Making Robotics Easier with BenchBot and NVIDIA Isaac Sim](https://developer.nvidia.com/blog/making-robotics-easier-with-benchbot-and-isaac-sim/) — 用 BenchBot 和 Isaac Sim 简化机器人研究。
+- **05-27** [Boosting Data Ingest Throughput with GPUDirect Storage and RAPIDS cuDF](https://developer.nvidia.com/blog/boosting-data-ingest-throughput-with-gpudirect-storage-and-rapids-cudf/) — 用 GPUDirect Storage 和 cuDF 提升数据读取吞吐。
+- **05-27** [Prototyping Faster with the Newest UDF Enhancements in the NVIDIA cuDF API](https://developer.nvidia.com/blog/prototyping-faster-using-udfs-and-new-cudf-features/) — cuDF 的 UDF 新增强：按单行思路编写代码。
+- **05-31** [Improve Guidance and Performance Visualization with the New Nsight Compute](https://developer.nvidia.com/blog/improve-guidance-and-performance-visualization-with-the-new-nsight-compute/) — Nsight Compute 2022.2：改进引导分析与性能可视化。
+
+## 6 月（35 篇）
+
+- **06-01** [Automate Network Monitoring and Reduce Downtime with the Latest Release of NVIDIA NetQ](https://developer.nvidia.com/blog/automate-network-monitoring-and-reduce-downtime-with-the-latest-release-of-nvidia-netq/) — 新版 NetQ：监控 DPU、验证 RoCE、流遥测分析。
+- **06-01** [Writing Ray Tracing Applications in Python Using the Numba Extension for PyOptiX](https://developer.nvidia.com/blog/writing-ray-tracing-apps-in-python-using-numba-for-pyoptix/) — 用 Numba 扩展在 Python 中编写 PyOptiX 光追程序。
+- **06-02** [Build 3D Virtual Worlds at Human Scale with the NVIDIA Omniverse XR App](https://developer.nvidia.com/blog/build-3d-virtual-worlds-at-human-scale-with-the-nvidia-omniverse-xr-app/) — Omniverse XR 应用测试版：以真人尺度构建 3D 虚拟世界。
+- **06-02** [Facing the Edge Data Challenge with HPC + AI](https://developer.nvidia.com/blog/facing-the-edge-data-challenge-with-hpc-ai/) — Holoscan for HPC：用 HPC + AI 应对边缘数据挑战。
+- **06-02** [Fueling High-Performance Computing with Full-Stack Innovation](https://developer.nvidia.com/blog/fueling-high-performance-computing-with-full-stack-innovation/) — A100 平台以全栈创新推动 HPC。
+- **06-02** [Real-Time AI Model Aims to Help Protect the Great Barrier Reef](https://developer.nvidia.com/blog/real-time-ai-model-aims-to-help-protect-the-great-barrier-reef/) — Google 与澳大利亚国家科学机构训练 AI 实时保护大堡礁。
+- **06-03** [Understanding When To Use DOCA Drivers and DOCA Libraries](https://developer.nvidia.com/blog/understanding-when-to-use-doca-drivers-and-doca-libraries/) — 何时使用 DOCA 驱动，何时使用 DOCA 库。
+- **06-06** [Scale Cancer Genome Sequencing Analysis and Variant Annotation Using NVIDIA Clara Parabricks 3.8](https://developer.nvidia.com/blog/scale-cancer-genome-sequencing-analysis-and-variant-annotation-using-nvidia-clara-parabricks-3-8/) — Clara Parabricks 3.8：快速变异注释与临床肿瘤单样本变异检测。
+- **06-06** [Simplify AI Model Development with the Latest TAO Toolkit Release](https://developer.nvidia.com/blog/simplify-ai-model-development-with-the-latest-tao-toolkit-release/) — 新版 TAO：新预训练模型、ONNX 权重导入等。
+- **06-07** [Stop Modern Security Attacks in Real Time with ARIA Cybersecurity and NVIDIA](https://developer.nvidia.com/blog/stop-modern-security-attacks-in-real-time-with-aria-cybersecurity-and-nvidia/) — ARIA 零信任网关用 BlueField DPU 实时阻止攻击。
+- **06-08** [Getting AI Applications Ready for Cloud-Native](https://developer.nvidia.com/blog/getting-ai-applications-ready-for-cloud-native/) — 让 AI 应用为云原生做好准备。
+- **06-12** [Using Fortran Standard Parallel Programming for GPU Acceleration](https://developer.nvidia.com/blog/using-fortran-standard-parallel-programming-for-gpu-acceleration/) — 把 Fortran 应用重构为 do concurrent 标准并行的经验。
+- **06-15** [Improved Interoperability between VPI and PyTorch](https://developer.nvidia.com/blog/improved-interoperability-between-vpi-and-pytorch/) — 改进 VPI 与 PyTorch 的互操作。
+- **06-16** [Accelerating Quantized Networks with the NVIDIA QAT Toolkit for TensorFlow and NVIDIA TensorRT](https://developer.nvidia.com/blog/accelerating-quantized-networks-with-qat-toolkit-and-tensorrt/) — 用 TensorFlow 量化感知训练工具包和 TensorRT 加速量化网络。
+- **06-16** [Exploring NVIDIA TensorRT Engines with TREx](https://developer.nvidia.com/blog/exploring-tensorrt-engines-with-trex/) — 用 TREx 探索 TensorRT 引擎。
+- **06-16** [Improving GPU Utilization in Kubernetes](https://developer.nvidia.com/blog/improving-gpu-utilization-in-kubernetes/) — 在 Kubernetes 中用 GPU 时间片提升利用率。
+- **06-16** [Minimizing Storage Usage on Jetson](https://developer.nvidia.com/blog/minimizing-storage-usage-on-jetson/) — 在 Jetson 上最小化存储占用。
+- **06-17** [Boost AI Medical Device Streaming Workflows with the NVIDIA Clara Holoscan SDK](https://developer.nvidia.com/blog/boost-ai-medical-device-streaming-workflows-with-the-clara-holoscan-sdk/) — Clara Holoscan SDK 0.2：实时 AI 推理与高速 I/O，加速医疗设备流处理。
+- **06-17** [Expedite the Development, Testing, and Training of AI Robots with Isaac Sim](https://developer.nvidia.com/blog/expedite-the-development-testing-and-training-of-ai-robots-with-isaac-sim/) — 新版 Isaac Sim：支持 Isaac Gym 强化学习、Isaac Cortex 等。
+- **06-21** [AI is Changing How Enterprises Manage Edge Applications](https://developer.nvidia.com/blog/ai-is-changing-how-enterprises-manage-edge-applications/) — AI 正在改变企业管理边缘应用的方式。
+- **06-21** [Building a Computer Vision Application to Recognize Human Activities](https://developer.nvidia.com/blog/building-a-computer-vision-application-to-recognize-human-activities/) — 构建识别人体动作的计算机视觉应用。
+- **06-21** [Modernize Your Network Using NetDevOps](https://developer.nvidia.com/blog/modernize-your-network-using-netdevops/) — 用 NetDevOps 现代化网络运维（二）。
+- **06-22** [Novel Transformer Model Achieves State-of-the-Art Benchmarks in 3D Medical Image Analysis](https://developer.nvidia.com/blog/novel-transformer-model-achieves-state-of-the-art-benchmarks-in-3d-medical-image-analysis/) — Swin UNETR：首个大规模 Transformer 自监督 3D 医学影像模型，刷新基准。
+- **06-23** [An Easy Introduction to Speech AI](https://developer.nvidia.com/blog/an-easy-introduction-to-speech-ai/) — 语音 AI 简易入门。
+- **06-23** [Bridging the Divide Between CLI and Automation IT Teams with NVIDIA NVUE](https://developer.nvidia.com/blog/bridging-the-divide-between-cli-and-automation-it-teams-with-nvue/) — 用 NVUE 弥合命令行与自动化团队的分歧。
+- **06-23** [Experimenting with Novel Distributed Applications Using NVIDIA Flare 2.1](https://developer.nvidia.com/blog/experimenting-with-novel-distributed-applications-using-nvidia-flare-2-1/) — 用 NVIDIA FLARE 2.1 实验新型分布式应用。
+- **06-24** [Accelerated Computing Holds the Key to Democratized Drug Discovery](https://developer.nvidia.com/blog/ai-research-holds-the-key-to-affordable-and-accessible-drug-development/) — 《自然·机器智能》专家观点：加速计算是普及药物发现的关键。
+- **06-24** [How to Evaluate AI in Your Vendor’s Cybersecurity Solution](https://developer.nvidia.com/blog/how-to-evaluate-ai-in-your-vendors-cybersecurity-solution/) — 如何评估供应商网络安全方案中的 AI。
+- **06-27** [Boosting Application Performance with GPU Memory Access Tuning](https://developer.nvidia.com/blog/boosting-application-performance-with-gpu-memory-access-tuning/) — 通过 GPU 内存访问调优提升应用性能。
+- **06-27** [Build Custom Synthetic Data Generation Pipelines with Omniverse Replicator](https://developer.nvidia.com/blog/build-custom-synthetic-data-generation-pipelines-with-omniverse-replicator/) — 用 Omniverse Replicator 构建定制合成数据生成流水线。
+- **06-28** [Advanced API Performance: SetStablePowerState](https://developer.nvidia.com/blog/advanced-api-performance-setstablepowerstate/) — 高级 API 性能：SetStablePowerState。
+- **06-28** [Community Spotlight: Democratizing Computer Vision and Conversational AI in Kenya](https://developer.nvidia.com/blog/community-spotlight-democratizing-computer-vision-and-conversational-ai-in-kenya/) — 社区聚焦：在肯尼亚普及计算机视觉与对话 AI。
+- **06-28** [Transformers4Rec: Building Session-Based Recommendations with an NVIDIA Merlin Library](https://developer.nvidia.com/blog/transformers4rec-building-session-based-recommendations-with-an-nvidia-merlin-library/) — Transformers4Rec：用 Merlin 构建基于会话的推荐。
+- **06-29** [Improving Enterprise IT Fraud Prevention](https://developer.nvidia.com/blog/improving-enterprise-it-fraud-prevention/) — 改进企业 IT 欺诈防范需要考虑的基础设施因素。
+- **06-30** [The Full Stack Optimization Powering NVIDIA MLPerf Training v2.0 Performance](https://developer.nvidia.com/blog/boosting-mlperf-training-performance-with-full-stack-optimization/) — MLPerf 训练 v2.0 背后的全栈优化。
+
+## 7 月（45 篇）
+
+- **07-01** [Advanced API Performance: Vulkan Clearing and Presenting](https://developer.nvidia.com/blog/advanced-api-performance-vulkan-clearing-and-presenting/) — 高级 API 性能：Vulkan 清除与呈现。
+- **07-01** [Building a Four-Node Cluster with NVIDIA Jetson Xavier NX](https://developer.nvidia.com/blog/building-a-four-node-cluster-with-nvidia-jetson-xavier-nx/) — 用四块 Jetson Xavier NX 搭建桌面集群。
+- **07-01** [Building Generally Capable AI Agents with MineDojo](https://developer.nvidia.com/blog/building-generally-capable-ai-agents-with-minedojo/) — MineDojo：用《我的世界》训练通用 AI agent 的开源框架。
+- **07-01** [Driving Data Center Innovation Through Ecosystem Partners](https://developer.nvidia.com/blog/driving-data-center-innovation-through-ecosystem-partners/) — 安全、存储和网络厂商加入 DOCA 与 DPU 社区。
+- **07-01** [Speed Up Machine Learning Models with Accelerated WEKA](https://developer.nvidia.com/blog/speed-up-machine-learning-models-with-accelerated-weka/) — 加速版 WEKA：让 WEKA 机器学习工作台用上 GPU。
+- **07-05** [Edge AI is Powering a Safer, Smarter World](https://developer.nvidia.com/blog/edge-ai-is-powering-a-safer-smarter-world/) — NVIDIA 与 IronYun 用边缘 AI 让世界更安全智能。
+- **07-06** [Jetson Project of the Month: Exploring Human-Robot Interactions with Pretrained Models](https://developer.nvidia.com/blog/jetson-project-of-the-month-exploring-human-robot-interactions-with-pretrained-models/) — Jetson 月度项目：用预训练模型探索人机交互的机器人 Mariola。
+- **07-08** [Advancing Robotic Assembly with a Novel Simulation Approach Using NVIDIA Isaac](https://developer.nvidia.com/blog/advancing-robotic-assembly-with-a-novel-simulation-approach-using-nvidia-isaac/) — NVIDIA Isaac 新仿真方法推进机器人装配（接触丰富的交互）。
+- **07-08** [Designing Arithmetic Circuits with Deep Reinforcement Learning](https://developer.nvidia.com/blog/designing-arithmetic-circuits-with-deep-reinforcement-learning/) — NVIDIA 研究者用深度强化学习设计算术电路（PrefixRL）。
+- **07-11** [Advice on Building a Data Science Career: Q&A with Ken Jee](https://developer.nvidia.com/blog/advice-on-building-a-data-science-career-qa-with-ken-jee/) — 数据科学职业建议：Ken Jee 问答。
+- **07-12** [Adapting P-Tuning to Solve Non-English Downstream Tasks](https://developer.nvidia.com/blog/adapting-p-tuning-to-solve-non-english-downstream-tasks/) — 用 P-Tuning 解决非英语下游任务。
+- **07-13** [Ask Me Anything Series: NVIDIA Experts Answer Your Questions Live](https://developer.nvidia.com/blog/ask-me-anything-series-nvidia-experts-answer-your-questions-live/) — “问我任何事”系列：NVIDIA 专家在线答疑。
+- **07-13** [Breaking Data Silos by Integrating MLOps Platforms and Edge Solutions](https://developer.nvidia.com/blog/breaking-data-silos-by-integrating-mlops-platforms-and-edge-solutions/) — 整合 Domino MLOps 平台与 Fleet Command，打通数据孤岛。
+- **07-13** [Building AI Bridge to Expand Vision AI Adoption to Every Industry](https://developer.nvidia.com/blog/building-ai-bridge-to-expand-vision-ai-adoption-to-every-industry/) — AI Bridge 让视觉 AI 应用轻松接入视频管理系统。
+- **07-14** [Build Tools for the 3D World with the Extend the Omniverse Contest](https://developer.nvidia.com/blog/build-tools-for-the-3d-world-with-the-extend-the-omniverse-contest/) — 首届 Omniverse 开发者竞赛：构建 Omniverse 扩展。
+- **07-14** [Insilico Medicine Identifies Therapeutic Targets for ALS With AI](https://developer.nvidia.com/blog/insilico-medicine-identifies-therapeutic-targets-for-als-with-ai/) — 英矽智能用 AI 发现 ALS 治疗靶点。
+- **07-14** [Introducing NVIDIA CUDA-Q: The Platform for Hybrid Quantum-Classical Computing](https://developer.nvidia.com/blog/introducing-cuda-quantum-the-platform-for-hybrid-quantum-classical-computing/) — 发布混合量子-经典计算平台（当时名 QODA，后更名 CUDA Quantum / CUDA-Q）。
+- **07-18** [Remotely Operating Systems and Applications at the Edge](https://developer.nvidia.com/blog/remotely-operating-systems-and-applications-at-the-edge/) — 用 Fleet Command 远程操作边缘系统与应用。
+- **07-18** [Running Multiple Applications on the Same Edge Devices](https://developer.nvidia.com/blog/running-multiple-applications-on-the-same-edge-devices/) — 在 Fleet Command 上用 MIG 在同一边缘设备运行多个应用。
+- **07-20** [Dealing with Outliers Using Three Robust Linear Regression Models](https://developer.nvidia.com/blog/dealing-with-outliers-using-three-robust-linear-regression-models/) — 用三种稳健线性回归模型处理离群点。
+- **07-20** [Edge Computing Is the Next Big Cybersecurity Challenge](https://developer.nvidia.com/blog/edge-computing-is-the-next-big-cybersecurity-challenge/) — F5 用 Morpheus 和 BlueField 应对边缘网络安全挑战。
+- **07-20** [Explore the RTX Platform within Game Engines at New ‘Level Up with NVIDIA’ Webinars](https://developer.nvidia.com/blog/explore-the-nvidia-rtx-platform-within-game-engines-at-new-level-up-with-nvidia-webinars/) — “Level Up with NVIDIA”网络研讨会：游戏引擎中的 RTX 平台。
+- **07-20** [Optimizing and Serving Models with NVIDIA TensorRT and NVIDIA Triton](https://developer.nvidia.com/blog/optimizing-and-serving-models-with-nvidia-tensorrt-and-nvidia-triton/) — 用 TensorRT 和 Triton 优化并服务模型。
+- **07-21** [Choosing the Right Storage for Enterprise AI Workloads](https://developer.nvidia.com/blog/choosing-the-right-storage-for-enterprise-ai-workloads/) — 为企业 AI 工作负载选择合适存储。
+- **07-21** [Differences Between AI Servers and AI Workstations](https://developer.nvidia.com/blog/differences-between-ai-servers-and-ai-workstations/) — AI 服务器与 AI 工作站的区别。
+- **07-21** [Performance Boosts and Enhanced Features in New Nsight Graphics, Nsight Aftermath Releases](https://developer.nvidia.com/blog/performance-boosts-and-enhanced-features-in-new-nsight-graphics-nsight-aftermath-releases/) — Nsight Graphics 2022.3 与 Nsight Aftermath 新版：性能与 Vulkan 优化。
+- **07-21** [Understanding the Need for Time-Sensitive Networking for Critical Applications](https://developer.nvidia.com/blog/understanding-the-need-for-time-sensitive-networking-for-critical-applications/) — 关键应用为什么需要时间敏感网络（TSN）。
+- **07-22** [Integrating NVIDIA Reflex: Q&A with Pathea Head of Technology Jingyang Xu](https://developer.nvidia.com/blog/integrating-reflex-qa-with-pathea-head-of-technology-jingyang-xu/) — 访谈重庄（Pathea）技术负责人：集成 NVIDIA Reflex。
+- **07-25** [Accelerating Cloud-Native Applications at China Mobile Bigcloud](https://developer.nvidia.com/blog/accelerating-cloud-native-applications-at-china-mobile-bigcloud/) — 中国移动大云用 NVIDIA 技术加速云原生应用。
+- **07-25** [Best Practices for Using NVIDIA RTX Ray Tracing (Updated)](https://developer.nvidia.com/blog/best-practices-for-using-nvidia-rtx-ray-tracing-updated/) — NVIDIA RTX 光追最佳实践（更新版）。
+- **07-25** [Faster Text Classification with Naive Bayes and GPUs](https://developer.nvidia.com/blog/faster-text-classification-with-naive-bayes-and-gpus/) — 用朴素贝叶斯和 GPU 加速文本分类。
+- **07-25** [What’s New in NVIDIA AI Enterprise 2.1](https://developer.nvidia.com/blog/whats-new-in-nvidia-ai-enterprise-2-1/) — NVIDIA AI Enterprise 2.1 新内容。
+- **07-26** [A Guide to Understanding Essential Speech AI Terms](https://developer.nvidia.com/blog/a-guide-to-understanding-essential-speech-ai-terms/) — 语音 AI 关键术语指南。
+- **07-26** [Accelerating GPU Applications with NVIDIA Math Libraries](https://developer.nvidia.com/blog/accelerating-gpu-applications-with-nvidia-math-libraries/) — 用 NVIDIA 数学库加速 GPU 应用。
+- **07-26** [Synchronizing Present Calls Between Applications on Distributed Systems with DirectX 12](https://developer.nvidia.com/blog/synchronizing-present-calls-between-applications-on-distributed-systems-with-directx-12/) — 用 DirectX 12 present barrier 同步分布式系统间的画面呈现。
+- **07-27** [Applying Inference over Specific Frame Regions with NVIDIA DeepStream](https://developer.nvidia.com/blog/applying-inference-over-specific-frame-regions-with-nvidia-deepstream/) — 用 DeepStream 只对画面指定区域做推理。
+- **07-27** [Closing the Sim2Real Gap with NVIDIA Isaac Sim and NVIDIA Isaac Replicator](https://developer.nvidia.com/blog/closing-the-sim2real-gap-with-nvidia-isaac-sim-and-nvidia-isaac-replicator/) — 用 Isaac Sim 和 Isaac Replicator 缩小仿真到现实差距。
+- **07-27** [Developing NLP Applications for Healthcare](https://developer.nvidia.com/blog/developing-nlp-applications-to-enhance-clinical-experiences-and-accelerate-drug-discovery/) — 开发医疗 NLP 应用：把非结构化数据转为结构化数据。
+- **07-27** [Enhanced Image Analysis with Multidimensional Image Processing](https://developer.nvidia.com/blog/enhanced-image-analysis-with-multidimensional-image-processing/) — 用 cuCIM 做多维图像处理。
+- **07-28** [Building a Speech-Enabled AI Virtual Assistant with NVIDIA Riva on Amazon EC2](https://developer.nvidia.com/blog/building-a-speech-enabled-ai-virtual-assistant-with-riva-on-amazon-ec2/) — 在 Amazon EC2 上用 Riva 构建语音虚拟助手。
+- **07-28** [Enabling Enterprise Cybersecurity Protection with a DPU-Accelerated, Next-Generation Firewall](https://developer.nvidia.com/blog/enabling-enterprise-cybersecurity-protection-with-a-dpu-accelerated-next-generation-firewall/) — 派拓网络与 NVIDIA 的 DPU 加速下一代防火墙（智能流量卸载）。
+- **07-28** [Experience the Ease of AI Model Creation with the TAO Toolkit on LaunchPad](https://developer.nvidia.com/blog/experience-the-ease-of-ai-model-creation-with-the-tao-toolkit-on-launchpad/) — 在 LaunchPad 上体验 TAO 模型创建。
+- **07-28** [NVIDIA AI Platform Delivers Big Gains for Large Language Models](https://developer.nvidia.com/blog/nvidia-ai-platform-delivers-big-gains-for-large-language-models/) — NVIDIA AI 平台为大语言模型带来大幅加速：新并行技术与超参工具（NeMo Megatron）。
+- **07-29** [Evaluating Data Lakes and Data Warehouses as Machine Learning Data Repositories](https://developer.nvidia.com/blog/evaluating-data-lakes-and-data-warehouses-as-machine-learning-data-repositories/) — 数据湖与数据仓库作为机器学习数据仓库的对比。
+- **07-29** [Getting Started with the Deep Learning Accelerator on NVIDIA Jetson Orin](https://developer.nvidia.com/blog/getting-started-with-the-deep-learning-accelerator-on-nvidia-jetson-orin/) — 在 Jetson Orin 上使用深度学习加速器（DLA）。
+
+## 8 月（37 篇）
+
+- **08-02** [How MONAI Fuels Open Research for Medical AI Workflows](https://developer.nvidia.com/blog/how-monai-fuels-open-research-for-medical-ai-workflows/) — MONAI 如何推动医学 AI 开放研究。
+- **08-03** [Accelerated Inference for Large Transformer Models Using NVIDIA Triton Inference Server](https://developer.nvidia.com/blog/accelerated-inference-for-large-transformer-models-using-nvidia-fastertransformer-and-nvidia-triton-inference-server/) — 用 Triton 和 FasterTransformer 加速大型 Transformer 推理。
+- **08-03** [Deploying GPT-J and T5 with NVIDIA Triton Inference Server](https://developer.nvidia.com/blog/deploying-gpt-j-and-t5-with-fastertransformer-and-triton-inference-server/) — 用 Triton 部署 GPT-J 与 T5。
+- **08-03** [Jetson AGX Orin 32GB Module Now Available](https://developer.nvidia.com/blog/jetson-agx-orin-32gb-module-now-available/) — Jetson AGX Orin 32GB 模组上市，最高 200 TOPS。
+- **08-03** [Research Neural Fields Your Way with NVIDIA Kaolin Wisp](https://developer.nvidia.com/blog/research-neural-fields-your-way-with-nvidia-kaolin-wisp/) — Kaolin Wisp：研究神经场的库。
+- **08-04** [Building an Active Digital Twin Using NVIDIA Omniverse and Project Gemini](https://developer.nvidia.com/blog/building-an-active-digital-twin-using-nvidia-omniverse-and-project-gemini/) — 用 Omniverse 和 Project Gemini 构建主动数字孪生。
+- **08-05** [Predicting How Images Influence Visual Reaction Speed](https://developer.nvidia.com/blog/predicting-how-images-influence-visual-reaction-speed/) — 预测图像如何影响视觉反应速度。
+- **08-07** [Turbocharging Multi-Cloud Security and Application Delivery with VirtIO Offloading](https://developer.nvidia.com/blog/turbocharging-multi-cloud-security-and-application-delivery-with-virtio-offloading/) — 用 VirtIO 硬件卸载加速多云安全与应用交付。
+- **08-08** [Essential Guide to Automatic Speech Recognition Technology](https://developer.nvidia.com/blog/essential-guide-to-automatic-speech-recognition-technology/) — 自动语音识别（ASR）技术指南。
+- **08-09** [How to Build an Edge Solution: Common Questions and Resources for Success](https://developer.nvidia.com/blog/how-to-build-an-edge-solution-common-questions-and-resources-for-success/) — 如何构建边缘方案：常见问题与资源。
+- **08-09** [NVIDIA Announces Full Open Source of Material Definition Language to Streamline Graphics Pipelines](https://developer.nvidia.com/blog/nvidia-announces-full-open-source-of-material-definition-language-to-streamline-graphics-pipelines/) — SIGGRAPH 2022：NVIDIA 完全开源 MDL（含 Distiller 与 GLSL 后端）。
+- **08-09** [Universal Scene Description as the Language of the Metaverse](https://developer.nvidia.com/blog/universal-scene-description-as-the-language-of-the-metaverse/) — USD 是元宇宙的语言。
+- **08-10** [New Releases of NVIDIA Nsight Systems and Nsight Graphics Debut at SIGGRAPH 2022](https://developer.nvidia.com/blog/new-releases-of-nvidia-nsight-systems-and-nsight-graphics-debut-at-siggraph-2022/) — SIGGRAPH 2022 发布新版 Nsight Systems 与 Nsight Graphics。
+- **08-10** [Unlocking a Simple, Extensible, and Performant Video Pipeline at Fyma with NVIDIA DeepStream](https://developer.nvidia.com/blog/unlocking-a-simple-extensible-and-performant-video-pipeline-at-fyma-with-nvidia-deepstream/) — Fyma 用 DeepStream 构建简单、可扩展的高性能视频流水线。
+- **08-11** [Get Hands-on Training from NVIDIA Experts at GTC](https://developer.nvidia.com/blog/learn-from-the-nvidia-dli-experts-at-gtc/) — GTC 20 个全天工作坊。
+- **08-16** [Running Large-Scale Graph Analytics with Memgraph and NVIDIA cuGraph Algorithms](https://developer.nvidia.com/blog/running-large-scale-graph-analytics-with-memgraph-and-nvidia-cugraph-algorithms/) — 用 Memgraph 和 cuGraph 做大规模图分析。
+- **08-16** [Using Federated Learning to Bridge Data Silos in Financial Services](https://developer.nvidia.com/blog/using-federated-learning-to-bridge-data-silos-in-financial-services/) — 在金融服务中用联邦学习打通数据孤岛。
+- **08-17** [Using Network Graphs to Visualize Potential Fraud on Ethereum Blockchain](https://developer.nvidia.com/blog/using-network-graphs-to-visualize-potential-fraud-on-ethereum-blockchain/) — 用网络图可视化以太坊区块链上的潜在欺诈。
+- **08-18** [Addressing Cybersecurity in the Enterprise with AI](https://developer.nvidia.com/blog/addressing-cybersecurity-in-the-enterprise-with-ai/) — 用 AI 应对企业网络安全。
+- **08-18** [Building a Machine Learning Microservice with FastAPI](https://developer.nvidia.com/blog/building-a-machine-learning-microservice-with-fastapi/) — 用 FastAPI 构建生产级机器学习微服务。
+- **08-19** [Five Unique Real-Time Rendering Tips from NVIDIA Experts](https://developer.nvidia.com/blog/five-unique-real-time-rendering-tips-from-nvidia-experts/) — 《Ray Tracing Gems》编辑问答：五条实时渲染技巧。
+- **08-22** [Applying Language Model Techniques to Compose AI Music](https://developer.nvidia.com/blog/leveraging-ai-music-with-nvidia-dgx-2/) — 用语言模型技术在 DGX-2 上做 AI 作曲实验。
+- **08-23** [Constructing CUDA Graphs with Dynamic Parameters](https://developer.nvidia.com/blog/constructing-cuda-graphs-with-dynamic-parameters/) — 构建带动态参数的 CUDA Graph。
+- **08-23** [Inside NVIDIA Grace CPU: NVIDIA Amps Up Superchip Engineering for HPC and AI](https://developer.nvidia.com/blog/inside-nvidia-grace-cpu-nvidia-amps-up-superchip-engineering-for-hpc-and-ai/) — Grace CPU 解析：NVIDIA 首款数据中心 CPU。
+- **08-29** [AI Remotely Detects Parkinson’s Disease During Sleep](https://developer.nvidia.com/blog/ai-remotely-detects-parkinsons-disease-during-sleep/) — MIT 主导研究：用无线信号在睡眠中远程检测帕金森病。
+- **08-29** [Boosting AI Model Inference Performance on Azure Machine Learning](https://developer.nvidia.com/blog/boosting-ai-model-inference-performance-on-azure-machine-learning/) — 在 Azure 机器学习上优化 AI 推理部署参数。
+- **08-29** [Exploring Unique Applications of Automatic Speech Recognition Technology](https://developer.nvidia.com/blog/exploring-unique-applications-of-automatic-speech-recognition-technology/) — 自动语音识别的独特应用。
+- **08-30** [Accelerating ETL on KubeFlow with RAPIDS](https://developer.nvidia.com/blog/accelerating-etl-on-kubeflow-with-rapids/) — 在 Kubeflow 上用 RAPIDS 加速 ETL。
+- **08-30** [AI in Endoscopy: Improving Detection Rates and Visibility with Real-Time Sensing](https://developer.nvidia.com/blog/ai-in-endoscopy-improving-detection-rates-and-visibility-with-real-time-sensing/) — AI 在内镜中的应用：实时感知提升检出率。
+- **08-30** [Beating SOTA Inference Performance on NVIDIA GPUs with GPUNet](https://developer.nvidia.com/blog/beating-sota-inference-performance-on-nvidia-gpus-with-gpunet/) — GPUNet：为 NVIDIA GPU 和 TensorRT 设计的卷积网络家族，推理性能超越 SOTA。
+- **08-30** [Dividing NVIDIA A30 GPUs and Conquering Multiple Workloads](https://developer.nvidia.com/blog/dividing-nvidia-a30-gpus-and-conquering-multiple-workloads/) — 在 A30 上用 MIG 同时处理多种工作负载。
+- **08-30** [Jetson Project of the Month: Using Pretrained Models to Predict Bus Arrival Times](https://developer.nvidia.com/blog/jetson-project-of-the-month-using-pretrained-models-to-predict-bus-arrival-times/) — Jetson 月度项目：用预训练模型预测公交到站时间。
+- **08-31** [Exploring a Career in AI with Sophia Abraham](https://developer.nvidia.com/blog/exploring-a-career-in-ai-with-sophia-abraham/) — 博士生 Sophia Abraham 谈 AI 职业道路。
+- **08-31** [Fast, Terabyte-Scale Recommender Training Made Easy with NVIDIA Merlin Distributed-Embeddings](https://developer.nvidia.com/blog/fast-terabyte-scale-recommender-training-made-easy-with-nvidia-merlin-distributed-embeddings/) — Merlin Distributed-Embeddings：快速训练 TB 级嵌入模型。
+- **08-31** [Now Available: NVIDIA DRIVE AGX Orin Developer Kit with DRIVE OS 6](https://developer.nvidia.com/blog/now-available-drive-agx-orin-with-drive-os-6/) — DRIVE AGX Orin 开发套件与 DRIVE OS 6 上市。
+- **08-31** [Scaling Recommendation System Inference with NVIDIA Merlin Hierarchical Parameter Server](https://developer.nvidia.com/blog/scaling-recommendation-system-inference-with-merlin-hierarchical-parameter-server/) — Merlin 分层参数服务器（HPS）扩展推荐推理。
+- **08-31** [Solving Automatic Speech Recognition Deployment Challenges](https://developer.nvidia.com/blog/solving-automatic-speech-recognition-deployment-challenges/) — 解决自动语音识别部署难题。
+
+## 9 月（37 篇）
+
+- **09-08** [Full-Stack Innovation Fuels Highest MLPerf Inference 2.1 Results for NVIDIA](https://developer.nvidia.com/blog/full-stack-innovation-fuels-highest-mlperf-inference-2-1-results-for-nvidia/) — MLPerf 推理 2.1：H100 首次提交即创纪录，Jetson Orin 能效领先。
+- **09-09** [Calculating and Synchronizing Time with the Precision Timing Protocol on the NVIDIA Spectrum Switch](https://developer.nvidia.com/blog/calculating-and-synchronizing-time-with-the-precision-timing-protocol-on-the-nvidia-spectrum-switch/) — 在 Spectrum 交换机上用精确时间协议（PTP）计算与同步时间。
+- **09-12** [Changing CTC Rules to Reduce Memory Consumption in Training and Decoding](https://developer.nvidia.com/blog/changing-ctc-rules-to-reduce-memory-consumption-in-training-and-decoding/) — 修改 CTC 规则以降低训练和解码的内存占用。
+- **09-12** [Improving Japanese Language ASR by Combining Convolutions with Attention Mechanisms](https://developer.nvidia.com/blog/improving-japanese-language-asr-by-combining-convolutions-with-attention-mechanisms/) — 卷积与注意力结合提升日语语音识别。
+- **09-12** [Scaling Data Pipelines: AT&T Optimizes Speed, Cost, and Efficiency with GPUs](https://developer.nvidia.com/blog/scaling-data-pipelines-att-optimizes-speed-cost-and-efficiency-with-gpus/) — AT&T 用 Spark RAPIDS 加速处理万亿条记录，降低成本。
+- **09-13** [Using Vulkan SC for Safety-Critical Graphics and Real-time GPU Processing](https://developer.nvidia.com/blog/using-vulkan-sc-for-safety-critical-graphics-and-real-time-gpu-processing/) — 用 Vulkan SC 做安全关键图形与实时 GPU 处理。
+- **09-14** [Developing the Next Generation of Extended Reality Applications with Speech AI](https://developer.nvidia.com/blog/developing-the-next-generation-of-extended-reality-applications-with-speech-ai/) — 为扩展现实（XR）应用加入语音 AI。
+- **09-14** [NVIDIA, Arm, and Intel Publish FP8 Specification for Standardization as an Interchange Format for AI](https://developer.nvidia.com/blog/nvidia-arm-and-intel-publish-fp8-specification-for-standardization-as-an-interchange-format-for-ai/) — NVIDIA、Arm、Intel 联合发布 FP8 格式规范，推动标准化。
+- **09-15** [Deploying AI Models at Scale with an Operating System for Smart Hospitals](https://developer.nvidia.com/blog/deploying-ai-models-at-scale-with-an-operating-system-for-smart-hospitals/) — AIDE：智慧医院中大规模安全部署 AI 模型的操作系统。
+- **09-16** [Dynamic Scale Weighting Through Multiscale Speaker Diarization](https://developer.nvidia.com/blog/dynamic-scale-weighting-through-multiscale-speaker-diarization/) — 多尺度说话人分离（MSDD）的动态尺度加权。
+- **09-16** [Text Normalization and Inverse Text Normalization with NVIDIA NeMo](https://developer.nvidia.com/blog/text-normalization-and-inverse-text-normalization-with-nvidia-nemo/) — 用 NeMo 做文本正则化与反正则化。
+- **09-19** [Accelerating NVIDIA HPC Software with SVE on AWS Graviton3](https://developer.nvidia.com/blog/accelerating-nvidia-hpc-software-with-sve-on-aws-graviton3/) — HPC SDK 22.7 支持 AWS Graviton3 的 SVE 自动向量化。
+- **09-19** [Enhancing AI Transparency and Ethical Considerations with Model Card++](https://developer.nvidia.com/blog/enhancing-ai-transparency-and-ethical-considerations-with-model-card/) — Model Card++：提升 AI 透明度与伦理考量。
+- **09-20** [Ushering In a New Era of HPC and Supercomputing Performance with DPUs](https://developer.nvidia.com/blog/ushering-in-a-new-era-of-hpc-and-supercomputing-performance-with-dpus/) — BlueField-3 DPU 开启 HPC 与超算性能新时代。
+- **09-21** [Accelerate AI Training Faster Than Ever with New NVIDIA Omniverse Replicator Capabilities](https://developer.nvidia.com/blog/accelerate-ai-training-faster-than-ever-with-new-nvidia-omniverse-replicator-capabilities/) — GTC 2022 秋：Omniverse Replicator 新功能加速 AI 训练。
+- **09-21** [Accelerating Ultra-Realistic Game Development with NVIDIA DLSS 3 and NVIDIA RTX Path Tracing](https://developer.nvidia.com/blog/accelerating-ultrarealistic-game-development-with-nvidia-dlss-3-and-rtx-path-tracing/) — DLSS 3 与 RTX 路径追踪加速超写实游戏开发。
+- **09-21** [Building Cloud-Native, AI-Powered Avatars with NVIDIA Omniverse ACE](https://developer.nvidia.com/blog/building-cloud-native-ai-powered-avatars-with-nvidia-omniverse-ace/) — 用 Omniverse ACE 构建云原生 AI 虚拟人（Violet 演示）。
+- **09-21** [Democratizing and Accelerating Genome Sequencing Analysis with NVIDIA Clara Parabricks v4.0](https://developer.nvidia.com/blog/democratizing-and-accelerating-genome-sequencing-analysis-with-clara-parabricks-v4-0/) — Clara Parabricks 4.0：免费开放，普及基因组测序分析。
+- **09-21** [New Cloud Applications, SimReady Assets, and Tools for NVIDIA Omniverse Developers Announced at GTC](https://developer.nvidia.com/blog/new-cloud-applications-simready-assets-and-tools-for-omniverse-developers-announced-at-gtc/) — GTC 发布 Omniverse 云应用、SimReady 资产与开发工具。
+- **09-21** [New Languages, Enhanced Cybersecurity, and Medical AI Frameworks Unveiled at GTC](https://developer.nvidia.com/blog/new-languages-enhanced-cybersecurity-and-medical-ai-frameworks-unveiled-at-gtc/) — GTC 发布：Riva 新语言、Morpheus 网络安全增强与医疗 AI 框架。
+- **09-21** [New SDKs Accelerating AI Research, Computer Vision, Data Science, and More](https://developer.nvidia.com/blog/new-sdks-accelerating-ai-research-computer-vision-data-science-and-more/) — GTC 发布新 SDK：JAX 支持、CV-CUDA 等。
+- **09-21** [Open-Source Healthcare AI Innovation Continues to Expand with MONAI v1.0](https://developer.nvidia.com/blog/open-source-healthcare-ai-innovation-continues-to-expand-with-monai-1-0/) — MONAI 1.0 发布。
+- **09-21** [Powering Ultra-High Speed Frame Rates in AI Medical Devices with the NVIDIA Clara Holoscan SDK](https://developer.nvidia.com/blog/powering-ultra-high-speed-frame-rates-in-ai-medical-devices-with-clara-holoscan-sdk/) — Clara Holoscan SDK 0.3 支持 4K 240Hz 视频。
+- **09-21** [Simplifying Access to Large Language Models with the NVIDIA NeMo Framework and Services](https://developer.nvidia.com/blog/simplifying-access-to-large-language-models-through-nemo-framework-and-services/) — NeMo 框架与大语言模型服务简化 LLM 使用。
+- **09-21** [Solving AI Inference Challenges with NVIDIA Triton](https://developer.nvidia.com/blog/solving-ai-inference-challenges-with-nvidia-triton/) — 推理的挑战以及 Triton 如何解决。
+- **09-21** [Solving Entry-Level Edge AI Challenges with NVIDIA Jetson Orin Nano](https://developer.nvidia.com/blog/solving-entry-level-edge-ai-challenges-with-nvidia-jetson-orin-nano/) — Jetson Orin Nano：入门级边缘 AI，性能是 Jetson Nano 的 80 倍。
+- **09-21** [Unlocking New Opportunities with AI Cloud Infrastructure for 5G vRAN](https://developer.nvidia.com/blog/unlocking-new-opportunities-with-ai-cloud-infrastructure-for-5g-vran/) — 在 AI 云基础设施上同时承载 5G vRAN 与 AI。
+- **09-22** [Achieving Supercomputing-Scale Quantum Circuit Simulation with the NVIDIA cuQuantum Appliance](https://developer.nvidia.com/blog/achieving-supercomputing-scale-quantum-circuit-simulation-with-the-cuquantum-appliance/) — 用 DGX cuQuantum Appliance 实现超算规模的量子电路模拟。
+- **09-22** [AV1 Encoding and Optical Flow: Video Performance Boosts and Higher Fidelity on the NVIDIA Ada Architecture](https://developer.nvidia.com/blog/av1-encoding-and-fruc-video-performance-boosts-and-higher-fidelity-on-the-nvidia-ada-architecture/) — Ada 架构的 AV1 编码与光流：Video Codec SDK 12.0 与帧率提升。
+- **09-22** [Detecting Threats Faster with AI-Based Cybersecurity](https://developer.nvidia.com/blog/detecting-threats-faster-with-ai-based-cybersecurity/) — 新版 Morpheus 新增可视化，帮助更快发现威胁。
+- **09-22** [Develop for All Six NVIDIA Jetson Orin Modules with the Power of One Developer Kit](https://developer.nvidia.com/blog/develop-for-all-six-nvidia-jetson-orin-modules-with-the-power-of-one-developer-kit/) — 用一套 Jetson AGX Orin 开发套件模拟全部六款 Orin 模组。
+- **09-22** [Enhancing Digital Twin Models and Simulations with NVIDIA PhysicsNeMo v22.09](https://developer.nvidia.com/blog/enhancing-digital-twin-models-and-simulations-with-nvidia-modulus-v22-09/) — 物理 AI 工具包 22.09（当时名 Modulus，后为 PhysicsNeMo）：神经算子组合更灵活。
+- **09-22** [Low-Code Building Blocks for Speech AI Robotics](https://developer.nvidia.com/blog/low-code-building-blocks-for-speech-ai-robotics/) — 为机器人加入语音 AI 的低代码模块。
+- **09-28** [AI Model Matches Radiologists’ Accuracy Identifying Breast Cancer in MRIs](https://developer.nvidia.com/blog/ai-model-matches-radiologists-accuracy-identifying-breast-cancer-in-mris/) — 纽约大学的 AI 模型在 MRI 中识别乳腺癌，准确率媲美放射科医生。
+- **09-28** [Finding Out Where Your Application and Network Intersect](https://developer.nvidia.com/blog/finding-out-where-your-application-and-network-intersect/) — 用 NetQ 找到应用与网络的交汇点。
+- **09-28** [Powering NVIDIA-Certified Enterprise Systems with Arm CPUs](https://developer.nvidia.com/blog/powering-nvidia-certified-enterprise-systems-with-arm-cpus/) — 首批 Arm CPU 的 NVIDIA 认证系统。
+- **09-30** [Detecting Objects in Point Clouds Using ROS 2 and TAO-PointPillars](https://developer.nvidia.com/blog/detecting-objects-in-point-clouds-using-ros-2-and-tao-pointpillars/) — 用 ROS 2 和 TAO-PointPillars 检测点云中的物体。
+
+## 10 月（28 篇）
+
+- **10-03** [Evolving from Network Simulation to Data Center Digital Twin](https://developer.nvidia.com/blog/evolving-from-network-simulation-to-data-center-digital-twin/) — 从网络仿真到数据中心数字孪生。
+- **10-04** [CUDA Toolkit 11.8 New Features Revealed](https://developer.nvidia.com/blog/cuda-toolkit-11-8-new-features-revealed/) — CUDA 11.8 新功能。
+- **10-04** [Implementing Path Tracing in ‘Justice’: An Interview with Dinggen Zhan of NetEase](https://developer.nvidia.com/blog/implementing-path-tracing-in-justice-an-interview-with-dinggen-zhan-of-netease/) — 访谈网易詹定根：在《逆水寒》中实现路径追踪。
+- **10-04** [Optimizing Fraud Detection in Financial Services with Graph Neural Networks and NVIDIA GPUs](https://developer.nvidia.com/blog/optimizing-fraud-detection-in-financial-services-with-graph-neural-networks-and-nvidia-gpus/) — 用图神经网络和 GPU 优化金融欺诈检测。
+- **10-04** [Simplifying CUDA Upgrades for NVIDIA Jetson Users](https://developer.nvidia.com/blog/simplifying-cuda-upgrades-for-nvidia-jetson-users/) — CUDA 11.8 与 JetPack 5.0：Jetson 用户无需升级系统即可升级 CUDA。
+- **10-05** [Explain Your Machine Learning Model Predictions with GPU-Accelerated SHAP](https://developer.nvidia.com/blog/explain-your-machine-learning-model-predictions-with-gpu-accelerated-shap/) — 用 GPU 加速的 SHAP 解释机器学习模型预测。
+- **10-05** [Safeguarding Networks and Assets with Digital Fingerprinting](https://developer.nvidia.com/blog/safeguarding-networks-and-assets-with-digital-fingerprinting/) — 用数字指纹保护网络与资产。
+- **10-12** [How to Build an Instant Machine Learning Web Application with Streamlit and FastAPI](https://developer.nvidia.com/blog/how-to-build-an-instant-machine-learning-web-application-with-streamlit-and-fastapi/) — 用 Streamlit 和 FastAPI 快速构建机器学习 Web 应用。
+- **10-12** [Improve Shader Performance and In-Game Frame Rates with Shader Execution Reordering](https://developer.nvidia.com/blog/improve-shader-performance-and-in-game-frame-rates-with-shader-execution-reordering/) — 着色器执行重排序（SER）提升着色性能与游戏帧率。
+- **10-13** [Uplifting Optimizations, Debugging, and Performance Tuning with NVIDIA Nsight Developer Tools](https://developer.nvidia.com/blog/uplifting-optimizations-debugging-and-performance-tuning-with-nvidia-nsight-developer-tools/) — 用 Nsight 开发者工具做优化、调试与性能调优。
+- **10-14** [Five Tips for Building a Cybersecurity Career in the Age of AI](https://developer.nvidia.com/blog/five-tips-for-building-a-cybersecurity-career-in-the-age-of-ai/) — AI 时代建立网络安全职业的五条建议。
+- **10-17** [Mastering String Transformations in RAPIDS libcudf](https://developer.nvidia.com/blog/mastering-string-transformations-in-rapids-libcudf/) — 掌握 libcudf 中的字符串变换。
+- **10-17** [New Courses for Building Metaverse Tools on NVIDIA Omniverse](https://developer.nvidia.com/blog/new-courses-for-building-metaverse-tools-in-omniverse/) — 三门新的 Omniverse 自学课程：构建元宇宙工具。
+- **10-19** [Achieving 100x Faster Single-Cell Modality Prediction with NVIDIA RAPIDS cuML](https://developer.nvidia.com/blog/achieving-100x-faster-single-cell-modality-prediction-with-nvidia-rapids-cuml/) — 用 cuML 把单细胞模态预测加速 100 倍。
+- **10-19** [Changing Cybersecurity with Natural Language Processing](https://developer.nvidia.com/blog/changing-cybersecurity-with-natural-language-processing/) — 用 NLP 改变网络安全工作流。
+- **10-19** [Open-Source Fleet Management Tools for Autonomous Mobile Robots](https://developer.nvidia.com/blog/open-source-fleet-management-tools-for-autonomous-mobile-robots/) — Isaac ROS 新增自主移动机器人的开源车队管理工具。
+- **10-20** [Building an Automatic Speech Recognition Model for the Kinyarwanda Language](https://developer.nvidia.com/blog/building-an-automatic-speech-recognition-model-for-the-kinyarwanda-language/) — 为卢旺达语构建达到 SOTA 的语音识别模型。
+- **10-25** [Achieve Innovative Hyperconverged Networking with NVIDIA Spectrum Ethernet and Microsoft Azure Stack HCI](https://developer.nvidia.com/blog/achieve-innovative-hyperconverged-networking-with-nvidia-spectrum-ethernet-and-microsoft-azure-stack-hci/) — Spectrum 以太网交换机加入 Azure Stack HCI 支持列表。
+- **10-25** [Deploying Edge AI in NVIDIA Headquarters](https://developer.nvidia.com/blog/deploying-edge-ai-in-nvidia-headquarters/) — NVIDIA IT 团队如何在总部部署边缘 AI。
+- **10-25** [Federated Learning from Simulation to Production with NVIDIA FLARE](https://developer.nvidia.com/blog/federated-learning-from-simulation-to-production-with-nvidia-flare/) — NVIDIA FLARE 2.2：联邦学习从仿真到生产。
+- **10-25** [MONAI Drives Medical AI on Google Cloud with Medical Imaging Suite](https://developer.nvidia.com/blog/monai-drives-medical-ai-on-google-cloud-with-medical-imaging-suite/) — Google Cloud 医学影像套件采用 MONAI。
+- **10-25** [Run Multiple AI Models on the Same GPU with Amazon SageMaker Multi-Model Endpoints Powered by NVIDIA Triton Inference Server](https://developer.nvidia.com/blog/run-multiple-ai-models-on-same-gpu-with-sagemaker-mme-powered-by-triton/) — Amazon SageMaker 多模型端点借助 Triton 在同一 GPU 上运行多个模型。
+- **10-28** [Getting to Know Autonomous Vehicles](https://developer.nvidia.com/blog/getting-to-know-autonomous-vehicles/) — 认识自动驾驶汽车。
+- **10-28** [Making an NVIDIA Riva ASR Service for a New Language](https://developer.nvidia.com/blog/making-an-nvidia-riva-asr-service-for-a-new-language/) — 为新语言构建 Riva 语音识别服务。
+- **10-31** [Choosing NVIDIA Spectrum for Microsoft Azure SONiC](https://developer.nvidia.com/blog/choosing-spectrum-for-microsoft-azure-sonic/) — 微软 Azure SONiC 选用 NVIDIA Spectrum。
+- **10-31** [Latest Discoveries at the Healthcare & Life Sciences Developer Summit](https://developer.nvidia.com/blog/latest-discoveries-at-the-healthcare-life-sciences-developer-summit/) — 医疗与生命科学开发者峰会最新发现。
+- **10-31** [Orchestrating Accelerated Virtual Machines with Kubernetes Using NVIDIA GPU Operator](https://developer.nvidia.com/blog/orchestrating-accelerated-virtual-machines-with-kubernetes-using-nvidia-gpu-operator/) — 用 GPU Operator 在 Kubernetes 上编排加速虚拟机（KubeVirt）。
+- **10-31** [Reducing Power Plant Greenhouse Gasses Using AI and Digital Twins](https://developer.nvidia.com/blog/reducing-power-plant-greenhouse-gasses-using-ai-and-digital-twins/) — 用 AI 和数字孪生（物理 AI 工具包）减少电厂温室气体排放。
+
+## 11 月（26 篇）
+
+- **11-02** [An AIoT Solution for Visual Blockage Detection at Culverts](https://developer.nvidia.com/blog/an-aiot-solution-for-visual-blockage-detection-at-culverts/) — AIoT 方案：视觉检测涵洞堵塞以防山洪。
+- **11-02** [Evolving Record-Fast Optoelectronic Chips for Data Center Networks](https://developer.nvidia.com/blog/evolving-record-fast-optoelectronic-chips-for-data-center-networks/) — plaCMOS 项目：为数据中心网络打造创纪录的光电芯片。
+- **11-02** [Long-Term Support for NVIDIA DOCA 1.5](https://developer.nvidia.com/blog/long-term-support-for-nvidia-doca-1-5/) — DOCA 1.5 长期支持版。
+- **11-03** [New on NGC: SDKs for Large Language Models, Digital Twins, Digital Biology, and More](https://developer.nvidia.com/blog/new-on-ngc-sdks-for-llms-digital-twins-biology-and-more/) — NGC 新增大语言模型、数字孪生、数字生物学等 SDK。
+- **11-03** [New Research Highlights Speed and Cost Savings of NVIDIA Clara Parabricks for Genomic Analyses](https://developer.nvidia.com/blog/new-research-highlights-speed-and-cost-savings-of-clara-parabricks-for-genomic-analyses/) — 新研究证明 Clara Parabricks 基因组分析的速度与成本优势。
+- **11-04** [Deploying a 1.3B GPT-3 Model with NVIDIA NeMo Framework](https://developer.nvidia.com/blog/deploying-a-1-3b-gpt-3-model-with-nvidia-nemo-megatron/) — 用 NeMo 框架部署 13 亿参数 GPT-3 模型。
+- **11-04** [Enabling Enterprise AI Transformations for Telcos with NVIDIA and VMware](https://developer.nvidia.com/blog/enabling-enterprise-ai-transformations-for-telcos-with-nvidia-and-vmware/) — NVIDIA 与 VMware 助力电信企业的 AI 转型。
+- **11-07** [Accelerating Load Times for DirectX Games and Apps with GDeflate for DirectStorage](https://developer.nvidia.com/blog/accelerating-load-times-for-directx-games-and-apps-with-gdeflate-for-directstorage/) — DirectStorage 的 GDeflate GPU 解压，加快游戏加载。
+- **11-07** [Data Storytelling Best Practices for Data Scientists and AI Practitioners](https://developer.nvidia.com/blog/data-storytelling-best-practices-for-data-scientists-and-ai-practitioners/) — 数据科学家的数据叙事最佳实践。
+- **11-08** [Anyone Can Build Metaverse Applications with New Beta Release of NVIDIA Omniverse](https://developer.nvidia.com/blog/anyone-can-build-metaverse-applications-with-new-beta-release-of-nvidia-omniverse/) — Omniverse 新测试版：人人都能构建元宇宙应用。
+- **11-08** [Open Source Simulation Expands with NVIDIA PhysX 5 Release](https://developer.nvidia.com/blog/open-source-simulation-expands-with-nvidia-physx-5-release/) — PhysX 5 开源发布。
+- **11-09** [Leading MLPerf Training 2.1 with Full Stack Optimizations for AI](https://developer.nvidia.com/blog/leading-mlperf-training-2-1-with-full-stack-optimizations-for-ai/) — MLPerf 训练 2.1：全栈优化保持领先。
+- **11-09** [Tuning AI Infrastructure Performance with MLPerf HPC v2.0 Benchmarks](https://developer.nvidia.com/blog/tuning-ai-infrastructure-performance-with-mlperf-hpc-v2-0-benchmarks/) — 用 MLPerf HPC v2.0 基准调优 AI 基础设施。
+- **11-10** [Accelerate Enterprise Apps with Microsoft Azure Stack HCI and NVIDIA BlueField DPUs](https://developer.nvidia.com/blog/accelerate-enterprise-apps-with-microsoft-azure-stack-hci-and-nvidia-bluefield-dpus/) — 在 BlueField DPU 上运行 Azure Stack HCI 原型，提升网络吞吐。
+- **11-10** [NVIDIA Grace Hopper Superchip Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-grace-hopper-superchip-architecture-in-depth/) — Grace Hopper 超级芯片架构深度解析。
+- **11-10** [TIME Magazine Names NVIDIA Instant NeRF a Best Invention of 2022](https://developer.nvidia.com/blog/time-magazine-names-nvidia-instant-nerf-a-best-invention-of-2022/) — 《时代》将 Instant NeRF 评为 2022 年最佳发明之一。
+- **11-15** [Building the Future of Real-Time Graphics with NVIDIA and Unreal Engine 5.1](https://developer.nvidia.com/blog/building-the-future-of-real-time-graphics-with-nvidia-and-unreal-engine-5-1/) — 虚幻引擎 5.1：新一代 RTX 光照与性能提升。
+- **11-15** [Deploying AI-Accelerated Medical Devices with NVIDIA Clara Holoscan](https://developer.nvidia.com/blog/deploying-ai-accelerated-medical-devices-with-nvidia-clara-holoscan/) — 用 Clara Holoscan 部署 AI 加速医疗设备。
+- **11-15** [Scaling VASP with NVIDIA Magnum IO](https://developer.nvidia.com/blog/scaling-vasp-with-nvidia-magnum-io/) — 用 Magnum IO 扩展 VASP。
+- **11-16** [Evaluating Applications Using the NVIDIA Arm HPC Developer Kit](https://developer.nvidia.com/blog/evaluating-applications-using-the-nvidia-arm-hpc-development-kit/) — 橡树岭国家实验室用 Arm HPC 开发套件评估应用。
+- **11-17** [New Asynchronous Programming Model Library Now Available with NVIDIA HPC SDK v22.11](https://developer.nvidia.com/blog/new-asynchronous-programming-model-library-now-available-with-nvidia-hpc-sdk-v22-11/) — HPC SDK 22.11 发布，预览新的异步编程模型库（stdexec）。
+- **11-22** [Improving Network Performance of HPC Systems Using NVIDIA Magnum IO NVSHMEM and GPUDirect Async](https://developer.nvidia.com/blog/improving-network-performance-of-hpc-systems-using-nvidia-magnum-io-nvshmem-and-gpudirect-async/) — 用 NVSHMEM 和 GPUDirect Async 提升 HPC 系统网络性能。
+- **11-28** [Taking AI into Clinical Production with MONAI Deploy](https://developer.nvidia.com/blog/taking-ai-into-clinical-production-with-monai-deploy/) — 用 MONAI Deploy 把 AI 带入临床生产。
+- **11-29** [An IT Manager’s Guide to Deploying an Edge AI Solution](https://developer.nvidia.com/blog/an-it-managers-guide-to-deploying-an-edge-ai-solution/) — IT 经理部署边缘 AI 方案指南。
+- **11-30** [Designing an Optimal AI Inference Pipeline for Autonomous Driving](https://developer.nvidia.com/blog/designing-an-optimal-ai-inference-pipeline-for-autonomous-driving/) — 蔚来用 Triton 优化自动驾驶推理流水线。
+- **11-30** [Improving Machine Learning Security Skills at a DEF CON Competition](https://developer.nvidia.com/blog/improving-machine-learning-security-skills-at-a-def-con-competition/) — DEF CON 30 机器学习安全竞赛。
+
+## 12 月（36 篇）
+
+- **12-01** [Benefits of Using Pull Requests for Collaboration and Code Review](https://developer.nvidia.com/blog/benefits-of-using-pull-requests-for-collaboration-and-code-review/) — 用拉取请求协作和代码评审的好处。
+- **12-05** [How AI-Enabled Functionality Is Transforming 5G RAN](https://developer.nvidia.com/blog/how-ai-enabled-functionality-is-transforming-5g-ran/) — AI 从四个方面改变 5G RAN。
+- **12-05** [Scraping Real-Estate Sites for Data Acquisition with Scrapy](https://developer.nvidia.com/blog/scraping-real-estate-sites-for-data-acquisition-with-scrapy/) — 用 Scrapy 抓取房地产网站数据。
+- **12-05** [Sharpen Your Edge AI and Robotics Skills with the NVIDIA Jetson Nano Developer Kit](https://developer.nvidia.com/blog/sharpen-your-edge-ai-and-robotics-skills-with-the-nvidia-jetson-nano-developer-kit/) — Jetson Nano 开发套件重新发售，助你入门边缘 AI。
+- **12-06** [Faster HDBSCAN Soft Clustering with RAPIDS cuML](https://developer.nvidia.com/blog/faster-hdbscan-soft-clustering-with-rapids-cuml/) — 用 cuML 加速 HDBSCAN 软聚类。
+- **12-06** [Hands-on Access to VMware vSphere on NVIDIA BlueField DPUs with NVIDIA LaunchPad](https://developer.nvidia.com/blog/hands-on-access-to-vmwares-vsphere-on-nvidia-bluefield-dpus-with-nvidia-launchpad/) — 在 LaunchPad 上体验 BlueField DPU 上的 VMware vSphere（Project Monterey）。
+- **12-06** [Harnessing the NVIDIA Ada Architecture for Frame-Rate Up-Conversion in the NVIDIA Optical Flow SDK](https://developer.nvidia.com/blog/harnessing-the-nvidia-ada-architecture-for-frame-rate-up-conversion-in-the-nvidia-optical-flow-sdk/) — Optical Flow SDK 4.0：利用 Ada 光流加速器做帧率提升。
+- **12-06** [X-ray Research Reveals Hazards in Airport Luggage Using Crystal Physics](https://developer.nvidia.com/blog/x-ray-research-reveals-hazards-in-airport-luggage-using-crystal-physics/) — X 射线晶体物理研究帮助识别机场行李中的危险品。
+- **12-07** [AI Models Recap: Scalable Pretrained Models Across Industries](https://developer.nvidia.com/blog/ai-models-recap-scalable-pretrained-models-across-industries/) — 2022 年跨行业可扩展预训练模型回顾（GET3D 等）。
+- **12-07** [Reinforcing the Value of Simulation by Teaching Dexterity to a Real Robot Hand](https://developer.nvidia.com/blog/reinforcing-the-value-of-simulation-by-teaching-dexterity-to-a-real-robot-hand/) — 通过教真实机械手灵巧操作，证明仿真的价值（DeXtreme）。
+- **12-08** [Boosting Dynamic Programming Performance Using NVIDIA Hopper GPU DPX Instructions](https://developer.nvidia.com/blog/boosting-dynamic-programming-performance-using-nvidia-hopper-gpu-dpx-instructions/) — 用 Hopper 的 DPX 指令加速动态规划。
+- **12-08** [Building an End-to-End Retail Analytics Application with NVIDIA DeepStream and NVIDIA TAO Toolkit](https://developer.nvidia.com/blog/building-an-end-to-end-retail-analytics-application-with-nvidia-deepstream-and-nvidia-tao-toolkit/) — 用 DeepStream 和 TAO 构建零售分析应用。
+- **12-08** [Introducing NVIDIA Riva: A GPU-Accelerated SDK for Developing Speech AI Applications](https://developer.nvidia.com/blog/introducing-riva-a-gpu-accelerated-sdk-for-developing-speech-ai-applications/) — Riva SDK 介绍：架构与语音 AI 应用开发。
+- **12-08** [Predict Protein Structures and Properties with Biomolecular Large Language Models](https://developer.nvidia.com/blog/predict-protein-structures-and-properties-with-biomolecular-large-language-models-2/) — BioNeMo 服务抢先体验：用生物分子大模型预测蛋白结构与性质。
+- **12-09** [Generating Collision-Free Robot Movement with Motion Policy Networks](https://developer.nvidia.com/blog/improving-robot-motion-generation-with-motion-policy-networks/) — 运动策略网络（MπNets）生成无碰撞机器人运动。
+- **12-12** [CUDA Context-Independent Module Loading](https://developer.nvidia.com/blog/cuda-context-independent-module-loading/) — CUDA 上下文无关的模块加载。
+- **12-12** [CUDA Toolkit 12.0 Released for General Availability](https://developer.nvidia.com/blog/cuda-toolkit-12-0-released-for-general-availability/) — CUDA 12.0 正式发布：多年来首个大版本。
+- **12-12** [Enabling Dynamic Control Flow in CUDA Graphs with Device Graph Launch](https://developer.nvidia.com/blog/enabling-dynamic-control-flow-in-cuda-graphs-with-device-graph-launch/) — CUDA 设备端图启动：在内核中实现动态控制流。
+- **12-13** [Boost AI Development with Pretrained Models and the NVIDIA TAO Toolkit](https://developer.nvidia.com/blog/boost-ai-development-with-pretrained-models-and-the-nvidia-tao-toolkit/) — TAO 4.0：新增 AutoML 等功能。
+- **12-13** [Creating Custom AI Models Using NVIDIA TAO Toolkit with Azure Machine Learning](https://developer.nvidia.com/blog/creating-custom-ai-models-using-nvidia-tao-toolkit-with-azure-machine-learning/) — 结合 TAO 与 Azure 机器学习创建定制 AI 模型。
+- **12-13** [Training Like an AI Pro Using NVIDIA TAO AutoML](https://developer.nvidia.com/blog/training-like-an-ai-pro-using-tao-automl/) — 用 TAO AutoML 像专家一样训练模型。
+- **12-14** [Developers Design Innovative Network Security Solutions at the NVIDIA Cybersecurity Hackathon](https://developer.nvidia.com/blog/developers-design-innovative-network-security-solutions-at-the-nvidia-cybersecurity-hackathon/) — NVIDIA 网络安全黑客松作品。
+- **12-14** [Inline GPU Packet Processing with NVIDIA DOCA GPUNetIO](https://developer.nvidia.com/blog/inline-gpu-packet-processing-with-nvidia-doca-gpunetio/) — DOCA GPUNetIO：GPU 内联包处理。
+- **12-14** [Saving Apache Spark Big Data Processing Costs on Google Cloud Dataproc](https://developer.nvidia.com/blog/saving-apache-spark-big-data-processing-costs-on-google-cloud-dataproc/) — 在 Google Cloud Dataproc 上降低 Spark 大数据处理成本。
+- **12-14** [Speech AI Spotlight: Reimagine Customer Service with Virtual Agents](https://developer.nvidia.com/blog/speech-ai-spotlight-reimagine-customer-service-with-virtual-agents/) — 语音 AI 聚焦：用虚拟坐席重塑客户服务。
+- **12-15** [Best-in-Class Quantum Circuit Simulation at Scale with NVIDIA cuQuantum Appliance](https://developer.nvidia.com/blog/best-in-class-quantum-circuit-simulation-at-scale-with-nvidia-cuquantum-appliance/) — cuQuantum Appliance 实现大规模一流量子电路模拟。
+- **12-15** [End-to-End AI for NVIDIA-Based PCs: An Introduction to Optimization](https://developer.nvidia.com/blog/end-to-end-ai-for-pcs-an-introduction-to-optimization/) — NVIDIA PC 上的端到端 AI（一）：优化入门。
+- **12-15** [End-to-End AI for NVIDIA-Based PCs: ONNX Runtime and Optimization](https://developer.nvidia.com/blog/end-to-end-ai-for-pcs-onnx-runtime-and-optimization/) — NVIDIA PC 上的端到端 AI（三）：ONNX Runtime 与优化。
+- **12-15** [End-to-End AI for NVIDIA-Based PCs: Transitioning AI Models with ONNX](https://developer.nvidia.com/blog/end-to-end-ai-for-pcs-transitioning-ai-models-with-onnx/) — NVIDIA PC 上的端到端 AI（二）：用 ONNX 迁移模型。
+- **12-15** [Reducing Development Time for Intelligent Virtual Assistants in Contact Centers](https://developer.nvidia.com/blog/reducing-development-time-for-intelligent-virtual-assistants-in-contact-centers/) — 缩短呼叫中心智能虚拟助手的开发时间。
+- **12-16** [Deep Learning is Transforming ASR and TTS Algorithms](https://developer.nvidia.com/blog/deep-learning-is-transforming-asr-and-tts-algorithms/) — 深度学习正在改变 ASR 与 TTS 算法。
+- **12-16** [Simplifying and Accelerating Machine Learning Predictions in Apache Beam with NVIDIA TensorRT](https://developer.nvidia.com/blog/simplifying-and-accelerating-machine-learning-predictions-in-apache-beam-with-nvidia-tensorrt/) — 在 Apache Beam 中用 TensorRT 简化并加速预测。
+- **12-16** [Speech AI Technology Enables Natural Interactions with Service Robots](https://developer.nvidia.com/blog/speech-ai-technology-enables-natural-interactions-with-service-robots/) — 语音 AI 让服务机器人交互更自然。
+- **12-19** [Deploying Diverse AI Model Categories from Public Model Zoo Using NVIDIA Triton Inference Server](https://developer.nvidia.com/blog/deploying-diverse-ai-model-categories-from-public-model-zoo-using-nvidia-triton-inference-server/) — 用 Triton 部署公开模型库中的各类模型。
+- **12-20** [Common Challenges with Conducting an Edge AI Proof of Concept](https://developer.nvidia.com/blog/common-challenges-with-conducting-an-edge-ai-proof-of-concept/) — 边缘 AI 概念验证的常见挑战。
+- **12-20** [Evaluating Hidden Costs When Building or Buying an Edge Management Platform](https://developer.nvidia.com/blog/evaluating-hidden-costs-when-building-or-buying-an-edge-management-platform/) — 自建或采购边缘管理平台的隐性成本。

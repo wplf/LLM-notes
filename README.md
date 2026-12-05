@@ -156,3 +156,27 @@ For recording useful knowledge about LLMs and computers.
     - [2023–2024：GPT-4、超级对齐、DevDay、董事会风波、Sora、GPT-4o、o1、改制提案](openai-blog/milestones/2023-2024.md)
     - [2025：Stargate、Operator、deep research、o3、Codex 智能体、gpt-oss、GPT-5、资本重组](openai-blog/milestones/2025.md)
     - [2026：广告、1100 亿融资、GPT-5.4→6.2、S-1、dots、网络能力达“关键”级](openai-blog/milestones/2026.md)
+- NVIDIA 博客汇总（2011–2026）
+    - [总览：范围方法、架构时间线、改名对照与主线](nvidia-blog/index.md) — 开发者技术博客全部 4,922 篇与官方博客 2,331 篇的中文摘要索引，含从 CUDA 6 到 Vera Rubin 的架构时间线、产品改名对照、开发者博客九条主线与官方博客五条主线
+- NVIDIA 开发者技术博客（developer.nvidia.com/blog）
+    - [2011–2014：CUDA 教程、统一内存与 cuDNN 诞生](nvidia-blog/developer-2011-2014.md)
+    - [2015：深度学习登场、CUDA 7 与 Jetson TX1](nvidia-blog/developer-2015.md)
+    - [2016：Pascal、CUDA 8 与 TensorRT](nvidia-blog/developer-2016.md)
+    - [2017：Volta、Tensor Core 与 DGX-1](nvidia-blog/developer-2017.md)
+    - [2018：Turing、RTX 光追、RAPIDS 与 Clara](nvidia-blog/developer-2018.md)
+    - [2019：光追生态、BERT 与 CUDA-X](nvidia-blog/developer-2019.md)
+    - [2020：Ampere、Merlin 与 Omniverse](nvidia-blog/developer-2020.md)
+    - [2021：RAPIDS、Omniverse、Morpheus 与 cuQuantum](nvidia-blog/developer-2021.md)
+    - [2022：Hopper、Grace 与语音 AI](nvidia-blog/developer-2022.md)
+    - [2023：NeMo、TensorRT-LLM 与生成式 AI](nvidia-blog/developer-2023.md)
+    - [2024：NIM、RAG、agent 与 Blackwell](nvidia-blog/developer-2024.md)
+    - [2025：推理模型、Dynamo、物理 AI 与 CUDA Tile](nvidia-blog/developer-2025.md)
+    - [2026：agent、Vera Rubin 与 AI 工厂运维](nvidia-blog/developer-2026.md)
+- NVIDIA 官方博客（blogs.nvidia.com）
+    - [2012–2020：站点地图仅存的科普与事件文章](nvidia-blog/corporate-2012-2020.md)
+    - [2021：Omniverse、元宇宙与 GTC 秋季](nvidia-blog/corporate-2021.md)
+    - [2022：Hopper、DRIVE Orin 车型潮与 RTX 40](nvidia-blog/corporate-2022.md)
+    - [2023：DGX Cloud、GH200 与 OpenUSD 联盟](nvidia-blog/corporate-2023.md)
+    - [2024：Blackwell、NIM、主权 AI 与 Run:ai](nvidia-blog/corporate-2024.md)
+    - [2025：agentic AI、AI 工厂与 OpenAI 10 吉瓦合作](nvidia-blog/corporate-2025.md)
+    - [2026：Vera Rubin、agent、RTX Spark 与 Hugging Face](nvidia-blog/corporate-2026.md)
