@@ -150,3 +150,9 @@ For recording useful knowledge about LLMs and computers.
     - [2025：Stargate、智能体元年与 GPT-5](openai-blog/2025.md)
     - [2026 上半年：GPT-5.5、Codex 与 AI 做科研](openai-blog/2026-h1.md)
     - [2026 下半年：GPT-6、ChatGPT Work 与网络安全](openai-blog/2026-h2.md)
+- OpenAI 里程碑精读（47 篇原文逐篇总结）
+    - [2015–2019：成立、Gym、RLHF 雏形、PPO、GPT-1/2、利润封顶、Dota、微软投资](openai-blog/milestones/2015-2019.md) — 通读原文后的详细总结：一句话概括、核心内容（数字出自原文）与放回十年脉络的解读
+    - [2020–2022：缩放定律、GPT-3、API、CLIP/DALL·E、Codex、InstructGPT、Whisper、ChatGPT](openai-blog/milestones/2020-2022.md)
+    - [2023–2024：GPT-4、超级对齐、DevDay、董事会风波、Sora、GPT-4o、o1、改制提案](openai-blog/milestones/2023-2024.md)
+    - [2025：Stargate、Operator、deep research、o3、Codex 智能体、gpt-oss、GPT-5、资本重组](openai-blog/milestones/2025.md)
+    - [2026：广告、1100 亿融资、GPT-5.4→6.2、S-1、dots、网络能力达“关键”级](openai-blog/milestones/2026.md)

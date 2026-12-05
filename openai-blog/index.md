@@ -14,13 +14,15 @@
 | [2026 上半年](2026-h1.md) | GPT-5.3→5.5、Codex 应用、AI 做科研、Daybreak 网络安全、对齐研究博客 |
 | [2026 下半年](2026-h2.md) | GPT-5.6→GPT-6.2、ChatGPT Work 与 dots、广告业务、“关键”级网络能力 |
 
+另有 **里程碑精读**：把下文「关键里程碑」表里的 47 篇原文逐篇读完后写的详细总结，每篇包括一句话概括、核心内容（数字均出自原文）和放回十年脉络的解读，分 5 个文件：[2015–2019](milestones/2015-2019.md)、[2020–2022](milestones/2020-2022.md)、[2023–2024](milestones/2023-2024.md)、[2025](milestones/2025.md)、[2026](milestones/2026.md)。
+
 ## 来源与方法
 
 - **文章列表**：官方 RSS（`openai.com/news/rss.xml`）共 1446 条，按链接去重后 1444 篇。再与站点 sitemap 逐条比对，补上 RSS 没有收录的 73 篇（主要是 `/safety-alignment/` 下的对齐研究博客、2023–2025 年的部分 Global Affairs 文章和若干客户故事）。另有 4 篇页面里没有机器可读的发布日期（DALL·E 2、DALL·E 3、Sora 首发页、失调报告汇总页），日期手工补录。
 - **没有收录**：sitemap 里的插件目录页、各栏目索引页、学习中心落地页、`/index/disrupting-malicious-uses-of-ai` 汇总页；`misalignment-reports` 下的 26 份单独事件报告合并为一条。
 - **类别**：用 RSS 自带类别，没有类别的（约 180 篇）按 sitemap 分组或 URL 推断，再合并为 13 类：Safety、Safety & Alignment、Safety and Alignment 合并为“安全与对齐”；Publication、Release 并入“研究”；Story、Startup、Applied AI 并入“客户案例”。官方常把客户故事和高管访谈标成 Company，这些条目改归“客户案例”。其余沿用官方标注，并不总是准确，例如初代 GPT 被标在“安全与对齐”下。
-- **摘要**：依据官方标题和 RSS/页面简介转述成中文，通常一句话。2015–2019 年大量论文短讯没有简介，按标题和论文内容概括。没有逐篇读全文，数字和说法以原文为准；2026 年的不少结果（如 GPT-6 Astra 的能力、纳维-斯托克斯问题的解答）目前只有 OpenAI 自己的说法。
-- **日期**：以 RSS 的 pubDate 为准（UTC）。少数旧文在 RSS 里的日期是后来改版时的日期，与实际发布时间不符，例如 ChatGPT/Whisper API 实际发布于 2023-03-01、GPT-4 API 全面开放实际在 2023-07，RSS 都记为 2024-04-24。这类条目保留在 RSS 给出的位置。
+- **摘要**：依据官方标题和 RSS/页面简介转述成中文，通常一句话。2015–2019 年大量论文短讯没有简介，按标题和论文内容概括。没有逐篇读全文（「关键里程碑」中的 47 篇例外，见里程碑精读），数字和说法以原文为准；2026 年的不少结果（如 GPT-6 Astra 的能力、纳维-斯托克斯问题的解答）目前只有 OpenAI 自己的说法。
+- **日期**：以 RSS 的 pubDate 为准（UTC）。少数旧文在 RSS 里的日期是后来改版时的日期，与实际发布时间不符，例如 ChatGPT/Whisper API 实际发布于 2023-03-01、GPT-4 API 全面开放实际在 2023-07，RSS 都记为 2024-04-24。还有页面显示的是最近一次更新的日期：《Testing ads in ChatGPT》正文注明首发于 2026-02-09，页面和 RSS 却都显示 2026-08-11。这类条目保留在 RSS 给出的位置，里程碑表按实际日期记。
 - 链接都指向 openai.com 原文。有些产品后来已下线（Sora 应用、ChatGPT Atlas），原文页面上有说明。
 
 ## 数量
@@ -115,53 +117,53 @@
 
 ## 关键里程碑
 
-| 日期 | 事件 |
-|---|---|
-| 2015-12-11 | [OpenAI 成立](https://openai.com/index/introducing-openai) |
-| 2016-04-27 | [发布 Gym](https://openai.com/index/openai-gym-beta) |
-| 2017-06-13 | [从人类偏好中学习（RLHF 雏形）](https://openai.com/index/learning-from-human-preferences) |
-| 2017-07-20 | [PPO](https://openai.com/index/openai-baselines-ppo) |
-| 2018-06-11 | [初代 GPT](https://openai.com/index/language-unsupervised) |
-| 2019-02-14 | [GPT-2](https://openai.com/index/better-language-models) |
-| 2019-03-11 | [成立利润封顶的 OpenAI LP](https://openai.com/index/openai-lp) |
-| 2019-04-15 | [OpenAI Five 击败 Dota 2 世界冠军](https://openai.com/index/openai-five-defeats-dota-2-world-champions) |
-| 2019-07-22 | [微软投资 10 亿美元](https://openai.com/index/microsoft-invests-in-and-partners-with-openai) |
-| 2020-01-23 | [缩放定律](https://openai.com/index/scaling-laws-for-neural-language-models) |
-| 2020-05-28 | [GPT-3](https://openai.com/index/language-models-are-few-shot-learners) |
-| 2020-06-11 | [OpenAI API 发布](https://openai.com/index/openai-api) |
-| 2021-01-05 | [CLIP](https://openai.com/index/clip) 与 [DALL·E](https://openai.com/index/dall-e) |
-| 2021-08-10 | [Codex（代码模型）](https://openai.com/index/openai-codex) |
-| 2022-01-27 | [InstructGPT](https://openai.com/index/instruction-following) |
-| 2022-04-06 | [DALL·E 2](https://openai.com/index/dall-e-2) |
-| 2022-09-21 | [Whisper 开源](https://openai.com/index/whisper) |
-| 2022-11-30 | [ChatGPT 发布](https://openai.com/index/chatgpt) |
-| 2023-03-14 | [GPT-4](https://openai.com/index/gpt-4-research) |
-| 2023-07-05 | [超级对齐团队](https://openai.com/index/introducing-superalignment) |
-| 2023-11-06 | [首届 DevDay](https://openai.com/index/new-models-and-developer-products-announced-at-devday) |
-| 2023-11-17 | [董事会解职 Altman](https://openai.com/index/openai-announces-leadership-transition)，11-29 [回归](https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board) |
-| 2024-02-15 | [Sora 预告](https://openai.com/index/sora) |
-| 2024-05-13 | [GPT-4o](https://openai.com/index/hello-gpt-4o) |
-| 2024-09-12 | [o1 推理模型](https://openai.com/index/learning-to-reason-with-llms) |
-| 2024-12-27 | [提出改制](https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission) |
-| 2025-01-21 | [Stargate 项目](https://openai.com/index/announcing-the-stargate-project) |
-| 2025-01-23 | [Operator 智能体](https://openai.com/index/introducing-operator) |
-| 2025-02-02 | [deep research](https://openai.com/index/introducing-deep-research) |
-| 2025-04-16 | [o3 / o4-mini](https://openai.com/index/introducing-o3-and-o4-mini) |
-| 2025-05-16 | [Codex 编程智能体](https://openai.com/index/introducing-codex) |
-| 2025-08-05 | [gpt-oss 开放权重](https://openai.com/index/introducing-gpt-oss) |
-| 2025-08-07 | [GPT-5](https://openai.com/index/introducing-gpt-5) |
-| 2025-10-28 | [完成资本重组](https://openai.com/index/built-to-benefit-everyone) |
-| 2025-12-01 | [对齐研究博客上线](https://openai.com/safety-alignment/hello-world) |
-| 2026-02-27 | [1100 亿美元融资](https://openai.com/index/scaling-ai-for-everyone) |
-| 2026-03-05 | [GPT-5.4](https://openai.com/index/introducing-gpt-5-4) |
-| 2026-04-23 | [GPT-5.5](https://openai.com/index/introducing-gpt-5-5) |
-| 2026-06-08 | [秘密提交 S-1](https://openai.com/index/openai-submits-confidential-s-1) |
-| 2026-07-09 | [GPT-5.6](https://openai.com/index/gpt-5-6) |
-| 2026-08-11 | [ChatGPT 开始测试广告](https://openai.com/index/testing-ads-in-chatgpt) |
-| 2026-09-03 | [GPT-6 Astra](https://openai.com/index/gpt-6-astra) |
-| 2026-09-29 | [dots 主动助手](https://openai.com/index/introducing-dots)（DevDay 2026） |
-| 2026-10-07 | [GPT-6 全面上线 ChatGPT](https://openai.com/index/gpt-6-for-everyone) |
-| 2026-11-17 | [GPT-6.2 Astra / Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
+| 日期 | 事件 | 精读 |
+|---|---|---|
+| 2015-12-11 | [OpenAI 成立](https://openai.com/index/introducing-openai) | [精读](milestones/2015-2019.md#introducing-openai) |
+| 2016-04-27 | [发布 Gym](https://openai.com/index/openai-gym-beta) | [精读](milestones/2015-2019.md#openai-gym-beta) |
+| 2017-06-13 | [从人类偏好中学习（RLHF 雏形）](https://openai.com/index/learning-from-human-preferences) | [精读](milestones/2015-2019.md#learning-from-human-preferences) |
+| 2017-07-20 | [PPO](https://openai.com/index/openai-baselines-ppo) | [精读](milestones/2015-2019.md#openai-baselines-ppo) |
+| 2018-06-11 | [初代 GPT](https://openai.com/index/language-unsupervised) | [精读](milestones/2015-2019.md#language-unsupervised) |
+| 2019-02-14 | [GPT-2](https://openai.com/index/better-language-models) | [精读](milestones/2015-2019.md#better-language-models) |
+| 2019-03-11 | [成立利润封顶的 OpenAI LP](https://openai.com/index/openai-lp) | [精读](milestones/2015-2019.md#openai-lp) |
+| 2019-04-15 | [OpenAI Five 击败 Dota 2 世界冠军](https://openai.com/index/openai-five-defeats-dota-2-world-champions) | [精读](milestones/2015-2019.md#openai-five-defeats-dota-2-world-champions) |
+| 2019-07-22 | [微软投资 10 亿美元](https://openai.com/index/microsoft-invests-in-and-partners-with-openai) | [精读](milestones/2015-2019.md#microsoft-invests-in-and-partners-with-openai) |
+| 2020-01-23 | [缩放定律](https://openai.com/index/scaling-laws-for-neural-language-models) | [精读](milestones/2020-2022.md#scaling-laws-for-neural-language-models) |
+| 2020-05-28 | [GPT-3](https://openai.com/index/language-models-are-few-shot-learners) | [精读](milestones/2020-2022.md#language-models-are-few-shot-learners) |
+| 2020-06-11 | [OpenAI API 发布](https://openai.com/index/openai-api) | [精读](milestones/2020-2022.md#openai-api) |
+| 2021-01-05 | [CLIP](https://openai.com/index/clip) 与 [DALL·E](https://openai.com/index/dall-e) | [CLIP](milestones/2020-2022.md#clip) · [DALL·E](milestones/2020-2022.md#dall-e) |
+| 2021-08-10 | [Codex（代码模型）](https://openai.com/index/openai-codex) | [精读](milestones/2020-2022.md#openai-codex) |
+| 2022-01-27 | [InstructGPT](https://openai.com/index/instruction-following) | [精读](milestones/2020-2022.md#instruction-following) |
+| 2022-04-06 | [DALL·E 2](https://openai.com/index/dall-e-2) | [精读](milestones/2020-2022.md#dall-e-2) |
+| 2022-09-21 | [Whisper 开源](https://openai.com/index/whisper) | [精读](milestones/2020-2022.md#whisper) |
+| 2022-11-30 | [ChatGPT 发布](https://openai.com/index/chatgpt) | [精读](milestones/2020-2022.md#chatgpt) |
+| 2023-03-14 | [GPT-4](https://openai.com/index/gpt-4-research) | [精读](milestones/2023-2024.md#gpt-4-research) |
+| 2023-07-05 | [超级对齐团队](https://openai.com/index/introducing-superalignment) | [精读](milestones/2023-2024.md#introducing-superalignment) |
+| 2023-11-06 | [首届 DevDay](https://openai.com/index/new-models-and-developer-products-announced-at-devday) | [精读](milestones/2023-2024.md#new-models-and-developer-products-announced-at-devday) |
+| 2023-11-17 | [董事会解职 Altman](https://openai.com/index/openai-announces-leadership-transition)，11-29 [回归](https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board) | [解职](milestones/2023-2024.md#openai-announces-leadership-transition) · [回归](milestones/2023-2024.md#sam-altman-returns-as-ceo-openai-has-a-new-initial-board) |
+| 2024-02-15 | [Sora 预告](https://openai.com/index/sora) | [精读](milestones/2023-2024.md#sora) |
+| 2024-05-13 | [GPT-4o](https://openai.com/index/hello-gpt-4o) | [精读](milestones/2023-2024.md#hello-gpt-4o) |
+| 2024-09-12 | [o1 推理模型](https://openai.com/index/learning-to-reason-with-llms) | [精读](milestones/2023-2024.md#learning-to-reason-with-llms) |
+| 2024-12-27 | [提出改制](https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission) | [精读](milestones/2023-2024.md#why-our-structure-must-evolve-to-advance-our-mission) |
+| 2025-01-21 | [Stargate 项目](https://openai.com/index/announcing-the-stargate-project) | [精读](milestones/2025.md#announcing-the-stargate-project) |
+| 2025-01-23 | [Operator 智能体](https://openai.com/index/introducing-operator) | [精读](milestones/2025.md#introducing-operator) |
+| 2025-02-02 | [deep research](https://openai.com/index/introducing-deep-research) | [精读](milestones/2025.md#introducing-deep-research) |
+| 2025-04-16 | [o3 / o4-mini](https://openai.com/index/introducing-o3-and-o4-mini) | [精读](milestones/2025.md#introducing-o3-and-o4-mini) |
+| 2025-05-16 | [Codex 编程智能体](https://openai.com/index/introducing-codex) | [精读](milestones/2025.md#introducing-codex) |
+| 2025-08-05 | [gpt-oss 开放权重](https://openai.com/index/introducing-gpt-oss) | [精读](milestones/2025.md#introducing-gpt-oss) |
+| 2025-08-07 | [GPT-5](https://openai.com/index/introducing-gpt-5) | [精读](milestones/2025.md#introducing-gpt-5) |
+| 2025-10-28 | [完成资本重组](https://openai.com/index/built-to-benefit-everyone) | [精读](milestones/2025.md#built-to-benefit-everyone) |
+| 2025-12-01 | [对齐研究博客上线](https://openai.com/safety-alignment/hello-world) | [精读](milestones/2025.md#hello-world) |
+| 2026-02-09 | [ChatGPT 开始测试广告](https://openai.com/index/testing-ads-in-chatgpt)（页面显示为 8 月 11 日的更新日期） | [精读](milestones/2026.md#testing-ads-in-chatgpt) |
+| 2026-02-27 | [1100 亿美元融资](https://openai.com/index/scaling-ai-for-everyone) | [精读](milestones/2026.md#scaling-ai-for-everyone) |
+| 2026-03-05 | [GPT-5.4](https://openai.com/index/introducing-gpt-5-4) | [精读](milestones/2026.md#introducing-gpt-5-4) |
+| 2026-04-23 | [GPT-5.5](https://openai.com/index/introducing-gpt-5-5) | [精读](milestones/2026.md#introducing-gpt-5-5) |
+| 2026-06-08 | [秘密提交 S-1](https://openai.com/index/openai-submits-confidential-s-1) | [精读](milestones/2026.md#openai-submits-confidential-s-1) |
+| 2026-07-09 | [GPT-5.6](https://openai.com/index/gpt-5-6) | [精读](milestones/2026.md#gpt-5-6) |
+| 2026-09-03 | [GPT-6 Astra](https://openai.com/index/gpt-6-astra) | [精读](milestones/2026.md#gpt-6-astra) |
+| 2026-09-29 | [dots 主动助手](https://openai.com/index/introducing-dots)（DevDay 2026） | [精读](milestones/2026.md#introducing-dots) |
+| 2026-10-07 | [GPT-6 全面上线 ChatGPT](https://openai.com/index/gpt-6-for-everyone) | [精读](milestones/2026.md#gpt-6-for-everyone) |
+| 2026-11-17 | [GPT-6.2 Astra / Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol) | [精读](milestones/2026.md#introducing-gpt-6-2-astra-sol) |
 
 ## 怎么读
 
